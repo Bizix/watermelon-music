@@ -16,7 +16,7 @@
     "@headlessui/vue": "^1.7.23",
     "@primeuix/themes": "^1.2.5",
     "@supabase/supabase-js": "^2.103.0",
-    "axios": "^1.15.0",
+    "axios": "^1.18.1",
     "mitt": "^3.0.1",
     "primeflex": "^4.0.0",
     "primeicons": "^7.0.0",
