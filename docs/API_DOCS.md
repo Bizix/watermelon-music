@@ -1,12 +1,12 @@
 # API Docs
 
-This backend is intentionally thin. It exists for chart refresh and cache orchestration, Spotify OAuth/export, account deletion, and the legacy lyrics lookup route that remains for compatibility.
+This backend is intentionally thin. It exists for chart refresh and cache orchestration, Spotify OAuth/export, and account deletion.
 
 ## Public API
 
 ### `GET /api/rankings?genre=<genreCode>`
 - Returns the current rankings array for the requested genre.
-- Response shape is unchanged from the pre-migration client contract.
+- Each song has `id`, `rank`, `movement`, `title`, `melon_song_id`, `artist`, `album`, `art`, `youtube_url` and `spotify_url`.
 - If cached data is stale or missing, the backend queues a background refresh and still returns the best available DB-backed rankings immediately.
 - `genre` defaults to `DM0000`.
 
@@ -79,12 +79,6 @@ This backend is intentionally thin. It exists for chart refresh and cache orches
   "playlistUrl": "https://open.spotify.com/playlist/..."
 }
 ```
-
-## Legacy Compatibility
-
-### `GET /api/lyrics?title=<title>&artist=<artist>&songId=<melonSongId>`
-- Looks up lyrics from cache/database first, then falls back to external lookups/scraping when needed.
-- This route remains active for compatibility but is not part of the long-term slim backend target.
 
 ## Internal Data Ownership
 - Playlist CRUD no longer belongs to the backend.

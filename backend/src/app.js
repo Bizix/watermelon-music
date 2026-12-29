@@ -6,7 +6,6 @@ const helmet = require("helmet");
 const pool = require("./config/db");
 const scraperRoutes = require("./routes/scraperRoutes");
 const rankingsRoutes = require("./routes/rankingsRoutes");
-const lyricsRoutes = require("./routes/lyricsRoutes");
 const deletionRoutes = require("./routes/deletionRoutes.js");
 const cronRoutes = require("./routes/cronRoutes");
 const spotifyRoutes = require("./routes/spotifyRoutes");
@@ -51,7 +50,6 @@ function createApp() {
   app.use("/api", scraperRoutes);
   app.use("/api", rankingsRoutes);
   app.use("/api", deletionRoutes);
-  app.use("/api/lyrics", lyricsRoutes);
   app.use("/api/spotify", spotifyRoutes);
 
   app.get("/", (_req, res) => {

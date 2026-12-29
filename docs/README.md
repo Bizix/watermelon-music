@@ -2,7 +2,6 @@
 
 ## Backend Boundary
 - Keep the backend for chart refresh, Spotify OAuth/export, and delete-user.
-- The lyrics route is still present for compatibility, but it is not part of the long-term backend target.
 - Do not add new playlist CRUD endpoints; playlist reads and writes now belong in Supabase-backed frontend code.
 
 ## Database Workflow
