@@ -54,24 +54,17 @@ async function getRankings(genreCode) {
     // ✅ Fetch the updated rankings
     const rankingsResult = await client.query(
       `SELECT s.id, sr.rank, sr.movement, s.title, s.melon_song_id, a.name AS artist, s.album, s.art, 
-              s.youtube_url, s.spotify_url, sl.lyrics
+              s.youtube_url, s.spotify_url
        FROM song_rankings sr
        JOIN songs s ON sr.song_id = s.id
        JOIN artists a ON s.artist_id = a.id
-       LEFT JOIN song_lyrics sl ON sl.song_id = s.id
        WHERE sr.genre_id = (SELECT id FROM genres WHERE code = $1)
        ORDER BY sr.rank ASC`,
       [genreCode]
     );
 
-    let rankings = rankingsResult.rows;
+    const rankings = rankingsResult.rows;
     console.log(`✅ Using database data for ${genreCode}`);
-
-    // ✅ Do NOT auto-fetch missing lyrics, return `null`
-    rankings = rankings.map(song => ({
-      ...song,
-       lyrics: song.lyrics || null // Ensure missing lyrics return `null` instead of undefined
-    }));
 
     // ✅ Store results in cache
     setCache(genreCode, rankings);

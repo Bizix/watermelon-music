@@ -27,7 +27,6 @@ const modulePathsToClear = [
   "../src/app",
   "../src/routes/cronRoutes",
   "../src/routes/deletionRoutes",
-  "../src/routes/lyricsRoutes",
   "../src/routes/rankingsRoutes",
   "../src/routes/scraperRoutes",
   "../src/routes/spotifyRoutes",
@@ -42,6 +41,7 @@ const originalScrapeAndSaveGenre = scraperService.scrapeAndSaveGenre;
 const originalSupabaseGetUser = supabaseAdmin.auth.getUser;
 const originalSupabaseFrom = supabaseAdmin.from;
 const originalPoolQuery = pool.query;
+const originalPoolConnect = pool.connect;
 
 function clearAppModules() {
   for (const modulePath of modulePathsToClear) {
@@ -63,6 +63,7 @@ function restoreMocks() {
   supabaseAdmin.auth.getUser = originalSupabaseGetUser;
   supabaseAdmin.from = originalSupabaseFrom;
   pool.query = originalPoolQuery;
+  pool.connect = originalPoolConnect;
   delete process.env.CHART_REFRESH_TIMEOUT_MS;
 }
 
@@ -126,7 +127,6 @@ test("rankings route returns database data without waiting for refresh completio
       artist: "Artist",
       album: "Album",
       art: "art.jpg",
-      lyrics: null,
     },
   ];
 
@@ -139,6 +139,38 @@ test("rankings route returns database data without waiting for refresh completio
   assert.equal(response.body.length, 1);
   assert.equal(response.body[0].title, "Song");
   assert.ok(elapsed < 500, `expected non-blocking response, got ${elapsed}ms`);
+});
+
+test("the lyrics route no longer exists", async () => {
+  const app = loadApp();
+  const response = await request(app).get("/api/lyrics");
+
+  assert.equal(response.status, 404);
+});
+
+test("rankings are read and returned without lyrics", async () => {
+  const genreCode = "TEST_NO_LYRICS";
+  const queries = [];
+  pool.connect = async () => ({
+    query: async (sql) => {
+      queries.push(sql);
+      return { rows: [{ id: 1, rank: 1, title: "Song", melon_song_id: "123" }] };
+    },
+    release() {},
+  });
+
+  try {
+    const rankings = await rankingsService.getRankings(genreCode);
+
+    assert.deepEqual(rankings, [
+      { id: 1, rank: 1, title: "Song", melon_song_id: "123" },
+    ]);
+    assert.equal(queries.length, 1);
+    assert.doesNotMatch(queries[0], /lyrics/i);
+    assert.match(queries[0], /\bs\.melon_song_id\b/);
+  } finally {
+    cacheService.removeCache(genreCode);
+  }
 });
 
 test("scrape-status route returns durable refresh fields", async () => {

@@ -5,7 +5,6 @@ Watermelon Music is a Supabase-backed music app with a thin Node backend.
 Current architecture:
 - Frontend + Supabase handle auth and playlist CRUD directly.
 - Backend is reserved for chart ingestion/cache plus privileged flows like Spotify OAuth/export and admin-only account deletion.
-- Lyrics remain on the backend as a compatibility route for now and are intentionally out of this migration wave.
 
 ## Workspaces
 - `frontend/`: Vue 3 + Vite client

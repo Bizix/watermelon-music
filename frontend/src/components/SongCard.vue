@@ -29,9 +29,20 @@
         <p class="truncate text-sm text-surface-800 sm:text-lg">
           {{ song.artist }}
         </p>
-        <p class="truncate text-sm italic text-surface-600">
-          {{ song.album }}
-        </p>
+        <div class="flex flex-col sm:flex-row sm:items-center sm:gap-2">
+          <p class="min-w-0 truncate text-sm italic sm:pr-1 text-surface-600">
+            {{ song.album }}
+          </p>
+          <!-- ✅ Lyrics Links -->
+          <p class="-mr-2 flex shrink-0 items-center gap-1 text-xs sm:mr-0 sm:text-sm">
+            <span>Lyrics:</span>
+            <a v-for="link in lyricsLinks" :key="link.label" :href="link.url" :aria-label="link.name"
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex min-h-6 basis-12 items-center justify-center underline sm:basis-auto sm:px-1">
+              {{ link.label }}
+            </a>
+          </p>
+        </div>
       </div>
       <div class="ml-auto flex flex-col items-end gap-2 sm:flex-row sm:items-center sm:gap-3">
         <template v-for="(button, index) in actionButtons" :key="index">
@@ -39,10 +50,6 @@
             <i :class="button.icon"></i>
           </a>
         </template>
-        <!-- ✅ Lyrics Button -->
-        <button @click="toggleExpand" hidden class="px-3 py-1 text-sm font-medium rounded-lg cursor-pointer bg-[var(--p-primary-color)] text-white hover:bg-[var(--p-primary-400)]">
-          Lyrics
-        </button>
         <div class="relative">
           <!-- ✅ Add to Playlist Button -->
           <button v-if="user" @click="togglePlaylistMenu($event)" class="text-slg font-medium rounded-lg cursor-pointer text-[var(--p-primary-color)] hover:text-[var(--p-primary-400)]">
@@ -123,28 +130,13 @@
         </div>
       </div>
     </div>
-    <!-- ✅ Expanded Lyrics Section -->
-    <transition name="fade">
-      <div v-if="isExpanded" class="mt-3 p-3 text-center border-t w-full bg-surface-200 border-surface-300">
-        <div v-if="isLoading" class="flex flex-grow pt-3 items-center justify-center">
-          <LoadingSpinner :isLoading="true" message="Loading lyrics..." size="w-10 h-10"
-            color="fill-green-500" />
-        </div>
-        <p v-else-if="lyrics" class="whitespace-pre-line pt-3 text-surface-700">
-          {{ lyrics }}
-        </p>
-        <p v-else class="italic text-surface-700 pt-3">
-          ❌ Lyrics not found.
-        </p>
-      </div>
-    </transition>
   </div>
 </template>
 
 <script>
 import { ref, inject, onMounted, onUnmounted, computed } from "vue";
 import { usePlaylist } from "@/composables/usePlaylist";
-import { fetchLyrics as getLyrics } from "@/api/fetchLyrics";
+import { buildLyricsLinks } from "@/lib/lyricsLinks";
 
 import LoadingSpinner from "@/components/LoadingSpinner.vue";
 import ScrollIndicator from "@/components/ScrollIndicator.vue";
@@ -167,9 +159,6 @@ export default {
     ScrollIndicator
   },
   setup(props, { emit }) {
-    const isExpanded = ref(false);
-    const lyrics = ref(null);
-    const isLoading = ref(false);
     const isPlaylistLoading = ref(false);
     const isDarkMode = inject("isDarkMode");
     const playlists = inject("playlists");
@@ -231,6 +220,8 @@ export default {
         color: "text-green-400 hover:text-green-500"
       }
     ].filter(Boolean));
+
+    const lyricsLinks = computed(() => buildLyricsLinks(props.song));
 
     async function handleCreatePlaylist() {
       if (!newPlaylistName.value || !newPlaylistName.value.trim()) {
@@ -306,33 +297,10 @@ export default {
       emit("update-active-dropdown", props.song.id);
     }
 
-    const toggleExpand = async () => {
-      isExpanded.value = !isExpanded.value;
-      if (isExpanded.value && !lyrics.value) {
-        isLoading.value = true;
-        try {
-          // Pass the song details along with any pre-existing lyrics.
-          lyrics.value = await getLyrics(
-            props.song.title,
-            props.song.artist,
-            props.song.melon_song_id,
-            props.song.lyrics
-          );
-        } catch (error) {
-          console.error("❌ Failed to fetch lyrics:", error);
-        } finally {
-          isLoading.value = false;
-        }
-      }
-    };
-
     return {
-      isExpanded,
-      lyrics,
-      isLoading,
       isPlaylistLoading,
-      toggleExpand,
       actionButtons,
+      lyricsLinks,
       user,
       playlists,
       isDropdownOpen,

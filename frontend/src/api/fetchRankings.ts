@@ -10,10 +10,8 @@ interface Song {
   artist: string;
   album: string;
   art: string;
-  lyrics: string,
   youtube_url?: string;
   spotify_url?: string;
-  genius_url?: string;
 }
 
 export async function fetchRankings(genreCode: string): Promise<Song[]> {
