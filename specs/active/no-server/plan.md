@@ -56,7 +56,10 @@ Every file is written to a temporary name and then renamed, so a stopped run lea
 
 `runJob(options)` in `jobs/src/run.js` takes the data folder, mode (`scheduled` or `manual`), forced genre, `lastTry`, `fetch`, clock, wait function and key. It returns `{ changed, failedGenres, problems }`.
 
-1. Pick genres: all 15 when manual, otherwise those whose kept chart is dated before yesterday in Seoul. If none, return unchanged.
+1. At the start of the run, use the date two days ago before 14:00 in Seoul and yesterday from 14:00 onward.
+   A chart dated that day or later is current.
+   Fetch all 15 genres for a manual run and only missing or outdated charts for a scheduled run.
+   If none are due, return unchanged.
 2. Fetch each page in list order with a 3 second pause, a 20 second limit and one retry after a network error or a 5xx answer. The client name is `chart-job/1.0`. The forced genre counts as failed without a request.
 3. Read and check the page (AC3). The chart date is the text of `.yyyymmdd .year`, in the form `2026.12.28`. A bad one is recorded and its file is not touched. After the last page, charts with the same song numbers in the same order are all refused, because nothing tells which genre the page belongs to. Only charts that passed the other checks in this run are compared.
 4. If at least one chart was accepted, fill links and titles for the accepted charts, then write those charts.
@@ -106,7 +109,9 @@ Romanizing uses `romanize` from `es-hangul`.
     3. Run `npm ci` in `jobs/`. Then, as a separate step, run the job. Only that second step receives the key.
     4. Even if the job step failed, commit and push `state/` and the two `vercel.json` files. This keeps the search count even if publishing fails.
     5. If charts changed, copy `charts/` into an empty publish folder and upload that parent folder to Pages. Files are then served at `<Pages address>/charts/<code>.json`, and `state/` and the settings files are not published.
-    6. Only after publishing works, commit and push `charts/`. If publishing fails, the branch still holds the old charts, so the next try fetches and publishes again (AC5).
+    6. If publishing fails, wait 30 seconds and retry once with the same upload.
+       Commit and push `charts/` only if either attempt succeeds.
+       If both attempts fail, the run fails and the branch keeps the old charts (AC5).
     7. The job step ends as failed if it reported failed genres or problems that count as failures. The later steps still run, and GitHub then marks the whole run as failed.
 - Pushes are ordinary commits, never forced, by the workflow's own GitHub account.
 

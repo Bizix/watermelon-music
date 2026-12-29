@@ -34,7 +34,14 @@ Release 2 replaces the site and removes the old code.
 - [ ] AC2: Each song in a chart file has rank, movement (same, new, up or down with a number), song number, title, second title line or none, artist, album or none, art address or none, and YouTube video ID or none. Without an album the site leaves it out, and without art it shows a plain square. The same holds for saved songs.
 - [ ] AC3: A chart is refused if it has fewer than 90 songs, a repeated rank, a row without a readable rank, a song without a title, artist or song number, no readable date, or a date older than the file already kept. Charts that pass these checks but have the same song list as another in the same run are all refused. A refused or unreachable chart keeps its previous file unchanged. A gap in the ranks is accepted.
 - [ ] AC4: When some charts fail, the others still publish, and the run is marked failed afterwards, naming the genre codes that failed. A run is also marked failed if publishing fails, or if a chart is still not current after the second scheduled try.
-- [ ] AC5: The job is scheduled for 05:17 UTC (10:17 PM Vancouver) and 11:17 UTC (4:17 AM Vancouver), and can be started by hand. A chart is current when its published version is dated yesterday in Seoul or later. A version whose publishing failed does not count, so the next run fetches and publishes it again. A scheduled run fetches only the charts that are not current, and does nothing if all 15 are. A manual run always fetches all 15. Melon's page showed the previous Seoul day at 1:25 PM Seoul time on 2026-12-29, and this is checked again on the first real runs.
+- [ ] AC5: The job is scheduled for 05:17 UTC (10:17 PM Vancouver) and 11:17 UTC (4:17 AM Vancouver), and can be started by hand.
+  Before 14:00 in Seoul, a published chart dated two days ago or later is current.
+  From 14:00 onward, a published chart dated yesterday or later is current.
+  If publishing fails, the workflow waits 30 seconds and retries once.
+  If both attempts fail, the run fails and the next scheduled run checks the last successfully published charts again.
+  A scheduled run fetches only the charts that are not current, and does nothing if all 15 are.
+  A manual run always fetches all 15.
+  Melon's page showed the previous Seoul day at 1:25 PM Seoul time on 2026-12-29, and this is checked again on the first real runs.
 - [ ] AC6: Two runs never write at the same time.
 - [ ] AC7: Results are kept on the `chart-data` branch and published to GitHub Pages by the same run. The job never commits to `main`, and pushes to `chart-data` start no Vercel deployment.
 - [ ] AC8: The job uses stored YouTube links by song number and searches only for songs without one, Top 100 first and then the other genres in list order. It makes at most 90 searches per YouTube quota day (midnight to midnight Pacific), counted across runs. A song whose search found nothing is tried again after 30 days.

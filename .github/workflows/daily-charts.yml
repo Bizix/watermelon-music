@@ -29,7 +29,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.publish.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.publish.outputs.page_url }}
     env:
       REMOTE: ${{ github.server_url }}/${{ github.repository }}.git
     defaults:
@@ -104,6 +104,7 @@ jobs:
           fi
 
       - name: Collect the charts to publish
+        id: collect
         if: ${{ !cancelled() && steps.job.outputs.changed == 'true' }}
         run: |
           mkdir publish
@@ -111,7 +112,7 @@ jobs:
 
       - name: Upload the charts
         id: upload
-        if: ${{ !cancelled() && steps.job.outputs.changed == 'true' }}
+        if: ${{ !cancelled() && steps.collect.outcome == 'success' }}
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: publish
@@ -119,11 +120,22 @@ jobs:
       - name: Publish the charts
         id: publish
         if: ${{ !cancelled() && steps.upload.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      # The upload can take a moment to appear in GitHub's artifact list.
+      - name: Wait before retrying publication
+        if: ${{ !cancelled() && steps.publish.outcome == 'failure' }}
+        run: sleep 30
+
+      - name: Retry publishing the charts
+        id: retry
+        if: ${{ !cancelled() && steps.publish.outcome == 'failure' }}
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
       # Only after publishing worked. Otherwise the branch keeps the old charts, and the next run tries again.
       - name: Store the published charts
-        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
+        if: ${{ !cancelled() && (steps.publish.outcome == 'success' || steps.retry.outcome == 'success') }}
         env:
           GH_TOKEN: ${{ github.token }}
         working-directory: data

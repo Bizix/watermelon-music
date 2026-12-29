@@ -40,8 +40,9 @@ export async function runJob({
   }
 
   const started = now().getTime();
-  const yesterday = seoulDay.format(new Date(started - DAY_MS));
-  const isCurrent = (chart) => chart?.chartDate >= yesterday;
+  // Expect yesterday's chart from 14:00 in Seoul, when Melon has usually published it.
+  const expectedDate = seoulDay.format(started - DAY_MS - 14 * 60 * 60 * 1000);
+  const isCurrent = (chart) => chart?.chartDate >= expectedDate;
   const chartFile = (code) => path.join(dataFolder, "charts", `${code}.json`);
   const problems = [];
 

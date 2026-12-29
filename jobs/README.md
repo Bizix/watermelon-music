@@ -8,11 +8,17 @@ The site does not use these files yet.
 
 | Start | Vancouver | What it does |
 | --- | --- | --- |
-| 05:17 UTC | 10:17 PM | Fetches every chart that is older than yesterday in Seoul |
+| 05:17 UTC | 10:17 PM | Fetches missing or outdated charts |
 | 11:17 UTC | 4:17 AM | Tries the charts that are still old, and fails if any stays old |
 | By hand | any time | Fetches all 15 charts |
 
-GitHub may start a scheduled run late.
+GitHub can start a scheduled run hours late, even after midnight in Seoul.
+Passing midnight in Seoul does not change the date the job expects.
+A chart Melon publishes before 14:00 may wait until the next scheduled run.
+Before 14:00, the job expects the chart from two days ago.
+From 14:00 onward, it expects yesterday's chart.
+A newer chart also counts as current.
+
 It turns schedules off after 60 days without activity in the repository.
 GitHub keeps only one waiting run, so starting a third run cancels the one that waits.
 If the runs stop, open "Daily charts" on the Actions page and turn it on again.
@@ -81,15 +87,18 @@ Open the run on the Actions page: the reason is at the top, or in the log of the
 | `Chart <code> failed:` and a reason about songs, ranks or the date | Melon's page was incomplete or has changed | Wait for the next run. If it stays, `jobs/src/melon.js` needs a change |
 | `Chart <code> failed: same songs as another genre` | Melon answered several genres with one page, so none of them was used | Wait for the next run. If it stays, Melon has probably changed its addresses and the job needs a change |
 | `Chart <code> failed: unexpected <name>` | An error the job does not know | If it stays, the job needs a change |
-| `Chart <code> failed: still not current` | Melon has not published a newer chart, or GitHub started the second try after 15:00 UTC, when the next day has begun in Seoul | Wait for the next run. If it lasts more than a day, look at Melon's page |
+| `Chart <code> failed: still not current` | The chart was still older than expected after the second try | Check Melon's page if the problem lasts more than a day |
 | `Chart <code> failed: asked to fail` | The test below | Nothing |
 | `The genre to fail is not in the genre list` | The test below was started with a wrong code | Use a code from `frontend/src/data/genres.json` |
 | `YouTube key: <reason>` | The key is missing, wrong or not allowed | Repeat "YouTube key" below |
 | `The stored title corrections are damaged` | `jobs/corrections/titles.json` has a mistake, such as a comma too many | Correct the file |
 | `The stored links are damaged` or `The stored titles are damaged` | A file in `state/` on the `chart-data` branch is broken | See "Repair a stored file" below |
 | `Links stopped` or `Titles stopped` | A stored file has a bad entry, or an error the job does not know | See "Repair a stored file" below. If that does not help, the job needs a change |
-| The step "Publish the charts" failed | GitHub Pages had a problem | Wait for the next run. If it fails every time, repeat "GitHub Pages" below |
+| Both attempts to publish the charts failed | GitHub Pages could not publish the charts | Wait for the next run or repeat "GitHub Pages" below if the problem persists |
 | Another step failed | GitHub or a download had a problem | Wait for the next run. If it stays, the job or the repository settings need a change |
+
+If publishing fails, the workflow waits 30 seconds and tries once more in case GitHub has not listed the upload yet.
+It stores the charts only after a successful publish.
 
 A failed chart keeps its last good version, and the other charts are still published.
 A warning such as `YouTube limit` does not fail the run.

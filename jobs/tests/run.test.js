@@ -121,7 +121,7 @@ test("publishes the other charts when some fail, and names the failed ones", asy
   assert.equal((await readdir(path.join(folder, "charts"))).length, 14);
 });
 
-test("a scheduled run fetches only charts older than yesterday in Seoul", async () => {
+test("at 14:17 in Seoul a scheduled run fetches only charts older than yesterday", async () => {
   const dataFolder = await newFolder();
   for (const code of CODES) await keepChart(dataFolder, code, "2026-12-28");
   await keepChart(dataFolder, CODES[3], "2026-12-27");
@@ -177,14 +177,36 @@ test("never replaces a chart with an older one", async () => {
   assert.equal((await chart(CODES[0])).chartDate, "2026-12-27");
 });
 
-test("counts days in Seoul", async () => {
-  const dataFolder = await newFolder();
-  for (const code of CODES) await keepChart(dataFolder, code, "2026-12-28");
-  const web = pretendWeb({ date: "2026.12.29" });
-  // Still 29 December in UTC, already 30 December in Seoul.
-  await run(web, { dataFolder, now: () => new Date("2026-12-29T16:00:00.000Z") });
-  assert.equal(web.melon.length, 15);
-});
+for (const [time, lastTry] of [["03:50", false], ["03:50", true], ["13:59", true]]) {
+  test(`at ${time} in Seoul the job keeps charts from two days ago (lastTry=${lastTry})`, async () => {
+    const dataFolder = await newFolder();
+    for (const code of CODES) await keepChart(dataFolder, code, "2026-12-28");
+    const web = pretendWeb();
+    const now = () => new Date(`2026-12-30T${time}:00+09:00`);
+    const { changed, failedGenres, problems } = await run(web, { dataFolder, now, lastTry });
+
+    assert.deepEqual(failedGenres, []);
+    assert.deepEqual(problems, []);
+    assert.equal(changed, false);
+    assert.equal(web.melon.length + web.other.length, 0);
+  });
+}
+
+for (const time of ["14:00", "14:17", "20:17"]) {
+  test(`at ${time} in Seoul the job fetches charts from two days ago`, async () => {
+    const dataFolder = await newFolder();
+    for (const code of CODES) await keepChart(dataFolder, code, "2026-12-28");
+    const web = pretendWeb();
+    const now = () => new Date(`2026-12-30T${time}:00+09:00`);
+    const lastTry = time === "20:17";
+    const { failedGenres, problems } = await run(web, { dataFolder, now, lastTry });
+
+    assert.deepEqual(web.melon, CODES);
+    assert.deepEqual(failedGenres, lastTry ? CODES : []);
+    const stale = CODES.map((code) => ({ message: `Chart ${code} failed: still not current`, fails: true }));
+    assert.deepEqual(problems, lastTry ? stale : []);
+  });
+}
 
 test("a genre told to fail keeps its file and is never asked for", async () => {
   const dataFolder = await newFolder();
