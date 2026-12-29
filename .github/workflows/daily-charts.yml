@@ -1,0 +1,137 @@
+name: Daily charts
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+    # Second try, only for charts that are still old.
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+    inputs:
+      fail_genre:
+        description: "Test only: treat this genre code as failed, for example GN0200"
+        required: false
+        type: string
+
+# Runs wait for each other, so two never write at the same time.
+concurrency:
+  group: daily-charts
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    env:
+      REMOTE: ${{ github.server_url }}/${{ github.repository }}.git
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Get the stored charts
+        id: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global credential.helper '!gh auth git-credential'
+
+          status=0
+          git ls-remote --exit-code --heads "$REMOTE" refs/heads/chart-data || status=$?
+          if [ "$status" -eq 0 ]; then
+            git clone --quiet --depth 1 --single-branch --branch chart-data "$REMOTE" data
+          elif [ "$status" -eq 2 ]; then
+            echo "The chart-data branch does not exist yet, so this run creates it."
+            git init --quiet --initial-branch chart-data data
+            git -C data remote add origin "$REMOTE"
+          else
+            echo "::error::The stored charts could not be read."
+            exit 1
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Install the job's packages
+        run: npm ci --ignore-scripts --prefix jobs
+
+      # Ends as failed when a chart failed. The steps below still run, and the whole run is marked failed.
+      - name: Fetch the charts
+        id: job
+        timeout-minutes: 75
+        env:
+          CHART_DATA_FOLDER: data
+          CHART_MODE: ${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}
+          LAST_TRY: ${{ github.event.schedule == '17 11 * * *' }}
+          FAIL_GENRE: ${{ inputs.fail_genre }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node jobs/src/cli.js
+
+      # Before publishing and even after a cancelled run, so the number of searches used today is kept.
+      - name: Store links and titles
+        if: ${{ always() && steps.data.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: data
+        run: |
+          mkdir -p frontend
+          echo '{ "git": { "deploymentEnabled": false } }' | tee vercel.json > frontend/vercel.json
+          git add -- vercel.json frontend/vercel.json
+          if [ -d state ]; then git add -- state; fi
+          if git diff --cached --quiet; then
+            echo "Nothing new to store."
+          else
+            git commit --quiet -m "Update stored links and titles"
+            git push origin chart-data
+          fi
+
+      - name: Collect the charts to publish
+        if: ${{ !cancelled() && steps.job.outputs.changed == 'true' }}
+        run: |
+          mkdir publish
+          cp -r data/charts publish/charts
+
+      - name: Upload the charts
+        id: upload
+        if: ${{ !cancelled() && steps.job.outputs.changed == 'true' }}
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: publish
+
+      - name: Publish the charts
+        id: publish
+        if: ${{ !cancelled() && steps.upload.outcome == 'success' }}
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      # Only after publishing worked. Otherwise the branch keeps the old charts, and the next run tries again.
+      - name: Store the published charts
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: data
+        run: |
+          git add -- charts
+          if git diff --cached --quiet; then
+            echo "The charts are the same as before."
+          else
+            git commit --quiet -m "Update charts"
+            git push origin chart-data
+          fi

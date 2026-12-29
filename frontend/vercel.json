@@ -1,6 +1,10 @@
 {
+    "git": {
+      "deploymentEnabled": {
+        "chart-data": false
+      }
+    },
     "rewrites": [
       { "source": "/(.*)", "destination": "/" }
     ]
   }
-  

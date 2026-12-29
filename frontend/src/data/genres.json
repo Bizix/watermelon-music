@@ -1,0 +1,62 @@
+[
+  {
+    "code": "DM0000",
+    "name": "Top 100"
+  },
+  {
+    "code": "GN0100",
+    "name": "Ballads"
+  },
+  {
+    "code": "GN0200",
+    "name": "K-Pop"
+  },
+  {
+    "code": "GN0300",
+    "name": "K-Rap"
+  },
+  {
+    "code": "GN0400",
+    "name": "R&B"
+  },
+  {
+    "code": "GN0500",
+    "name": "Indie"
+  },
+  {
+    "code": "GN0600",
+    "name": "Rock"
+  },
+  {
+    "code": "GN0700",
+    "name": "Trot"
+  },
+  {
+    "code": "GN0800",
+    "name": "Folk"
+  },
+  {
+    "code": "GN1500",
+    "name": "OST"
+  },
+  {
+    "code": "GN1700",
+    "name": "Jazz"
+  },
+  {
+    "code": "GN1800",
+    "name": "New Age"
+  },
+  {
+    "code": "GN1900",
+    "name": "J-Pop"
+  },
+  {
+    "code": "GN2200",
+    "name": "Children"
+  },
+  {
+    "code": "GN2400",
+    "name": "Korean Traditional"
+  }
+]
