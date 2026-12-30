@@ -1,3 +1,8 @@
+import { textContent } from "domutils";
+import { parseDocument } from "htmlparser2";
+
+import { videoRank } from "./videoMatch.js";
+
 const API = "https://www.googleapis.com/youtube/v3";
 const TIMEOUT_MS = 20_000;
 const LIMIT_REASONS = new Set([
@@ -9,7 +14,20 @@ const LIMIT_REASONS = new Set([
 ]);
 const KEY_REASONS = new Set(["keyInvalid", "keyExpired", "API_KEY_INVALID", "API_KEY_EXPIRED"]);
 
-const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
+export function isVideoId(id) {
+  return typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id);
+}
+
+// Only search escapes entities. Keep literal angle brackets in titles as text.
+function decode(text) {
+  return textContent(parseDocument(text.replaceAll("<", "&lt;")));
+}
+
+function hasSnippet(item) {
+  const { title, channelTitle } = item?.snippet ?? {};
+  return [title, channelTitle].every((value) => typeof value === "string" && value.trim());
+}
+
 // A key with anything else, such as a line break, cannot be sent as a header.
 const SENDABLE_KEY = /^[\x21-\x7E]+$/;
 // This many videos never disappear together, so an empty answer is not believed.
@@ -45,31 +63,46 @@ export function createYouTube({ key, fetch }) {
       throw new YouTubeError("unavailable", status ? `status ${status}` : "no answer");
     }
 
-    if (status !== 200) throw refusal(status, body);
+    if (status !== 200) throw refusal(status, body, key);
     if (!Array.isArray(body?.items)) throw new YouTubeError("unavailable", "unexpected answer");
     return body;
   }
 
   return {
     /** The video ID of the best match, or null. */
-    async findVideo({ title, artist }) {
+    async findVideo(song, apple) {
+      const { title, artist } = song;
       const { items } = await ask("search", {
         part: "snippet",
         type: "video",
-        maxResults: "1",
+        maxResults: "10",
         q: `${title} ${artist} music video`,
       });
-      const id = items[0]?.id?.videoId;
-      return VIDEO_ID.test(id ?? "") ? id : null;
+      let best = null;
+      let bestRank = Infinity;
+      for (const item of items) {
+        if (!isVideoId(item?.id?.videoId) || !hasSnippet(item)) continue;
+        const { title, channelTitle } = item.snippet;
+        const rank = videoRank(song, apple, { title: decode(title), channelTitle: decode(channelTitle) });
+        if (rank !== null && rank < bestRank) {
+          best = item.id.videoId;
+          bestRank = rank;
+        }
+      }
+      return best;
     },
 
-    /** The IDs that still exist, out of at most 50. */
+    /** The IDs YouTube still lists, out of at most 50. */
     async findExisting(ids) {
-      const { items, pageInfo } = await ask("videos", { part: "id", maxResults: "50", id: ids.join(",") });
+      const { items, pageInfo, nextPageToken, prevPageToken } = await ask("videos", { part: "id", id: ids.join(",") });
       // A partial answer would make living videos look dead.
-      if (pageInfo?.totalResults !== items.length) throw new YouTubeError("unavailable", "partial answer");
+      if (nextPageToken !== undefined || prevPageToken !== undefined || pageInfo?.totalResults !== items.length) {
+        throw new YouTubeError("unavailable", "partial answer");
+      }
+      if (items.some((item) => !ids.includes(item?.id))) throw new YouTubeError("unavailable", "unexpected video");
       const existing = new Set(items.map((item) => item.id));
-      if (ids.length >= MIN_IDS_TO_DOUBT && !ids.some((id) => existing.has(id))) {
+      if (existing.size !== items.length) throw new YouTubeError("unavailable", "duplicate video");
+      if (ids.length >= MIN_IDS_TO_DOUBT && existing.size === 0) {
         throw new YouTubeError("unavailable", `none of ${ids.length} videos found`);
       }
       return existing;
@@ -77,12 +110,13 @@ export function createYouTube({ key, fetch }) {
   };
 }
 
-function refusal(status, body) {
+function refusal(status, body, key) {
   const error = body?.error ?? {};
   const reasons = [...(error.errors ?? []), ...(error.details ?? [])]
     .map((entry) => entry?.reason)
-    .filter((reason) => /^[A-Za-z_]{1,60}$/.test(reason ?? ""));
-  const detail = [`status ${status}`, ...new Set(reasons)].join(" ");
+    .filter((reason) => typeof reason === "string" && /^[A-Za-z_]{1,60}$/.test(reason));
+  const safeReasons = reasons.filter((reason) => !reason.includes(key));
+  const detail = [`status ${status}`, ...new Set(safeReasons)].join(" ");
 
   if (status === 429 || reasons.some((reason) => LIMIT_REASONS.has(reason))) {
     return new YouTubeError("limit", detail);

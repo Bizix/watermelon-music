@@ -23,16 +23,18 @@ export function isLinks({ searches, songs }) {
 /**
  * Brings the stored YouTube links up to date and changes `state` in place.
  *
- * `charts` are the charts accepted in this run, in genre order. `inUse` holds the song numbers of every
+ * `charts` are the charts accepted in this run, in genre order. `inUse` holds song numbers from every
  * current chart, new or kept. `save` stores the state.
  * Returns the problems found, each with a message and whether it fails the run.
  */
-export async function updateLinks({ state, charts, inUse, youtube, now, outOfTime, save }) {
+export async function updateLinks({ state, charts, inUse, titles = {}, corrections = {}, youtube, now, outOfTime, save }) {
   const problems = [];
 
   try {
-    await recheck({ state, inUse, youtube, now });
-    problems.push(...(await search({ state, charts, youtube, now, outOfTime, save })));
+    // Forget automatic answers so removing a correction allows a fresh search.
+    for (const number of Object.keys(corrections)) delete state.songs[number];
+    await recheck({ state, inUse, youtube, now, outOfTime });
+    if (titles) problems.push(...(await search({ state, charts, titles, corrections, youtube, now, outOfTime, save })));
   } catch (error) {
     if (!error.kind) throw error;
     problems.push({ message: error.message, fails: error.kind === "key" });
@@ -44,17 +46,17 @@ export async function updateLinks({ state, charts, inUse, youtube, now, outOfTim
   return problems;
 }
 
-async function recheck({ state, inUse, youtube, now }) {
+async function recheck({ state, inUse, youtube, now, outOfTime }) {
   const due = Object.entries(state.songs).filter(
     ([songNumber, entry]) => entry.checkedAt && inUse.has(songNumber) && age(entry.checkedAt, now) >= RECHECK_DAYS,
   );
 
   for (let start = 0; start < due.length; start += IDS_PER_CHECK) {
+    if (outOfTime()) break;
     const group = due.slice(start, start + IDS_PER_CHECK);
     const existing = await youtube.findExisting([...new Set(group.map(([, entry]) => entry.youtubeId))]);
 
     for (const [songNumber, entry] of group) {
-      // A dead link leaves nothing behind, so the song is searched for again like a new one.
       if (existing.has(entry.youtubeId)) entry.checkedAt = now().toISOString();
       else delete state.songs[songNumber];
     }
@@ -68,11 +70,13 @@ function dropUnused({ state, inUse, now }) {
   }
 }
 
-async function search({ state, charts, youtube, now, outOfTime, save }) {
+async function search({ state, charts, titles, corrections, youtube, now, outOfTime, save }) {
   const problems = [];
   let refusals = 0;
+  const attempted = new Set();
 
   for (const song of charts.flatMap((chart) => chart.songs)) {
+    if (attempted.has(song.songNumber) || Object.hasOwn(corrections, song.songNumber)) continue;
     const entry = state.songs[song.songNumber];
     if (entry?.youtubeId) continue;
     if (entry?.searchedAt && age(entry.searchedAt, now) < KEEP_DAYS) continue;
@@ -82,12 +86,13 @@ async function search({ state, charts, youtube, now, outOfTime, save }) {
     if (state.searches.count >= SEARCHES_PER_DAY || outOfTime()) break;
 
     // Counted and saved first, so a stopped run cannot lose it.
+    attempted.add(song.songNumber);
     state.searches.count += 1;
     await save();
 
     let youtubeId;
     try {
-      youtubeId = await youtube.findVideo(song);
+      youtubeId = await youtube.findVideo(song, titles[song.songNumber]?.apple);
       refusals = 0;
     } catch (error) {
       if (error.kind !== "question") throw error;

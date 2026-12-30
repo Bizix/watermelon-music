@@ -49,7 +49,8 @@ function pretendWeb({ pages = {}, date = "2026.12.28", youtube, apple } = {}) {
         const items = url.searchParams.get("id").split(",").map((id) => ({ id }));
         return Response.json({ items, pageInfo: { totalResults: items.length } });
       }
-      return Response.json({ items: [{ id: { videoId: "video000001" } }] });
+      const snippet = { title: url.searchParams.get("q"), channelTitle: "The Tin Kites" };
+      return Response.json({ items: [{ id: { videoId: "video000001" }, snippet }] });
     }
     if (url.hostname === "itunes.apple.com") return apple ? apple(url) : Response.json({ results: [] });
     throw new Error(`Unexpected address ${url.hostname}`);
@@ -136,6 +137,19 @@ test("at 14:17 in Seoul a scheduled run fetches only charts older than yesterday
   assert.equal(changed, false);
   assert.deepEqual(problems, []);
   assert.equal(again.melon.length + again.other.length, 0);
+});
+
+test("damaged link corrections fail with current charts and write nothing", async () => {
+  const dataFolder = await newFolder();
+  for (const code of CODES) await keepChart(dataFolder, code, "2026-12-28");
+  const linkCorrectionsFile = path.join(dataFolder, "links.json");
+  await writeFile(linkCorrectionsFile, "{");
+  const web = pretendWeb();
+  const { changed, problems } = await run(web, { dataFolder, linkCorrectionsFile });
+  assert.deepEqual(problems, [{ message: "The stored link corrections are damaged", fails: true }]);
+  assert.equal(changed, false);
+  assert.equal(web.melon.length + web.other.length, 0);
+  assert.deepEqual((await readdir(dataFolder)).sort(), ["charts", "links.json"]);
 });
 
 test("a manual run fetches all 15 charts", async () => {
@@ -248,21 +262,23 @@ test("still publishes charts when YouTube and Apple are down", async () => {
   assert.equal((await chart(CODES[0])).songs[0].secondTitle, "Bomnarui yaksok");
 });
 
-async function runWithStores({ links, titles, corrections }) {
+async function runWithStores({ links, titles, corrections, linkCorrections, apple, youtube }) {
   const dataFolder = await newFolder();
   const correctionsFile = path.join(dataFolder, "corrections.json");
   await mkdir(path.join(dataFolder, "state"));
   if (links) await writeFile(path.join(dataFolder, "state", "links.json"), links);
   if (titles) await writeFile(path.join(dataFolder, "state", "titles.json"), titles);
+  const linkCorrectionsFile = path.join(dataFolder, "link-corrections.json");
+  if (linkCorrections) await writeFile(linkCorrectionsFile, linkCorrections);
   if (corrections) await writeFile(correctionsFile, corrections);
   const songs = sampleSongs(100);
   songs[0] = { ...songs[0], songNumber: "71", title: "봄날의 약속" };
   songs[1] = { ...songs[1], songNumber: "72", title: "하늘 아래" };
-  const web = pretendWeb({ pages: { [CODES[0]]: samplePage(songs, "2026.12.28") } });
-  const result = await run(web, { dataFolder, correctionsFile });
+  const web = pretendWeb({ apple, youtube, pages: { [CODES[0]]: samplePage(songs, "2026.12.28") } });
+  const result = await run(web, { dataFolder, correctionsFile, linkCorrectionsFile });
   const written = (await result.chart(CODES[0])).songs;
   const stored = (name) => readFile(path.join(dataFolder, "state", name), "utf8");
-  return { ...result, stored, seconds: written.slice(0, 2).map((song) => song.secondTitle) };
+  return { ...result, web, written, stored, linkCorrectionsFile, seconds: written.slice(0, 2).map((song) => song.secondTitle) };
 }
 
 const storedTitles = JSON.stringify({ 71: { apple: "Spring Promise", checkedAt: NOW }, 72: { apple: "Under", checkedAt: NOW } });
@@ -485,4 +501,95 @@ test("the command reports a chart that is still old only on the last try", async
   const last = await command({ LAST_TRY: "true" }, answer);
   assert.equal(last.status, 1);
   assert.match(last.printed, new RegExp(`Chart ${CODES[8]} failed: still not current`));
+});
+
+test("uses a newly found Apple title on the first YouTube search, and either service can fail", async () => {
+  const apple = () => Response.json({ results: [{ trackName: "Spring Promise", artistName: "The Tin Kites" }] });
+  const youtube = () => Response.json({ items: [{
+    id: { videoId: "video000099" }, snippet: { title: "Spring Promise", channelTitle: "The Tin Kites - Topic" },
+  }] });
+  const down = () => new Response("", { status: 503 });
+  const both = await runWithStores({ apple, youtube });
+  assert.equal(both.written[0].youtubeId, "video000099");
+  assert.equal(both.written[0].secondTitle, "Spring Promise");
+  assert.equal((await runWithStores({ apple: down })).written[0].youtubeId, "video000001");
+  assert.equal((await runWithStores({ apple, youtube: down })).written[0].secondTitle, "Spring Promise");
+});
+
+const oldLinks = JSON.stringify({
+  searches: { day: "", count: 0 },
+  songs: { 71: { youtubeId: "video000071", checkedAt: "2026-10-01" }, 72: { youtubeId: "video000072", checkedAt: NOW } },
+});
+
+test("corrections override old answers without checking or searching, removal restores searches", async () => {
+  const first = await runWithStores({ links: oldLinks, linkCorrections: '{"71":"video000088","72":""}' });
+  assert.deepEqual(first.problems, []);
+  assert.equal(first.written[0].youtubeId, "video000088");
+  assert.equal("youtubeId" in first.written[1], false);
+  const calls = first.web.other.map(({ address }) => new URL(address)).filter((url) => url.hostname === "www.googleapis.com");
+  assert.equal(calls.length, 90);
+  assert.ok(calls.every((url) => url.pathname.endsWith("/search") && url.searchParams.get("q").startsWith("Paper")));
+  const { songs } = JSON.parse(await first.stored("links.json"));
+  assert.equal("71" in songs || "72" in songs, false);
+
+  await writeFile(first.linkCorrectionsFile, "{}");
+  first.web.other.length = 0;
+  const next = await run(first.web, {
+    dataFolder: first.folder, mode: "manual", linkCorrectionsFile: first.linkCorrectionsFile,
+    now: () => new Date("2026-12-30T05:17:00Z"),
+  });
+  const chart = await next.chart(CODES[0]);
+  assert.deepEqual(chart.songs.slice(0, 2).map((song) => song.youtubeId), ["video000001", "video000001"]);
+});
+
+test("damaged link corrections fail the run without spending quota or losing known links", async () => {
+  for (const linkCorrections of ["{", "[]", '{"71":"short"}', '{"71":12345678901}', '{"oops":""}']) {
+    const result = await runWithStores({ links: oldLinks, linkCorrections });
+    assert.deepEqual(result.problems, [{ message: "The stored link corrections are damaged", fails: true }]);
+    assert.equal(result.written[0].youtubeId, "video000071");
+    assert.equal(await result.stored("links.json"), oldLinks);
+    assert.ok(result.web.other.every(({ address }) => !address.includes("googleapis")));
+  }
+});
+
+test("damaged Apple storage only removes missing IDs and skips searches", async () => {
+  const state = JSON.parse(oldLinks);
+  state.songs[72].checkedAt = state.songs[71].checkedAt;
+  const items = [{ id: "video000071" }];
+  const youtube = () => Response.json({ items, pageInfo: { totalResults: 1 } });
+  const result = await runWithStores({ titles: "{", links: JSON.stringify(state), youtube });
+  assert.deepEqual(result.problems, [{ message: "The stored titles are damaged", fails: true }]);
+  assert.equal(result.web.other.length, 1);
+  assert.equal(result.written[0].youtubeId, "video000071");
+  assert.equal("youtubeId" in result.written[1], false);
+  state.songs[71].checkedAt = NOW;
+  delete state.songs[72];
+  assert.deepEqual(JSON.parse(await result.stored("links.json")), state);
+});
+
+test("title filling stops at 60 minutes and leaves links until minute 70", async () => {
+  let time = Date.parse(NOW);
+  const songs = sampleSongs();
+  for (const song of songs.slice(0, 3)) song.title = "별빛";
+  const web = pretendWeb({
+    pages: { [CODES[0]]: samplePage(songs, "2026.12.28") },
+    apple: () => {
+      time += 30 * 60_000;
+      return Response.json({ results: [] });
+    },
+    youtube: () => {
+      time += 5 * 60_000;
+      return Response.json({ items: [] });
+    },
+  });
+  await run(web, { now: () => new Date(time) });
+  assert.deepEqual(web.other.map(({ address }) => new URL(address).hostname),
+    ["itunes.apple.com", "itunes.apple.com", "www.googleapis.com", "www.googleapis.com"]);
+});
+
+test("valid link corrections survive damaged link storage", async () => {
+  const result = await runWithStores({ links: "{", linkCorrections: '{"71":"video000088","72":""}' });
+  assert.equal(result.written[0].youtubeId, "video000088");
+  assert.equal("youtubeId" in result.written[1], false);
+  assert.deepEqual(result.problems, [{ message: "The stored links are damaged", fails: true }]);
 });

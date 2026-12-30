@@ -57,6 +57,35 @@ Without a YouTube key it still writes the charts, but ends as failed.
 | `LAST_TRY` | `true` fails the run if a chart is still old |
 | `FAIL_GENRE` | A genre code to treat as failed |
 
+## Correct a YouTube link
+
+A YouTube search can pick the wrong video.
+Unless the song itself names the version, the job skips reactions, covers, karaoke, instrumentals (Inst. or MR), fancams, fan recordings, behind-the-scenes clips, teasers, trailers, previews, dance practices, nightcore, sped-up or slowed tracks, loops and hour-long versions.
+It also accepts covers on the artist's own channel.
+A label alone in brackets does not count as another song title.
+Lyric uploads rank below music videos even on Topic channels.
+
+Every 25 days the job checks whether YouTube still lists the video ID.
+It keeps the link if the ID is still there.
+
+The owner can correct a match by adding the song number and the right video ID to `jobs/corrections/links.json`.
+The owner’s choice always wins.
+If the file is damaged, the run fails and all link work stops until the owner fixes it, even when every chart is current.
+
+```json
+{
+    "12345678": "video000001"
+}
+```
+
+The song number is `songNumber` in the chart file.
+Copy the 11 characters after `watch?v=` in the YouTube address.
+An empty text (`""`) leaves the song without a video ID in the chart file.
+A coming feature on the site will open a YouTube search for songs without a video ID.
+The job skips searches and checks for songs in this file.
+Remove the entry to let the job search again.
+The change shows after the next run that fetches a chart with that song.
+
 ## Correct a second title
 
 Add the song number and the right title to `jobs/corrections/titles.json`:
@@ -91,6 +120,7 @@ Open the run on the Actions page: the reason is at the top, or in the log of the
 | `Chart <code> failed: asked to fail` | The test below | Nothing |
 | `The genre to fail is not in the genre list` | The test below was started with a wrong code | Use a code from `frontend/src/data/genres.json` |
 | `YouTube key: <reason>` | The key is missing, wrong or not allowed | Repeat "YouTube key" below |
+| `The stored link corrections are damaged` | `jobs/corrections/links.json` has a mistake, such as a bad song number or video ID | Correct the file |
 | `The stored title corrections are damaged` | `jobs/corrections/titles.json` has a mistake, such as a comma too many | Correct the file |
 | `The stored links are damaged` or `The stored titles are damaged` | A file in `state/` on the `chart-data` branch is broken | See "Repair a stored file" below |
 | `Links stopped` or `Titles stopped` | A stored file has a bad entry, or an error the job does not know | See "Repair a stored file" below. If that does not help, the job needs a change |
@@ -111,8 +141,10 @@ A warning such as `YouTube limit` does not fail the run.
 - After `The stored titles are damaged` or `Titles stopped`, repair `titles.json`.
 
 The job never replaces a file it calls damaged, so the newest version of that file is the broken one.
-While the links file is damaged, new charts carry no YouTube links.
+While the links file is damaged, new charts still show valid corrections from `jobs/corrections/links.json`.
+Other songs have no video ID.
 While the titles file is damaged, new charts carry no English titles from Apple.
+While the titles file is damaged, the job skips new YouTube searches but still checks whether linked videos exist.
 After `Links stopped` or `Titles stopped`, known links and titles still show, but several of the newest versions may be broken.
 
 1. On GitHub, open the `chart-data` branch.

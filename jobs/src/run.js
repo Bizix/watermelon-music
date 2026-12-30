@@ -6,13 +6,21 @@ import { isObject, readJson, writeJson } from "./files.js";
 import { emptyLinks, isLinks, updateLinks } from "./links.js";
 import { ChartError, fetchChartPage, readChart } from "./melon.js";
 import { createApple, secondTitle, updateTitles } from "./titles.js";
-import { createYouTube } from "./youtube.js";
+import { createYouTube, isVideoId } from "./youtube.js";
 
 const PAGE_PAUSE_MS = 3_000;
-const FILL_LIMIT_MS = 70 * 60 * 1000;
+const TITLE_LIMIT_MS = 60 * 60 * 1000;
+const LINK_LIMIT_MS = 70 * 60 * 1000;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 const CORRECTIONS_FILE = fileURLToPath(new URL("../corrections/titles.json", import.meta.url));
+const LINK_CORRECTIONS_FILE = fileURLToPath(new URL("../corrections/links.json", import.meta.url));
+
+function isLinkCorrections(entries) {
+  return Object.entries(entries).every(
+    ([number, id]) => /^[1-9]\d*$/.test(number) && (id === "" || isVideoId(id)),
+  );
+}
 
 const seoulDay = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" });
 
@@ -34,6 +42,7 @@ export async function runJob({
   now,
   wait,
   correctionsFile = CORRECTIONS_FILE,
+  linkCorrectionsFile = LINK_CORRECTIONS_FILE,
 }) {
   if (forcedGenre && !genres.some(({ code }) => code === forcedGenre)) {
     throw new Error("The genre to fail is not in the genre list");
@@ -55,18 +64,27 @@ export async function runJob({
   const { accepted, failures } = await fetchCharts({ due, charts, forcedGenre, fetch, now, wait });
   for (const chart of accepted) charts.set(chart.genre, chart);
 
+  const overrides = await readStore(linkCorrectionsFile, {}, "link corrections", problems, isLinkCorrections);
   if (accepted.length) {
-    const outOfTime = () => now().getTime() - started >= FILL_LIMIT_MS;
-    const inUse = new Set([...charts.values()].flatMap((chart) => chart?.songs.map((song) => song.songNumber) ?? []));
-    const shared = { accepted, inUse, dataFolder, problems, fetch, now, outOfTime };
+    const deadline = (limit) => () => now().getTime() - started >= limit;
+    const inUse = new Set();
+    for (const chart of charts.values()) {
+      for (const song of chart?.songs ?? []) inUse.add(song.songNumber);
+    }
+    const shared = { accepted, inUse, dataFolder, problems, fetch, now };
 
-    const links = await fillLinks({ ...shared, key });
-    const { titles, corrections } = await fillTitles({ ...shared, wait, correctionsFile });
+    const { titles, corrections } = await fillTitles({
+      ...shared, wait, correctionsFile, outOfTime: deadline(TITLE_LIMIT_MS),
+    });
+
+    const links = await fillLinks({
+      ...shared, key, titles, corrections: overrides, outOfTime: deadline(LINK_LIMIT_MS),
+    });
 
     for (const chart of accepted) {
       const songs = chart.songs.map((song) => {
-        const second = secondTitle(song, { corrections, apple: titles[song.songNumber]?.apple });
-        const youtubeId = links.songs[song.songNumber]?.youtubeId;
+        const second = secondTitle(song, { corrections, apple: titles?.[song.songNumber]?.apple });
+        const youtubeId = overrides?.[song.songNumber] ?? links.songs[song.songNumber]?.youtubeId;
         return { ...song, ...(second && { secondTitle: second }), ...(youtubeId && { youtubeId }) };
       });
       await writeJson(chartFile(chart.genre), { ...chart, songs });
@@ -131,10 +149,10 @@ async function fetchCharts({ due, charts, forcedGenre, fetch, now, wait }) {
   return { accepted: accepted.filter((chart) => !failures.has(chart.genre)), failures };
 }
 
-async function fillLinks({ accepted, inUse, dataFolder, problems, fetch, now, outOfTime, key }) {
+async function fillLinks({ accepted, inUse, dataFolder, problems, fetch, now, outOfTime, key, titles, corrections }) {
   const file = path.join(dataFolder, "state", "links.json");
   const state = await readStore(file, emptyLinks(), "links", problems, isLinks);
-  if (!state) return emptyLinks();
+  if (!state || !corrections) return state ?? emptyLinks();
 
   try {
     problems.push(
@@ -142,6 +160,8 @@ async function fillLinks({ accepted, inUse, dataFolder, problems, fetch, now, ou
         state,
         charts: accepted,
         inUse,
+        titles,
+        corrections,
         youtube: createYouTube({ key, fetch }),
         now,
         outOfTime,
@@ -178,7 +198,7 @@ async function fillTitles({ accepted, inUse, dataFolder, problems, fetch, now, o
       problems.push({ message: `Titles stopped: unexpected ${error.name}`, fails: true });
     }
   }
-  return { titles: titles ?? {}, corrections: corrections ?? {} };
+  return { titles, corrections: corrections ?? {} };
 }
 
 /** Reads a file with known results. A damaged one is left alone and reported, and gives null. */

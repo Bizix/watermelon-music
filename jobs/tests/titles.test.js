@@ -223,3 +223,11 @@ test("stops asking when the run is out of time", async () => {
   const { asked } = await update({ songs: [song(1)], findTitle: async () => null, outOfTime: () => true });
   assert.deepEqual(asked, []);
 });
+
+test("Apple artist aliases keep trailing names but exclude bracket fragments", () => {
+  assert.equal(sameArtist("(Q)Stone", "Q"), false);
+  assert.equal(sameArtist("Tin(Fog)Kites", "Fog"), false);
+  assert.equal(sameArtist("(Q)Stone", "QStone"), true);
+  assert.equal(sameArtist("달빛단(T.K.)", "T.K."), true);
+  assert.equal(sameArtist("달빛단 (Tin Kites)", "Tin Kites"), true);
+});

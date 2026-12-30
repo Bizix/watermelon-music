@@ -3,7 +3,20 @@ import { romanize } from "es-hangul";
 import artistNames from "../../frontend/src/data/artistNames.json" with { type: "json" };
 
 const HANGUL = /\p{Script=Hangul}/u;
-const MIN_CONSONANTS = 2;
+const VIDEO_WORD = /\b(?:channel|music|song|official|video|audio|lyrics|records|entertainment|the|then)\b/i;
+
+/** Fold Latin accents, recompose Hangul and separate joined names such as 한서린Official. */
+export function videoText(text) {
+  return text.normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu, "$1").normalize("NFC")
+    .replace(/(?<=\p{Script=Hangul})(?=\p{Script=Latin})|(?<=\p{Script=Latin})(?=\p{Script=Hangul})/gu, " ");
+}
+
+// A shared Latin spelling cannot identify a single Korean artist.
+const koreanByLatin = new Map();
+for (const [korean, latin] of Object.entries(artistNames)) {
+  const key = plainLetters(latin);
+  koreanByLatin.set(key, koreanByLatin.has(key) ? null : plainLetters(korean));
+}
 
 // Usual spellings of surnames that differ from the strict romanization in their consonants.
 const SURNAMES = {
@@ -23,18 +36,46 @@ const SURNAMES = {
 
 /** True when one of Melon's artists and one of Apple's are the same by name or by sound. */
 export function sameArtist(melonArtist, appleArtist) {
-  const appleNames = splitNames(appleArtist);
-  const spelled = new Set(appleNames.map(plainLetters).filter(Boolean));
-  const sounded = new Set(appleNames.map(consonants).filter((sound) => sound.length >= MIN_CONSONANTS));
+  return matchesNames(melonArtist, splitNames(appleArtist), false, 2);
+}
+
+export function artistChannel(artist, channel) {
+  const name = plainLetters(channel.replace(/\bofficial\b/gi, ""));
+  if (matchesNames(artist, [name], true)) return true;
+
+  // A channel can repeat the same name in Korean and Latin, in either order.
+  const spellings = name.match(/\p{Script=Hangul}+|[^\p{Script=Hangul}]+/gu) ?? [];
+  return spellings.length === 2 && spellings.every((part) => matchesNames(artist, [part], true));
+}
+
+/** A video can name the artist in Korean too. Compare whole words, including multi-word names. */
+export function mentionsArtist(artist, text) {
+  const words = videoText(text).match(/[\p{L}\p{N}]+/gu) ?? [];
+  const names = [];
+  for (let i = 0; i < words.length; i++) {
+    for (let size = 1; size <= 6 && i + size <= words.length; size++) {
+      names.push(words.slice(i, i + size).join(" "));
+    }
+  }
+  return matchesNames(artist, names, true, 3);
+}
+
+function matchesNames(melonArtist, names, allowHangul, minConsonants) {
+  const spelled = new Set(names.map(plainLetters).filter(Boolean));
+  // Metadata is weak evidence by sound, but can still be an exact name.
+  const candidates = allowHangul ? names.filter((name) => !VIDEO_WORD.test(name)) : names;
+  const sounded = minConsonants && new Set(candidates.map(consonants).filter((sound) => sound.length >= minConsonants));
 
   return splitNames(melonArtist).some((name) => {
     const forms = nameForms(name);
     const known = forms.filter((form) => Object.hasOwn(artistNames, form)).map((form) => artistNames[form]);
-    const latin = [...forms.filter((form) => !HANGUL.test(form)), ...known];
-    if (latin.some((form) => spelled.has(plainLetters(form)))) return true;
+    const spellings = [...forms.filter((form) => allowHangul || !HANGUL.test(form)), ...known];
+    if (spellings.some((form) => spelled.has(plainLetters(form)))) return true;
+    if (allowHangul && forms.some((form) => spelled.has(koreanByLatin.get(plainLetters(form))))) return true;
 
     // Sound is only a guess, so a known English name rules it out.
-    return !known.length && forms.some((form) => HANGUL.test(form) && soundsOf(form).some((sound) => sounded.has(sound)));
+    if (!sounded || known.length) return false;
+    return forms.some((form) => HANGUL.test(form) && soundsOf(form).some((sound) => sounded.has(sound)));
   });
 }
 
@@ -44,11 +85,15 @@ function splitNames(text) {
   return [whole, ...whole.split(/\s*(?:,|&|\sx\s|\bfeat\.|\bwith\b)\s*/i)].filter(Boolean);
 }
 
-/** The name itself, and the parts inside and outside its brackets. */
+/** Only trailing brackets introduce an alias. */
 function nameForms(name) {
-  const inside = [...name.matchAll(/\(([^)]+)\)/g)].map((match) => match[1].trim());
+  const alias = name.match(/^.+\(([^()]+)\)$/)?.[1].trim();
   const outside = name.replace(/\([^)]*\)/g, " ").trim();
-  return [name, outside, ...inside].filter(Boolean);
+  return [name, outside, alias].filter(Boolean);
+}
+
+export function videoArtistNames(artist) {
+  return splitNames(artist).flatMap(nameForms);
 }
 
 function soundsOf(name) {
@@ -80,5 +125,5 @@ function consonants(name) {
 }
 
 function plainLetters(text) {
-  return text.normalize("NFKD").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu, "");
+  return text.normalize("NFKD").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu, "").normalize("NFC");
 }

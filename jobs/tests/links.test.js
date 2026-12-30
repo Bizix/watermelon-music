@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { registerHooks } from "node:module";
 import { test } from "node:test";
 
 import { emptyLinks, updateLinks } from "../src/links.js";
@@ -29,7 +30,7 @@ function pretendYouTube({ dead = [], nothingFor = [], refuse } = {}) {
       searches.push(words);
       const found = !nothingFor.some((title) => words.startsWith(`${title} `));
       const id = video(9000 + searches.length);
-      return Response.json({ items: found ? [{ id: { videoId: id } }] : [] });
+      return Response.json({ items: found ? [{ id: { videoId: id }, snippet: { title: words, channelTitle: "Mina Vale" } }] : [] });
     }
 
     const ids = url.searchParams.get("id").split(",");
@@ -144,6 +145,7 @@ test("asks about at most 50 links at a time", async () => {
 
 test("a partial, broken or failed answer marks nothing dead", async () => {
   const answers = [
+    () => Response.json({ items: [{ id: video(2) }], pageInfo: { totalResults: 1 } }),
     () => Response.json({ items: [], pageInfo: { totalResults: 1 } }),
     () => Response.json({ items: [] }),
     () => Response.json({}),
@@ -286,8 +288,431 @@ test("a key that cannot be sent fails the run and is not repeated", async () => 
 
 test("a video ID in the wrong form counts as nothing found", async () => {
   for (const videoId of ["short", "video000001&x=1", undefined]) {
-    const web = pretendYouTube({ refuse: () => Response.json({ items: [{ id: { videoId } }] }) });
+    const web = pretendYouTube({ refuse: () => Response.json({ items: [{ id: { videoId }, snippet: { title: "Song 1", channelTitle: "Mina Vale" } }] }) });
     const { state } = await update({ charts: [[song(1)]], web });
     assert.deepEqual(state.songs, { 1: { searchedAt: NOON } });
   }
+});
+
+function result(number, title, channelTitle = "Dusk Records") {
+  return { id: { videoId: video(number) }, snippet: { title, channelTitle } };
+}
+
+async function choose(items, track = song(1), apple) {
+  const web = pretendYouTube({ refuse: () => Response.json({ items }) });
+  const { state, problems } = await update({
+    charts: [[track]], web, titles: { [track.songNumber]: { apple } },
+  });
+  assert.deepEqual(problems, []);
+  assert.equal(web.requests.length, 1);
+  assert.equal(new URL(web.requests[0].address).searchParams.get("maxResults"), "10");
+  return state.songs[track.songNumber]?.youtubeId;
+}
+
+test("checks title and artist independently, even when only the tenth result matches", async () => {
+  const items = [
+    result(1, "Song 1 Official", "Another Artist"),
+    result(2, "Song 2", "Mina Vale"),
+    ...Array(7).fill(result(3, "Unrelated")),
+    result(10, "MINA-VALE Song 1"),
+  ];
+  assert.equal(await choose(items), video(10));
+});
+
+test("matches clean titles, Latin brackets and Apple titles with a credited artist", async () => {
+  const track = { ...song(1), artist: "한서린, Mina Vale", title: "별빛 아래 (Night Glow) (Feat. River)" };
+  for (const item of [
+    result(1, "NIGHT-glow", "Han Seo Rin - Topic"),
+    result(1, "별빛아래", "한서린"),
+    result(1, "Mina Vale - Star Fall"),
+  ]) assert.equal(await choose([item], track, "Starfall"), video(1));
+  assert.equal(await choose([result(1, "Quiet Lights", "Mina Vale")], {
+    ...track, title: "Quiet Lights Part.2",
+  }), video(1));
+  assert.equal(await choose([result(1, "River", "Mina Vale")], track), undefined);
+  assert.equal(await choose([result(1, "Skyward", "Mina Vale")], {
+    ...track, title: "Skyward (feat. River) - Clean Ver.",
+  }), video(1));
+});
+
+test("decodes search titles and channels as text", async () => {
+  const track = { ...song(1), title: "It's Light & Air", artist: "Cloud's Pine" };
+  const item = result(1, "&quot;It&#39;s Light &amp; Air&quot;", "Cloud&#39;s Pine - Topic");
+  assert.equal(await choose([item], track), video(1));
+});
+
+test("short titles end at whole words on both sides", async () => {
+  for (const [title, wrong] of [["With", "Without"], ["With", "Herewith"], ["0+0", "10+01"]]) {
+    const track = { ...song(1), title };
+    assert.equal(await choose([result(1, wrong, track.artist)], track), undefined);
+    assert.equal(await choose([result(2, "[" + title + "]", track.artist)], track), video(2));
+  }
+});
+
+test("rejects other content in English and Korean, even on a marked video", async () => {
+  for (const note of [
+    "Reaction", "Cover", "Karaoke", "Instrumental", "MR", "Fancam", "Behind the Scenes", "Making",
+    "Teaser", "Dance Practice", "Sped Up", "Slowed", "1-hour loop", "BH2ND",
+    "리액션", "커버", "노래방", "반주", "직캠", "비하인드", "메이킹", "티저", "안무 연습", "배속", "느리게", "1시간",
+  ]) {
+    assert.equal(await choose([result(1, "Mina Vale Song 1 MV " + note)]), undefined, note);
+  }
+  assert.equal(await choose([result(1, "Song 1 함께한 시간", "Mina Vale")]), video(1));
+});
+
+test("allows the song's own description and the artist's cover only for that exception", async () => {
+  const item = result(1, "Mina Vale Song 1 (Instrumental)");
+  assert.equal(await choose([item], { ...song(1), title: "Song 1 (Inst.)" }), video(1));
+  assert.equal(await choose([result(1, "Song 1 Cover", "Mina Vale")]), video(1));
+  assert.equal(await choose([result(1, "Song 1 Cover", "Mina Vale Fans")]), undefined);
+  assert.equal(await choose([result(1, "Song 1 Cover Reaction", "Mina Vale")]), undefined);
+});
+
+test("prefers marked videos and Topic audio, then ordinary uploads, then live, in order", async () => {
+  const live = result(1, "Song 1 Official Live", "Mina Vale");
+  const other = result(2, "Mina Vale Song 1 Lyrics");
+  const official = result(4, "Song 1 Official Audio", "Mina Vale");
+  for (const item of [
+    result(3, "Mina Vale Song 1 MV"), result(3, "Mina Vale Song 1 M/V"),
+    result(3, "Mina Vale Song 1 Music Video"), result(3, "Song 1", "Mina Vale - Topic"),
+    result(3, "Song 1 Official Audio", "Mina Vale"),
+  ]) assert.equal(await choose([live, other, item, official]), video(3));
+  assert.equal(await choose([live]), video(1));
+  assert.equal(await choose([result(1, "Song 1 라이브", "Mina Vale"), other]), video(2));
+});
+
+test("a lyric upload loses to a later MV even on an unfamiliar channel", async () => {
+  const lyrics = result(1, "Mina Vale Song 1 Lyrics", "Lantern Fans");
+  const mv = result(2, "Mina Vale Song 1 MV", "QXZ9");
+  assert.equal(await choose([lyrics, mv]), video(2));
+  assert.equal(await choose([mv, result(3, "Song 1 Official", "Mina Vale")]), video(2));
+});
+
+test("Topic lyrics lose to a later music video", async () => {
+  const lyrics = result(1, "Song 1 Official Lyric Visualizer", "Mina Vale - Topic");
+  assert.equal(await choose([lyrics, result(2, "Mina Vale Song 1 MV")]), video(2));
+  assert.equal(await choose([lyrics, result(3, "Mina Vale Song 1 Live")]), video(1));
+});
+
+test("official lyrics tie ordinary uploads and beat live performances", async () => {
+  const ordinary = result(1, "Mina Vale Song 1", "Paper Sky");
+  const live = result(3, "Mina Vale Song 1 Live");
+  for (const note of ["Lyrics", "Lyric Video", "Lyric Visualizer", "Color Coded", "가사"]) {
+    const lyrics = result(2, "Mina Vale Song 1 (Official " + note + ")", "Paper Music");
+    assert.equal(await choose([lyrics, result(4, "Mina Vale Song 1 MV")]), video(4), note);
+    assert.equal(await choose([ordinary, lyrics]), video(1), note);
+    assert.equal(await choose([lyrics, ordinary]), video(2), note);
+    assert.equal(await choose([live, lyrics]), video(2), note);
+  }
+});
+
+test("artist covers allow both spellings together but no extra channel words", async () => {
+  const track = { ...song(1), artist: "한서린 (Han Seo Rin)" };
+  for (const channel of ["한서린 Han Seo Rin", "Official Han Seo Rin (한서린)", "한서린 Han Seo Rin Official"]) {
+    assert.equal(await choose([result(1, "Song 1 Cover", channel)], track), video(1), channel);
+    assert.equal(await choose([result(1, "Song 1 Cover", channel + " Fans")], track), undefined, channel);
+  }
+});
+
+test("an unmatched search waits 30 days", async () => {
+  const web = pretendYouTube({ refuse: () => Response.json({ items: [result(1, "Wrong")] }) });
+  const charts = [[song(1)]];
+  const { state } = await update({ charts, web });
+  assert.deepEqual(state.songs[1], { searchedAt: NOON });
+  await update({ state, charts, web, time: daysBefore(-29) });
+  assert.equal(web.requests.length, 1);
+  await update({ state, charts, web, time: daysBefore(-30) });
+  assert.equal(web.requests.length, 2);
+});
+
+test("at 25 days only the ID matters, even if the video was renamed", async () => {
+  const state = dueLinks(1);
+  state.songs[1].checkedAt = daysBefore(25);
+  const items = [{ id: video(1), snippet: { title: "Renamed", channelTitle: "Other" } }];
+  const web = pretendYouTube({ refuse: () => Response.json({ items, pageInfo: { totalResults: 1 } }) });
+  await update({ state, alsoInUse: ["1"], web });
+  assert.deepEqual(state.songs[1], { youtubeId: video(1), checkedAt: NOON });
+  assert.equal(new URL(web.requests[0].address).searchParams.get("part"), "id");
+});
+
+for (const [reason, answer] of [
+  ["nextPageToken", { nextPageToken: "more", pageInfo: { totalResults: 1 } }],
+  ["prevPageToken", { prevPageToken: "earlier", pageInfo: { totalResults: 1 } }],
+  ["mismatched total", { pageInfo: { totalResults: 2 } }],
+]) {
+  test("preserves every link and check date on a partial answer: " + reason, async () => {
+    const state = dueLinks(2);
+    const before = structuredClone(state);
+    const items = [{ id: video(1), snippet: { title: "Song 1", channelTitle: "Mina Vale" } }];
+    const web = pretendYouTube({ refuse: () => Response.json({ items, ...answer }) });
+    const { problems } = await update({ state, alsoInUse: ["1", "2"], web });
+    assert.deepEqual(state, before);
+    assert.deepEqual(problems, [{ message: "YouTube unavailable: partial answer", fails: false }]);
+  });
+}
+
+test("does not start a recheck after the shared deadline", async () => {
+  const web = pretendYouTube();
+  await update({ state: dueLinks(1), charts: [[song(1)]], web, outOfTime: () => true });
+  assert.equal(web.requests.length, 0);
+});
+
+test("video sound matches need three consonants, exact short names still match", async () => {
+  const track = { ...song(1), artist: "민" };
+  assert.equal(await choose([result(1, "Moon Song 1")], track), undefined);
+  assert.equal(await choose([result(1, "민 Song 1")], track), video(1));
+  assert.equal(await choose([result(1, "Song 1", "Li")], { ...track, artist: "Li" }), video(1));
+  assert.equal(await choose([result(1, "Han Seo Rin Song 1")], { ...track, artist: "한서린" }), video(1));
+});
+
+test("sound alone never proves an artist owns a cover channel", async () => {
+  const track = { ...song(1), artist: "한서린" };
+  const cover = result(1, "한서린 Song 1 Cover", "Han Seo Rin");
+  assert.equal(await choose([cover], track), undefined);
+  assert.equal(await choose([cover], { ...track, artist: "한서린 (Han Seo Rin)" }), video(1));
+});
+
+for (const [title, wrong] of [["Light", "Moonlight"], ["Song 1", "Song 10"]]) {
+  test("long title boundary for " + title, async () => {
+    const track = { ...song(1), title };
+    assert.equal(await choose([result(1, wrong, track.artist)], track), undefined);
+    assert.equal(await choose([result(1, title + "!", track.artist)], track), video(1));
+  });
+}
+
+test("one Latin letter in brackets is a video title", async () => {
+  assert.equal(await choose([result(1, "Mina Vale X")], { ...song(1), title: "별 (X)" }), video(1));
+});
+
+test("a title containing Cover does not excuse another Cover label", async () => {
+  const track = { ...song(1), title: "Under Cover" };
+  assert.equal(await choose([result(1, "Mina Vale Under Cover")], track), video(1));
+  const extra = result(1, "Mina Vale Under Cover (Cover)");
+  assert.equal(await choose([extra], track), undefined);
+  assert.equal(await choose([extra], { ...track, title: "별 (Under Cover)" }), undefined);
+});
+
+test("Live in a song name does not demote its MV", async () => {
+  const track = { ...song(1), title: "How to Live" };
+  const ordinary = result(1, "Mina Vale How to Live");
+  const mv = result(2, "Mina Vale How-to-Live MV");
+  assert.equal(await choose([ordinary, mv], track), video(2));
+  assert.equal(await choose([result(3, "Mina Vale How to Live (Live)"), ordinary], track), video(1));
+  assert.equal(await choose([result(4, "Mina Vale Song 1 Live")], { ...song(1), title: "Song 1 (Live)" }), video(4));
+});
+
+for (const label of [
+  "reacting to", "reacts", "fan recorded", "fan recording", "speed down", "speed up",
+  "0.75x", "1.25×", "1.25x", "60 minutes", "60 min",
+]) {
+  test("rejects an upload label unless it belongs to the title: " + label, async () => {
+    const upload = result(1, "Mina Vale Song 1 " + label + " Official");
+    assert.equal(await choose([upload, result(2, "Mina Vale Song 1 MV")]), video(2));
+    assert.equal(await choose([upload]), undefined);
+    assert.equal(await choose([upload], { ...song(1), title: "Song 1 " + label }), video(1));
+  });
+}
+
+for (const label of [
+  "Behind the Scenes", "Making Of", "1-hour loop", "Teaser", "Cover", "Live", "Inst.",
+  "Sped Up", "Slowed", "Dance Practice", "Reaction", "Fan Recording", "Fancam",
+]) {
+  test("a bracketed label alone cannot identify the song: " + label, async () => {
+    const track = { ...song(1), title: "별 (" + label + ")" };
+    assert.equal(await choose([result(1, "Other (" + label + ")", track.artist)], track), undefined, label);
+    assert.equal(await choose([result(2, "별 (" + label + ")", track.artist)], track), video(2), label);
+  });
+}
+
+test("X needs a title separate from the collaboration credit", async () => {
+  const track = { ...song(1), title: "X", artist: "Mina Vale, River" };
+  assert.equal(await choose([result(1, "Mina Vale x River - Other MV")], track), undefined);
+  assert.equal(await choose([result(2, "Mina Vale x River - X MV")], track), video(2));
+});
+
+test("a repeated ID preserves every link and stops searches", async () => {
+  const state = dueLinks(2);
+  const before = structuredClone(state);
+  const item = { id: video(1) };
+  const web = pretendYouTube({ refuse: () => Response.json({ items: [item, item], pageInfo: { totalResults: 2 } }) });
+  const { problems } = await update({ state, charts: [songs(1, 3)], web });
+  assert.deepEqual(state, before);
+  assert.match(problems[0].message, /YouTube unavailable/);
+  assert.equal(web.requests.length, 1);
+});
+
+test("an echoed all-letter key is absent from error reasons", async () => {
+  const key = "InventedTestKey";
+  const web = pretendYouTube({ refuse: () => googleError(403, key, "Prefix" + key) });
+  const youtube = createYouTube({ key, fetch: web.fetch });
+  const { problems } = await update({ charts: [[song(1)]], web, youtube });
+  assert.equal(problems[0].message.includes(key), false);
+  assert.equal(problems[0].fails, true);
+});
+
+test("day 24 is too early for a recheck", async () => {
+  const state = dueLinks(1);
+  state.songs[1].checkedAt = daysBefore(24);
+  const web = pretendYouTube();
+  await update({ state, charts: [[song(1)]], web });
+  assert.equal(web.requests.length, 0);
+});
+
+test("search requests the snippet part", async () => {
+  const web = pretendYouTube();
+  await update({ charts: [[song(1)]], web });
+  assert.equal(new URL(web.requests[0].address).searchParams.get("part"), "snippet");
+});
+
+for (const marker of ["M/V", "MV"]) {
+  test("video marker cannot prove an artist or title: " + marker, async () => {
+    const item = result(1, "Mina Vale Song 1 [" + marker + "]");
+    const name = marker === "M/V" ? "V" : "MV";
+    assert.equal(await choose([item], { ...song(1), artist: name }), undefined);
+    assert.equal(await choose([item], { ...song(1), title: name }), undefined);
+    assert.equal(await choose([result(2, "Song 1", marker)], { ...song(1), artist: name }), undefined);
+  });
+}
+
+test("self-titled songs need separate artist evidence", async () => {
+  const track = { ...song(1), title: "Mina Vale" };
+  assert.equal(await choose([result(1, "Mina Vale MV")], track), undefined);
+  assert.equal(await choose([result(2, "Mina Vale - Mina Vale MV")], track), video(2));
+  assert.equal(await choose([result(3, "Mina Vale MV", "Mina Vale")], track), video(3));
+});
+
+test("repeated whole titles leave separate Cover and Live labels intact", async () => {
+  const track = { ...song(1), title: "Under Cover" };
+  const repeated = "Mina Vale Under Cover / UNDER-COVER";
+  assert.equal(await choose([result(1, repeated)], track), video(1));
+  assert.equal(await choose([result(2, repeated + " Cover")], track), undefined);
+  assert.equal(await choose([result(3, "Mina Vale Under Cover Thunder Cover")], track), undefined);
+
+  const live = { ...track, title: "How to Live" };
+  const other = result(1, "Mina Vale How to Live");
+  const title = "Mina Vale How to Live / How-to-Live MV";
+  assert.equal(await choose([other, result(2, title)], live), video(2));
+  assert.equal(await choose([result(2, title + " Live"), other], live), video(1));
+});
+
+test("bracket titles are removed along with the main name", async () => {
+  const track = { ...song(1), title: "별 (Under Cover)" };
+  const title = "Mina Vale 별 (Under Cover) Under-Cover";
+  assert.equal(await choose([result(1, title)], track), video(1));
+  assert.equal(await choose([result(2, title + " Cover")], track), undefined);
+
+  const live = { ...song(1), title: "별 (How to Live)" };
+  const other = result(1, "Mina Vale 별");
+  const mv = "Mina Vale 별 (How to Live) MV";
+  assert.equal(await choose([other, result(2, mv)], live), video(2));
+  assert.equal(await choose([result(2, mv + " Live"), other], live), video(1));
+});
+
+test("named instrumental version permits an instrumental label", async () => {
+  const track = { ...song(1), title: "Sky - Instrumental Ver." };
+  assert.equal(await choose([result(1, "Mina Vale Sky (Instrumental)")], track), video(1));
+});
+
+test("reverse artist lookup uses only unique spellings and only for videos", async (t) => {
+  const names = { 달빛단: "Tin Kites", 별빛단: "Bright Duo", 바람단: "Bright Duo" };
+  const hook = registerHooks({
+    resolve(specifier, context, next) {
+      if (!specifier.endsWith("/artistNames.json")) return next(specifier, context);
+      return { shortCircuit: true, url: "data:application/json," + encodeURIComponent(JSON.stringify(names)) };
+    },
+  });
+  t.after(() => hook.deregister());
+  const { mentionsArtist, artistChannel, sameArtist } = await import("../src/artistMatch.js?invented");
+  assert.equal(mentionsArtist("TIN KITES", "달빛단 Song 1"), true);
+  assert.equal(artistChannel("Tin Kites", "달빛단 Official"), true);
+  assert.equal(sameArtist("Tin Kites", "달빛단"), false);
+  for (const name of ["별빛단", "바람단"]) {
+    assert.equal(mentionsArtist("Bright Duo", name), false);
+    assert.equal(artistChannel("Bright Duo", name), false);
+  }
+});
+
+test("honorifics do not mark karaoke", async () => {
+  assert.equal(await choose([result(1, "Mina Vale Song 1 Mr. Harbor OST")]), video(1));
+  assert.equal(await choose([result(1, "Mr. Birch Song 1")], { ...song(1), artist: "Mr. Birch" }), video(1));
+  assert.equal(await choose([result(1, "Mina Vale Song 1 MR")]), undefined);
+});
+
+test("a collaboration after a number is not a speed multiplier", async () => {
+  const track = { ...song(1), artist: "Ridge 5, Ash" };
+  assert.equal(await choose([result(1, "Ridge 5 x Ash Song 1")], track), video(1));
+  assert.equal(await choose([result(1, "Ridge 5 Song 1 1.25x")], track), undefined);
+});
+
+test("only trailing artist brackets give a separate video name", async () => {
+  for (const [artist, fragment] of [["(Q)Stone", "Q"], ["(달빛)물결", "달빛"], ["Tin(Fog)Kites", "Fog"]]) {
+    assert.equal(await choose([result(1, fragment + " Song 1")], { ...song(1), artist }), undefined);
+  }
+  for (const [artist, alias] of [["달빛단(Tin Kites)", "Tin Kites"], ["Tin Kites(달빛단)", "달빛단"],
+    ["달빛단(T.K.)", "T.K."], ["Tin Kites (달빛단)", "달빛단"]]) {
+    assert.equal(await choose([result(1, alias + " Song 1")], { ...song(1), artist }), video(1));
+  }
+});
+
+test("Latin titles cannot match on bracket labels alone", async () => {
+  const track = { ...song(1), title: "Eighth (Explicit)" };
+  assert.equal(await choose([result(1, "Mina Vale Seventh (Explicit)")], track), undefined);
+  for (const title of ["별 (X)", "눈빛 (Snow Light)", "星 (Snow Light)", "ほし (Snow Light)"]) {
+    const alias = title.includes("(X)") ? "X" : "Snow Light";
+    assert.equal(await choose([result(1, "Mina Vale " + alias)], { ...track, title }), video(1));
+  }
+});
+
+for (const label of ["Behind", "Trailer", "Preview", "Nightcore", "Loop", "반복", "3 hours", "10-hour", "2시간"]) {
+  test("extra upload label " + label, async () => {
+    assert.equal(await choose([result(1, "Mina Vale Song 1 " + label)]), undefined);
+    const title = "Dream " + label;
+    assert.equal(await choose([result(1, "Mina Vale " + title)], { ...song(1), title }), video(1));
+    assert.equal(await choose([result(1, "Mina Vale Sky " + label)], {
+      ...song(1), title: "Sky (" + label + " Ver.)",
+    }), video(1));
+  });
+}
+
+test("a separate loop label still counts beside an artist name containing Loop", async () => {
+  const track = { ...song(1), artist: "Loop Garden" };
+  assert.equal(await choose([result(1, "Loop Garden Song 1 Loop")], track), undefined);
+  assert.equal(await choose([result(1, "Loop Garden Song 1")], track), video(1));
+});
+
+test("common video words do not supply an artist by sound", async () => {
+  const item = result(1, "Song 1 Official", "Channel");
+  assert.equal(await choose([item], { ...song(1), artist: "채널" }), undefined);
+  assert.equal(await choose([item], { ...song(1), artist: "Channel" }), video(1));
+  assert.equal(await choose([result(1, "Song 1 Music")], { ...song(1), artist: "뮤직" }), undefined);
+});
+
+test("Latin accents are optional on either side of a title match", async () => {
+  for (const [title, name] of [["Lúmina", "Lumina"], ["Deja Bleu", "Déjà Bleu"]]) {
+    assert.equal(await choose([result(1, "Mina Vale " + name)], { ...song(1), title }), video(1));
+  }
+});
+
+test("joined Korean and Latin text leaves the Korean name intact", async () => {
+  assert.equal(await choose([result(1, "Song 1", "한서린Official")], { ...song(1), artist: "한서린" }), video(1));
+  assert.equal(await choose([result(1, "Mina Vale 별Official")], { ...song(1), title: "별" }), video(1));
+});
+
+test("a refused song shared across charts only spends one search per run", async () => {
+  const web = pretendYouTube({
+    refuse: (url) => url.searchParams.get("q").startsWith("Song 1 ") && googleError(400, "invalidParameter"),
+  });
+  const charts = [[song(1)], [song(1)], [song(1), song(2)]];
+  const { state, problems } = await update({ charts, web });
+  assert.equal(problems.length, 1);
+  assert.equal(state.searches.count, 2);
+  assert.equal(state.songs[2].youtubeId, video(9001));
+  await update({ state, charts, web });
+  assert.equal(state.searches.count, 3);
+});
+
+test("a bracketed nightcore version allows its own label only", async () => {
+  const track = { ...song(1), title: "Sky (Nightcore)" };
+  assert.equal(await choose([result(1, "Mina Vale Sky Nightcore")], track), video(1));
+  assert.equal(await choose([result(1, "Mina Vale Sky Nightcore Trailer")], track), undefined);
 });

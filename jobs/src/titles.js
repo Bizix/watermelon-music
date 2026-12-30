@@ -44,7 +44,51 @@ export function secondTitle({ songNumber, title }, { corrections, apple }) {
 function readsInLatin(title) {
   const { outside, brackets } = splitBrackets(withoutNotes(title));
   if (!EAST_ASIAN.test(outside)) return true;
-  return brackets.some((text) => LATIN_WORD.test(text) && !EAST_ASIAN.test(text));
+  return brackets.some(isLatinTitle);
+}
+
+function isLatinTitle(text) {
+  return LATIN_WORD.test(text) && !EAST_ASIAN.test(text);
+}
+
+export const COVER = /\bcover(?:ed)?\b|커버/i;
+export const OTHER_CONTENT = [
+  /\b(?:reactions?|reacting\s+to|reacts)\b|리액션|리엑션/i,
+  /\bkaraoke\b|노래방|가라오케/i,
+  /\b(?:instrumental|inst|mr(?!\.\s*\p{L}))\b|반주/iu,
+  /\bfan[\s-]?(?:cam|record(?:ed|ing))\b|직캠|팬캠/i,
+  /\b(?:behind(?:[\s-]+the[\s-]+scenes)?|making(?:[\s-]+of)?|bh[2i]?nd)\b|비하인드|메이킹/i,
+  /\bteaser\b|티저/i,
+  /\btrailer\b/i,
+  /\bpreview\b/i,
+  /\bnightcore\b/i,
+  /\bloops?\b|반복/i,
+  /\bdance[\s-]*practice\b|안무\s*연습|안무\s*영상/i,
+  /\bspee?d[\s-]*(?:up|down)\b|\b\d+(?:\.\d+)?(?:x\b|×)|배속|빠르게/i,
+  /\bslowed\b|느리게/i,
+  /\b(?:\d+|one)[\s-]*(?:hours?|hrs?|h)\b(?:[\s-]+loops?\b)?|(?:\d+[\s-]*|(?<!\p{L})한\s*)시간|\b60[\s-]*min(?:ute)?s?\b|60\s*분/iu,
+];
+
+// A whole bracket can be a label. A title such as "Under Cover" still counts as a name.
+function isUploadLabel(text) {
+  return COVER.exec(text)?.[0] === text || OTHER_CONTENT.some((pattern) => pattern.exec(text)?.[0] === text);
+}
+
+const NAMED_VERSION = /\s+-\s+[^-()]+\s+ver(?:sion)?\.?$/i;
+
+export function videoTitles(title) {
+  // Strip named versions before the ordinary note rules leave just the adjective.
+  const base = title.replace(NAMED_VERSION, "");
+  const { outside, brackets } = splitBrackets(base);
+  const main = withoutNotes(outside);
+  if (!EAST_ASIAN.test(main)) return [main];
+  const names = brackets.filter((text) => {
+    if (CREDIT_NOTE.test(text) || isUploadLabel(text)) return false;
+    // "Live" alone is a note, but a bracketed title can end in that word.
+    if (isVersionNote(text) && !/\S\s+live$/i.test(text)) return false;
+    return isLatinTitle(text) || /^\p{Script=Latin}$/u.test(text);
+  });
+  return [main, ...names];
 }
 
 /** The title without credits and version notes, such as (feat. ...), (Inst.) or Part.2. */
@@ -63,6 +107,15 @@ function isNote(text) {
 
 function isVersionNote(text) {
   return VERSION_NOTE.test(text.replace(TRAILING_CREDIT, ""));
+}
+
+/** Only version notes can excuse a separate video label, never a title or a credit. */
+export function versionNotes(title) {
+  const { outside, brackets } = splitBrackets(title);
+  const base = outside.replace(TRAILING_CREDIT, "");
+  const trailing = base.match(NAMED_VERSION) ?? base.match(TRAILING_VERSION);
+  const notes = brackets.filter((text) => isVersionNote(text) || isUploadLabel(text));
+  return [trailing?.[0], ...notes].join(" ");
 }
 
 function isVersion(title) {
