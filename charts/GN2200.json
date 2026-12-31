@@ -1,8 +1,8 @@
 {
  "version": 1,
  "genre": "GN2200",
- "chartDate": "2026-12-29",
- "fetchedAt": "2026-12-30T12:48:20.803Z",
+ "chartDate": "2026-12-30",
+ "fetchedAt": "2026-12-31T13:01:39.273Z",
  "songs": [
   {
    "rank": 1,
@@ -18,7 +18,20 @@
   {
    "rank": 2,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "5400512",
+   "title": "Hello Mr. My Yesterday (명탐정 코난 10기 주제가 한국어버전)",
+   "artist": "애쉬그레이",
+   "album": "명탐정 코난 10기 주제가 'Hello Mr. My Yesterday'",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/84/263/2284263_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 3,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30220319",
    "title": "상어 가족",
@@ -26,17 +39,6 @@
    "album": "핑크퐁 동물동요",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/100/34/003/10034003_500.jpg?d3781fd34e1ee55e80ee380092058986/melon/resize/120/quality/80/optimize",
    "secondTitle": "Baby Shark"
-  },
-  {
-   "rank": 3,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "5400512",
-   "title": "Hello Mr. My Yesterday (명탐정 코난 10기 주제가 한국어버전)",
-   "artist": "애쉬그레이",
-   "album": "명탐정 코난 10기 주제가 'Hello Mr. My Yesterday'",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/84/263/2284263_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 4,
@@ -53,18 +55,8 @@
   {
    "rank": 5,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "4342899",
-   "title": "Let It Go",
-   "artist": "Idina Menzel",
-   "album": "Frozen (Original Motion Picture Soundtrack)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/067/2219067_500.jpg?75f377ead30f058c9c826c98002b5441/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 6,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "603580053",
    "title": "티니즈송",
@@ -74,10 +66,21 @@
    "secondTitle": "Tinijeusong"
   },
   {
+   "rank": 6,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "4342899",
+   "title": "Let It Go",
+   "artist": "Idina Menzel",
+   "album": "Frozen (Original Motion Picture Soundtrack)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/067/2219067_500.jpg?75f377ead30f058c9c826c98002b5441/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 7,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "603146296",
    "title": "Heart Stage",
@@ -88,8 +91,7 @@
   {
    "rank": 8,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "30863403",
    "title": "악어 떼",
@@ -101,8 +103,7 @@
   {
    "rank": 9,
    "movement": {
-    "type": "up",
-    "by": 3
+    "type": "same"
    },
    "songNumber": "8048711",
    "title": "Try Everything (From \"Zootopia\"/Soundtrack)",
@@ -113,8 +114,7 @@
   {
    "rank": 10,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "30863388",
    "title": "곰 세마리",
@@ -125,6 +125,19 @@
   },
   {
    "rank": 11,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "4687975",
+   "title": "바라밤",
+   "artist": "뽀로로",
+   "album": "뽀로로와 노래해요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/61/010/2261010_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Barabam"
+  },
+  {
+   "rank": 12,
    "movement": {
     "type": "down",
     "by": 1
@@ -137,34 +150,9 @@
    "secondTitle": "Beuramseu jajangga"
   },
   {
-   "rank": 12,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "32180585",
-   "title": "Into the Unknown (From \"Frozen 2\"/Soundtrack Version)",
-   "artist": "Idina Menzel, AURORA",
-   "album": "Frozen 2 (Original Motion Picture Soundtrack/Deluxe Edition)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/52/535/10352535_500.jpg?cfd67179295b0cd209fba033e22a7eb3/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 13,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "4687975",
-   "title": "바라밤",
-   "artist": "뽀로로",
-   "album": "뽀로로와 노래해요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/61/010/2261010_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Barabam"
-  },
-  {
-   "rank": 14,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "30863431",
@@ -175,22 +163,21 @@
    "secondTitle": "Meori eokkae mureup bal"
   },
   {
+   "rank": 14,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "32180585",
+   "title": "Into the Unknown (From \"Frozen 2\"/Soundtrack Version)",
+   "artist": "Idina Menzel, AURORA",
+   "album": "Frozen 2 (Original Motion Picture Soundtrack/Deluxe Edition)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/52/535/10352535_500.jpg?cfd67179295b0cd209fba033e22a7eb3/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 15,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "603956519",
-   "title": "쏭쏭핑송",
-   "artist": "캐치! 티니핑",
-   "album": "쥬얼스타 캐치! 티니핑 OST Part. 3",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/66/056/15166056_20261116110200_500.jpg?ad0b132001655f828b35aa229fb29ac5/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ssongssongpingsong"
-  },
-  {
-   "rank": 16,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "604131233",
@@ -201,22 +188,23 @@
    "secondTitle": "Tikitakasong"
   },
   {
+   "rank": 16,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "603956519",
+   "title": "쏭쏭핑송",
+   "artist": "캐치! 티니핑",
+   "album": "쥬얼스타 캐치! 티니핑 OST Part. 3",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/66/056/15166056_20261116110200_500.jpg?ad0b132001655f828b35aa229fb29ac5/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ssongssongpingsong"
+  },
+  {
    "rank": 17,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "600666376",
-   "title": "프린스핑송",
-   "artist": "NCT WISH",
-   "album": "프린세스 캐치! 티니핑 : 프린스핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/32/134/12432134_20251210153151_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Princeping Song (From \"Princess Catch! Teenieping\")"
-  },
-  {
-   "rank": 18,
-   "movement": {
-    "type": "same"
+    "by": 1
    },
    "songNumber": "604193566",
    "title": "뮤지컬핑송(feat. 아서&낭낭핑)",
@@ -226,10 +214,22 @@
    "secondTitle": "Myujikeolpingsong"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 1
+   },
+   "songNumber": "600666376",
+   "title": "프린스핑송",
+   "artist": "NCT WISH",
+   "album": "프린세스 캐치! 티니핑 : 프린스핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/32/134/12432134_20251210153151_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Princeping Song (From \"Princess Catch! Teenieping\")"
+  },
+  {
+   "rank": 19,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "4687981",
    "title": "고래의 노래",
@@ -241,20 +241,8 @@
   {
    "rank": 20,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "30989468",
-   "title": "멋쟁이 토마토",
-   "artist": "깨비키즈",
-   "album": "깨비키즈 유아 자연동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/53/530/10153530_500.jpg?ac0cbe860a240d01bed2a5ff4565e2b8/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Meotjaengi tomato"
-  },
-  {
-   "rank": 21,
-   "movement": {
     "type": "up",
-    "by": 2
+    "by": 1
    },
    "songNumber": "601950543",
    "title": "프린세스티니핑송",
@@ -264,20 +252,46 @@
    "secondTitle": "Peurinseseutinipingsong"
   },
   {
+   "rank": 21,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "30989468",
+   "title": "멋쟁이 토마토",
+   "artist": "깨비키즈",
+   "album": "깨비키즈 유아 자연동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/53/530/10153530_500.jpg?ac0cbe860a240d01bed2a5ff4565e2b8/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Meotjaengi tomato"
+  },
+  {
    "rank": 22,
    "movement": {
     "type": "up",
-    "by": 4
+    "by": 3
    },
-   "songNumber": "36261953",
-   "title": "거미가 줄을 타고 올라갑니다",
-   "artist": "베베핀",
-   "album": "베베핀 감각 활동 동요",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/99/714/11199714_20230309110542_500.jpg?8977556c58c54b19b0cc902dbe4d2e1f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geomiga jureul tago ollagamnida"
+   "songNumber": "37545362",
+   "title": "노는 게 제일 좋아",
+   "artist": "뽀로로",
+   "album": "노는 게 제일 좋아 스페셜",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/92/390/11492390_20240520152343_500.jpg?605b74a6289702071b7b27948539dcb0/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Noneun ge jeil joa"
   },
   {
    "rank": 23,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "36972444",
+   "title": "티니핑 100",
+   "artist": "캐치! 티니핑",
+   "album": "티니핑 100",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/66/483/11366483_20231115163616_500.jpg?1a55e97df51af128dba5234a2a072219/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Tiniping 100"
+  },
+  {
+   "rank": 24,
    "movement": {
     "type": "down",
     "by": 1
@@ -290,69 +304,23 @@
    "secondTitle": "Jageun dongmurwon"
   },
   {
-   "rank": 24,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "36972444",
-   "title": "티니핑 100",
-   "artist": "캐치! 티니핑",
-   "album": "티니핑 100",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/66/483/11366483_20231115163616_500.jpg?1a55e97df51af128dba5234a2a072219/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Tiniping 100"
-  },
-  {
    "rank": 25,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
    },
-   "songNumber": "37545362",
-   "title": "노는 게 제일 좋아",
-   "artist": "뽀로로",
-   "album": "노는 게 제일 좋아 스페셜",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/92/390/11492390_20240520152343_500.jpg?605b74a6289702071b7b27948539dcb0/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Noneun ge jeil joa"
+   "songNumber": "36261953",
+   "title": "거미가 줄을 타고 올라갑니다",
+   "artist": "베베핀",
+   "album": "베베핀 감각 활동 동요",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/99/714/11199714_20230309110542_500.jpg?8977556c58c54b19b0cc902dbe4d2e1f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geomiga jureul tago ollagamnida"
   },
   {
    "rank": 26,
    "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "32235656",
-   "title": "울면 안 돼",
-   "artist": "주니토니",
-   "album": "주니토니 크리스마스 캐롤",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/61/405/10361405_500.jpg?b9d37bbb24b6504b2f51241df30faa02/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ulmyeon an dwae"
-  },
-  {
-   "rank": 27,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "33102939",
-   "title": "울면 안 돼 (Santa Claus Is Coming To Town)",
-   "artist": "톰토미 (TOMTOMI)",
-   "album": "톰토미 키즈 캐롤 (톰토미 크리스마스 동요)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/27/045/10527045_20231208112828_500.jpg?9dd311d10256f44c2f5b1ea1b0f044d3/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 28,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "30753169",
-   "title": "루돌프 사슴코",
-   "artist": "캐롤",
-   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Rudolpeu saseumko"
-  },
-  {
-   "rank": 29,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 3
    },
    "songNumber": "33618575",
    "title": "그대로 멈춰라",
@@ -362,9 +330,60 @@
    "secondTitle": "Geudaero meomchwora"
   },
   {
+   "rank": 27,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "32235656",
+   "title": "울면 안 돼",
+   "artist": "주니토니",
+   "album": "주니토니 크리스마스 캐롤",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/61/405/10361405_500.jpg?b9d37bbb24b6504b2f51241df30faa02/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ulmyeon an dwae"
+  },
+  {
+   "rank": 28,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "33102939",
+   "title": "울면 안 돼 (Santa Claus Is Coming To Town)",
+   "artist": "톰토미 (TOMTOMI)",
+   "album": "톰토미 키즈 캐롤 (톰토미 크리스마스 동요)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/27/045/10527045_20231208112828_500.jpg?9dd311d10256f44c2f5b1ea1b0f044d3/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 29,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "38070241",
+   "title": "슈팅스타 캐치! 티니핑 주제곡",
+   "artist": "캐치! 티니핑",
+   "album": "슈팅스타 캐치! 티니핑 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/08/195/11608195_20241004140301_500.jpg?c11fee38d184bdd60d3c89efe4f97c9d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Syutingseuta kaechi! tiniping jujegok"
+  },
+  {
    "rank": 30,
    "movement": {
     "type": "up",
+    "by": 2
+   },
+   "songNumber": "4687966",
+   "title": "뽀로로와 노래해요",
+   "artist": "뽀로로",
+   "album": "뽀로로와 노래해요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/61/010/2261010_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ppororowa noraehaeyo"
+  },
+  {
+   "rank": 31,
+   "movement": {
+    "type": "down",
     "by": 1
    },
    "songNumber": "35773896",
@@ -375,30 +394,17 @@
    "secondTitle": "Agisangeo"
   },
   {
-   "rank": 31,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "38070241",
-   "title": "슈팅스타 캐치! 티니핑 주제곡",
-   "artist": "캐치! 티니핑",
-   "album": "슈팅스타 캐치! 티니핑 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/08/195/11608195_20241004140301_500.jpg?c11fee38d184bdd60d3c89efe4f97c9d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Syutingseuta kaechi! tiniping jujegok"
-  },
-  {
    "rank": 32,
    "movement": {
-    "type": "down",
+    "type": "up",
     "by": 2
    },
-   "songNumber": "4687966",
-   "title": "뽀로로와 노래해요",
-   "artist": "뽀로로",
-   "album": "뽀로로와 노래해요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/61/010/2261010_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ppororowa noraehaeyo"
+   "songNumber": "38593460",
+   "title": "루루핑송",
+   "artist": "캐치! 티니핑",
+   "album": "슈팅스타 캐치! 티니핑 : 루루핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/23/085/11723085_20250225174000_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Rurupingsong"
   },
   {
    "rank": 33,
@@ -415,45 +421,8 @@
   {
    "rank": 34,
    "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "38593460",
-   "title": "루루핑송",
-   "artist": "캐치! 티니핑",
-   "album": "슈팅스타 캐치! 티니핑 : 루루핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/23/085/11723085_20250225174000_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Rurupingsong"
-  },
-  {
-   "rank": 35,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "31789763",
-   "title": "아기돼지 삼 형제 (첫 번째 돼지가 집을 짓는데)",
-   "artist": "Various Artists",
-   "album": "말 배우기 시작할 때 처음 듣는 영유아 동요 베스트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/83/858/10283858_500.jpg?afdc0edc1f3bb2f1b4594dc1fec6f61c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Agidwaeji sam hyeongje"
-  },
-  {
-   "rank": 36,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "602703089",
-   "title": "우리는 해적",
-   "artist": "캐치! 티니핑",
-   "album": "사랑의 하츄핑: 고래보석의 전설 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/18/272/14418272_20260804105845_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Urineun haejeok"
-  },
-  {
-   "rank": 37,
-   "movement": {
     "type": "up",
-    "by": 7
+    "by": 3
    },
    "songNumber": "602046996",
    "title": "우리들의 멜로디",
@@ -463,7 +432,59 @@
    "secondTitle": "Urideurui mellodi"
   },
   {
+   "rank": 35,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "602703089",
+   "title": "우리는 해적",
+   "artist": "캐치! 티니핑",
+   "album": "사랑의 하츄핑: 고래보석의 전설 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/18/272/14418272_20260804105845_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Urineun haejeok"
+  },
+  {
+   "rank": 36,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "31789763",
+   "title": "아기돼지 삼 형제 (첫 번째 돼지가 집을 짓는데)",
+   "artist": "Various Artists",
+   "album": "말 배우기 시작할 때 처음 듣는 영유아 동요 베스트",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/83/858/10283858_500.jpg?afdc0edc1f3bb2f1b4594dc1fec6f61c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Agidwaeji sam hyeongje"
+  },
+  {
+   "rank": 37,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "30753169",
+   "title": "루돌프 사슴코",
+   "artist": "캐롤",
+   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Rudolpeu saseumko"
+  },
+  {
    "rank": 38,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "33964113",
+   "title": "반짝반짝 캐치! 티니핑 주제곡",
+   "artist": "이정은",
+   "album": "반짝반짝 캐치! 티니핑 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/14/055/10714055_20210915102600_500.jpg?daa814b8d8cde072bb7bd79a3c7cc1ed/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Banjjakbanjjak kaechi! tiniping jujegok"
+  },
+  {
+   "rank": 39,
    "movement": {
     "type": "down",
     "by": 1
@@ -476,10 +497,10 @@
    "secondTitle": "Hangugeul binnaen 100myeongui wiindeul"
   },
   {
-   "rank": 39,
+   "rank": 40,
    "movement": {
-    "type": "up",
-    "by": 7
+    "type": "down",
+    "by": 1
    },
    "songNumber": "31568946",
    "title": "꼬마버스 타요 오프닝",
@@ -489,7 +510,18 @@
    "secondTitle": "Kkomabeoseu tayo opeuning"
   },
   {
-   "rank": 40,
+   "rank": 41,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "5473776",
+   "title": "One Summer Day",
+   "artist": "Hisaishi Joe",
+   "album": "Spirited Away Soundtrack",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/022/91/981/2291981_20250102113105_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 42,
    "movement": {
     "type": "down",
     "by": 2
@@ -502,23 +534,23 @@
    "secondTitle": "Gomsemari"
   },
   {
-   "rank": 41,
+   "rank": 43,
+   "movement": {
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "36478026",
+   "title": "베베핀송",
+   "artist": "베베핀",
+   "album": "베베핀송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/51/847/11251847_20230525161105_500.jpg?118559251bb596626df9676215611351/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bebepinsong"
+  },
+  {
+   "rank": 44,
    "movement": {
     "type": "down",
     "by": 2
-   },
-   "songNumber": "33964113",
-   "title": "반짝반짝 캐치! 티니핑 주제곡",
-   "artist": "이정은",
-   "album": "반짝반짝 캐치! 티니핑 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/14/055/10714055_20210915102600_500.jpg?daa814b8d8cde072bb7bd79a3c7cc1ed/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Banjjakbanjjak kaechi! tiniping jujegok"
-  },
-  {
-   "rank": 42,
-   "movement": {
-    "type": "up",
-    "by": 6
    },
    "songNumber": "39609003",
    "title": "하츄핑송",
@@ -528,9 +560,34 @@
    "secondTitle": "Hachyupingsong"
   },
   {
-   "rank": 43,
+   "rank": 45,
    "movement": {
     "type": "up",
+    "by": 1
+   },
+   "songNumber": "34631302",
+   "title": "보석 티니핑송",
+   "artist": "캐치! 티니핑",
+   "album": "반짝반짝 캐치! 티니핑 : 보석 티니핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/65/260/10865260_20220214143400_500.jpg?6a34b75a057c2157bfd65a35e4e278c0/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Boseok tinipingsong"
+  },
+  {
+   "rank": 46,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "3142748",
+   "title": "When Will My Life Begin? (From \"Tangled\" / Soundtrack Version)",
+   "artist": "Mandy Moore, Disney",
+   "album": "라푼젤 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/011/72/751/1172751_20261114113823_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 47,
+   "movement": {
+    "type": "down",
     "by": 4
    },
    "songNumber": "7974346",
@@ -541,98 +598,10 @@
    "secondTitle": "Secret Friends Hello Carbot (Hello Carbot Season Eight Opening Song)"
   },
   {
-   "rank": 44,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "37097380",
-   "title": "브람스 자장가 (Orgel)",
-   "artist": "이기준",
-   "album": "브람스와 모차르트 자장가 - 자연의 소리",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/93/776/11393776_20240103181821_500.jpg?5f69142b5196990829f8bd2c26ea3bfb/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 45,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "3142748",
-   "title": "When Will My Life Begin? (From \"Tangled\" / Soundtrack Version)",
-   "artist": "Mandy Moore, Disney",
-   "album": "라푼젤 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/011/72/751/1172751_20261114113823_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 46,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "34631302",
-   "title": "보석 티니핑송",
-   "artist": "캐치! 티니핑",
-   "album": "반짝반짝 캐치! 티니핑 : 보석 티니핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/65/260/10865260_20220214143400_500.jpg?6a34b75a057c2157bfd65a35e4e278c0/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Boseok tinipingsong"
-  },
-  {
-   "rank": 47,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "34294015",
-   "title": "브람스 자장가",
-   "artist": "베베팝",
-   "album": "베베팝의 포근한 동요 자장가",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/83/984/10783984_20211118180445_500.jpg?dd06dcd1a65035c0ef4fff0be417ea2d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Brahms Lullaby"
-  },
-  {
    "rank": 48,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "37266594",
-   "title": "안녕 안녕 아침이야",
-   "artist": "베베핀",
-   "album": "베베핀 인기동요 베스트",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/31/250/11431250_20240229102724_500.jpg?64481e59090523f7c8b01fa1eb4de18a/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Annyeong annyeong achimiya"
-  },
-  {
-   "rank": 49,
-   "movement": {
-    "type": "up",
     "by": 3
-   },
-   "songNumber": "600211405",
-   "title": "프린세스 캐치! 티니핑 주제곡",
-   "artist": "리즈 (IVE)",
-   "album": "프린세스 캐치! 티니핑",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/41/906/12141906_20250929155736_500.jpg?ad01ea851e288b95506f140cb689fd0c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Peurinseseu kaechi! tiniping jujegok"
-  },
-  {
-   "rank": 50,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "36478026",
-   "title": "베베핀송",
-   "artist": "베베핀",
-   "album": "베베핀송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/51/847/11251847_20230525161105_500.jpg?118559251bb596626df9676215611351/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bebepinsong"
-  },
-  {
-   "rank": 51,
-   "movement": {
-    "type": "down",
-    "by": 9
    },
    "songNumber": "30863401",
    "title": "멋쟁이 토마토",
@@ -642,23 +611,74 @@
    "secondTitle": "Meotjaengi tomato"
   },
   {
+   "rank": 49,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "37266594",
+   "title": "안녕 안녕 아침이야",
+   "artist": "베베핀",
+   "album": "베베핀 인기동요 베스트",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/31/250/11431250_20240229102724_500.jpg?64481e59090523f7c8b01fa1eb4de18a/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Annyeong annyeong achimiya"
+  },
+  {
+   "rank": 50,
+   "movement": {
+    "type": "up",
+    "by": 5
+   },
+   "songNumber": "32860483",
+   "title": "바나나 알러지 원숭이",
+   "artist": "뽀로로",
+   "album": "뽀마이걸",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/76/644/10476644_20200814145335_500.jpg?7e7eba86ebd85479a05cec9c423c8803/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Banana alleoji wonsungi"
+  },
+  {
+   "rank": 51,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "600211405",
+   "title": "프린세스 캐치! 티니핑 주제곡",
+   "artist": "리즈 (IVE)",
+   "album": "프린세스 캐치! 티니핑",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/41/906/12141906_20250929155736_500.jpg?ad01ea851e288b95506f140cb689fd0c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Peurinseseu kaechi! tiniping jujegok"
+  },
+  {
    "rank": 52,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 8
    },
-   "songNumber": "36974277",
-   "title": "손이 꽁꽁꽁 (겨울바람)",
-   "artist": "베베팝",
-   "album": "신나는 겨울! 베베팝의 캐롤 동요",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/66/745/11366745_20231115182149_500.jpg?1f82bcf8d92817ac5dc7b7c04e073dcf/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Winter Wind"
+   "songNumber": "37097380",
+   "title": "브람스 자장가 (Orgel)",
+   "artist": "이기준",
+   "album": "브람스와 모차르트 자장가 - 자연의 소리",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/93/776/11393776_20240103181821_500.jpg?5f69142b5196990829f8bd2c26ea3bfb/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 53,
    "movement": {
-    "type": "up",
-    "by": 8
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "34294015",
+   "title": "브람스 자장가",
+   "artist": "베베팝",
+   "album": "베베팝의 포근한 동요 자장가",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/83/984/10783984_20211118180445_500.jpg?dd06dcd1a65035c0ef4fff0be417ea2d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Brahms Lullaby"
+  },
+  {
+   "rank": 54,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "38877444",
    "title": "프린세스 오로라송",
@@ -668,9 +688,9 @@
    "secondTitle": "Peurinseseu ororasong"
   },
   {
-   "rank": 54,
+   "rank": 55,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 1
    },
    "songNumber": "32499395",
@@ -681,23 +701,23 @@
    "secondTitle": "Plane In The Sky"
   },
   {
-   "rank": 55,
+   "rank": 56,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "36974277",
+   "title": "손이 꽁꽁꽁 (겨울바람)",
+   "artist": "베베팝",
+   "album": "신나는 겨울! 베베팝의 캐롤 동요",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/66/745/11366745_20231115182149_500.jpg?1f82bcf8d92817ac5dc7b7c04e073dcf/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Winter Wind"
+  },
+  {
+   "rank": 57,
    "movement": {
     "type": "down",
     "by": 1
-   },
-   "songNumber": "32860483",
-   "title": "바나나 알러지 원숭이",
-   "artist": "뽀로로",
-   "album": "뽀마이걸",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/76/644/10476644_20200814145335_500.jpg?7e7eba86ebd85479a05cec9c423c8803/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Banana alleoji wonsungi"
-  },
-  {
-   "rank": 56,
-   "movement": {
-    "type": "up",
-    "by": 4
    },
    "songNumber": "30400424",
    "title": "반짝반짝 작은 별",
@@ -707,34 +727,10 @@
    "secondTitle": "Banjjakbanjjak jageun byeol"
   },
   {
-   "rank": 57,
-   "movement": {
-    "type": "up",
-    "by": 7
-   },
-   "songNumber": "35079201",
-   "title": "아빠 힘내세요",
-   "artist": "베베팝",
-   "album": "베베팝의 즐거운 인기동요 50",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/50/002/10950002_20220511163224_500.jpg?30df3b8e15580bc47e90c012b5e30325/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Dady Cheer Up"
-  },
-  {
    "rank": 58,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "30220279",
-   "title": "나비야",
-   "artist": "핑크퐁",
-   "album": "핑크퐁 자장가",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/34/000/10034000_500.jpg?8f44e3245083f952ee446798d1083e08/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nabiya"
-  },
-  {
-   "rank": 59,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "30220102",
    "title": "경찰차",
@@ -744,10 +740,22 @@
    "secondTitle": "Gyeongchalcha"
   },
   {
+   "rank": 59,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "35079201",
+   "title": "아빠 힘내세요",
+   "artist": "베베팝",
+   "album": "베베팝의 즐거운 인기동요 50",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/50/002/10950002_20220511163224_500.jpg?30df3b8e15580bc47e90c012b5e30325/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Dady Cheer Up"
+  },
+  {
    "rank": 60,
    "movement": {
-    "type": "up",
-    "by": 5
+    "type": "same"
    },
    "songNumber": "32180594",
    "title": "Show Yourself (From \"Frozen 2\"/Soundtrack Version)",
@@ -759,20 +767,7 @@
    "rank": 61,
    "movement": {
     "type": "up",
-    "by": 7
-   },
-   "songNumber": "33618572",
-   "title": "피노키오",
-   "artist": "뽀로로",
-   "album": "뽀로로와 노래해요 NEW2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/36/177/10636177_20210624111422_500.jpg?8c2b7f90e254e748741a2866ca307cb4/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Pinokio"
-  },
-  {
-   "rank": 62,
-   "movement": {
-    "type": "up",
-    "by": 7
+    "by": 1
    },
    "songNumber": "38569434",
    "title": "댄스핑송",
@@ -782,49 +777,23 @@
    "secondTitle": "Daenseupingsong"
   },
   {
+   "rank": 62,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "30220279",
+   "title": "나비야",
+   "artist": "핑크퐁",
+   "album": "핑크퐁 자장가",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/34/000/10034000_500.jpg?8f44e3245083f952ee446798d1083e08/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nabiya"
+  },
+  {
    "rank": 63,
    "movement": {
     "type": "up",
-    "by": 9
-   },
-   "songNumber": "601720938",
-   "title": "트롯핑송",
-   "artist": "캐치! 티니핑",
-   "album": "프린세스 캐치! 티니핑 : 트롯핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/788/13312788_20260406163832_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Teurotpingsong"
-  },
-  {
-   "rank": 64,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "30753181",
-   "title": "멋진 눈사람",
-   "artist": "캐롤",
-   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Meotjin nunsaram"
-  },
-  {
-   "rank": 65,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "30753182",
-   "title": "하얀나라",
-   "artist": "캐롤",
-   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Hayannara"
-  },
-  {
-   "rank": 66,
-   "movement": {
-    "type": "up",
-    "by": 10
+    "by": 3
    },
    "songNumber": "604159295",
    "title": "발레핑송",
@@ -834,62 +803,10 @@
    "secondTitle": "Ballepingsong"
   },
   {
-   "rank": 67,
+   "rank": 64,
    "movement": {
     "type": "up",
-    "by": 6
-   },
-   "songNumber": "36286251",
-   "title": "궁디팡팡",
-   "artist": "뽀로로, 임서원",
-   "album": "궁디팡팡",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/04/203/11204203_20230315165310_500.jpg?f0d01d942d5ebc8d8d8e5703f948e7bf/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gungdipangpang"
-  },
-  {
-   "rank": 68,
-   "movement": {
-    "type": "up",
-    "by": 11
-   },
-   "songNumber": "36870428",
-   "title": "머리 어깨 무릎 발",
-   "artist": "베베핀",
-   "album": "베베핀 호기심 동요",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/43/667/11343667_20231012165924_500.jpg?0aa2fcbf6a5c2e05e9eb1e41a9fb528f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Meori eokkae mureup bal"
-  },
-  {
-   "rank": 69,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "30746624",
-   "title": "그대로 멈춰라",
-   "artist": "Various Artists",
-   "album": "그뤠잇! 인기 동요 베스트 100",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/13/879/10113879_500.jpg?7601dce4daa2b410ed03cdf5b3c16f62/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geudaero meomchwora"
-  },
-  {
-   "rank": 70,
-   "movement": {
-    "type": "down",
-    "by": 8
-   },
-   "songNumber": "30753175",
-   "title": "창밖을 보라",
-   "artist": "캐롤",
-   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Changbakkeul bora"
-  },
-  {
-   "rank": 71,
-   "movement": {
-    "type": "down",
-    "by": 4
+    "by": 7
    },
    "songNumber": "36123520",
    "title": "생일 축하합니다",
@@ -899,48 +816,62 @@
    "secondTitle": "Saengnil chukahamnida"
   },
   {
-   "rank": 72,
-   "movement": {
-    "type": "up",
-    "by": 9
-   },
-   "songNumber": "4345621",
-   "title": "Love Is An Open Door",
-   "artist": "Kristen Bell, Santino Fontana",
-   "album": "겨울왕국 OST (Deluxe Edition)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/433/2219433_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "up",
-    "by": 15
-   },
-   "songNumber": "602537969",
-   "title": "처음이라서",
-   "artist": "백지영, 정지소",
-   "album": "사랑의 하츄핑: 고래보석의 전설 Special OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/138/16/361/13816361_20260720101940_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Cheoeumiraseo"
-  },
-  {
-   "rank": 74,
+   "rank": 65,
    "movement": {
     "type": "down",
-    "by": 21
+    "by": 2
    },
-   "songNumber": "30753173",
-   "title": "징글벨",
-   "artist": "캐롤",
-   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jinggeulbel"
+   "songNumber": "601720938",
+   "title": "트롯핑송",
+   "artist": "캐치! 티니핑",
+   "album": "프린세스 캐치! 티니핑 : 트롯핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/788/13312788_20260406163832_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Teurotpingsong"
   },
   {
-   "rank": 75,
+   "rank": 66,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "33618572",
+   "title": "피노키오",
+   "artist": "뽀로로",
+   "album": "뽀로로와 노래해요 NEW2",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/36/177/10636177_20210624111422_500.jpg?8c2b7f90e254e748741a2866ca307cb4/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Pinokio"
+  },
+  {
+   "rank": 67,
    "movement": {
     "type": "up",
-    "by": 5
+    "by": 2
+   },
+   "songNumber": "30746624",
+   "title": "그대로 멈춰라",
+   "artist": "Various Artists",
+   "album": "그뤠잇! 인기 동요 베스트 100",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/13/879/10113879_500.jpg?7601dce4daa2b410ed03cdf5b3c16f62/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geudaero meomchwora"
+  },
+  {
+   "rank": 68,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "36286251",
+   "title": "궁디팡팡",
+   "artist": "뽀로로, 임서원",
+   "album": "궁디팡팡",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/04/203/11204203_20230315165310_500.jpg?f0d01d942d5ebc8d8d8e5703f948e7bf/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gungdipangpang"
+  },
+  {
+   "rank": 69,
+   "movement": {
+    "type": "up",
+    "by": 6
    },
    "songNumber": "32631368",
    "title": "티키타카",
@@ -950,10 +881,49 @@
    "secondTitle": "Tikitaka"
   },
   {
-   "rank": 76,
+   "rank": 70,
    "movement": {
     "type": "up",
-    "by": 17
+    "by": 13
+   },
+   "songNumber": "604277727",
+   "title": "하츄핑송 REMIX",
+   "artist": "캐치! 티니핑",
+   "album": "하츄핑송 REMIX",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/509/15399509_20261211160706_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Hachyupingsong"
+  },
+  {
+   "rank": 71,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "36870428",
+   "title": "머리 어깨 무릎 발",
+   "artist": "베베핀",
+   "album": "베베핀 호기심 동요",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/43/667/11343667_20231012165924_500.jpg?0aa2fcbf6a5c2e05e9eb1e41a9fb528f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Meori eokkae mureup bal"
+  },
+  {
+   "rank": 72,
+   "movement": {
+    "type": "up",
+    "by": 23
+   },
+   "songNumber": "30400443",
+   "title": "거미가 줄을 타고 올라갑니다",
+   "artist": "뽀로로",
+   "album": "뽀로로 인기동요 1",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/60/181/10060181_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geomiga jureul tago ollagamnida"
+  },
+  {
+   "rank": 73,
+   "movement": {
+    "type": "up",
+    "by": 3
    },
    "songNumber": "36138485",
    "title": "열쇠티니핑송",
@@ -963,9 +933,126 @@
    "secondTitle": "Yeolsoetinipingsong"
   },
   {
+   "rank": 74,
+   "movement": {
+    "type": "up",
+    "by": 13
+   },
+   "songNumber": "37262320",
+   "title": "새콤핑달콤핑송",
+   "artist": "캐치! 티니핑",
+   "album": "새콤달콤 캐치! 티니핑 : 새콤핑달콤핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/30/240/11430240_20240228122743_500.jpg?0f33abf554d4907c3ddf408d68b4fd03/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Saekompingdalkompingsong"
+  },
+  {
+   "rank": 75,
+   "movement": {
+    "type": "up",
+    "by": 5
+   },
+   "songNumber": "38545320",
+   "title": "스타티니핑송",
+   "artist": "캐치! 티니핑",
+   "album": "슈팅스타 캐치! 티니핑 : 스타티니핑송",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/12/308/11712308_20250211174159_500.jpg?da9aa51bd48c7b0d17e95ed77192543c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Seutatinipingsong"
+  },
+  {
+   "rank": 76,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "31789778",
+   "title": "동물농장 (닭장 속에는 암탉이)",
+   "artist": "Various Artists",
+   "album": "말 배우기 시작할 때 처음 듣는 영유아 동요 베스트",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/83/858/10283858_500.jpg?afdc0edc1f3bb2f1b4594dc1fec6f61c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Dongmullongjang"
+  },
+  {
    "rank": 77,
    "movement": {
     "type": "up",
+    "by": 5
+   },
+   "songNumber": "32814346",
+   "title": "한국을 빛낸 100명의 위인들",
+   "artist": "톰토미 (TOMTOMI)",
+   "album": "톰토미 위인 동요 - 한국을 빛낸 100명의 위인들",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/67/107/10467107_20200724175852_500.jpg?df55edc3971792ae84cf8f516082f11f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "100 Great People Who Made Korea Shine"
+  },
+  {
+   "rank": 78,
+   "movement": {
+    "type": "up",
+    "by": 6
+   },
+   "songNumber": "31937262",
+   "title": "얼굴찌푸리지말아요",
+   "artist": "쑥쑥키즈",
+   "album": "여름방학 여름동요 스페셜 70",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/09/036/10309036_500.jpg?523fe47e400e05ba7b5d921bd5cae7d1/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Eolguljjipurijimarayo"
+  },
+  {
+   "rank": 79,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "35553797",
+   "title": "알쏭달쏭 캐치! 티니핑 주제곡",
+   "artist": "캐치! 티니핑",
+   "album": "알쏭달쏭 캐치! 티니핑 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/36/241/11036241_20220823172805_500.jpg?50b58470b3442fe5dc2e3d78e627e7ed/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Alssongdalssong kaechi! tiniping jujegok"
+  },
+  {
+   "rank": 80,
+   "movement": {
+    "type": "down",
+    "by": 15
+   },
+   "songNumber": "30753182",
+   "title": "하얀나라",
+   "artist": "캐롤",
+   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Hayannara"
+  },
+  {
+   "rank": 81,
+   "movement": {
+    "type": "up",
+    "by": 9
+   },
+   "songNumber": "896242",
+   "title": "활주 ('나루토' 여는 노래)",
+   "artist": "버즈",
+   "album": "We 3 (투니버스 만화영화 주제가 Best)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/06/248/306248_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Hwalju"
+  },
+  {
+   "rank": 82,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "602537969",
+   "title": "처음이라서",
+   "artist": "백지영, 정지소",
+   "album": "사랑의 하츄핑: 고래보석의 전설 Special OST Part.2",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/138/16/361/13816361_20260720101940_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Cheoeumiraseo"
+  },
+  {
+   "rank": 83,
+   "movement": {
+    "type": "down",
     "by": 6
    },
    "songNumber": "30220099",
@@ -976,150 +1063,10 @@
    "secondTitle": "Sobangcha"
   },
   {
-   "rank": 78,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "31789778",
-   "title": "동물농장 (닭장 속에는 암탉이)",
-   "artist": "Various Artists",
-   "album": "말 배우기 시작할 때 처음 듣는 영유아 동요 베스트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/83/858/10283858_500.jpg?afdc0edc1f3bb2f1b4594dc1fec6f61c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Dongmullongjang"
-  },
-  {
-   "rank": 79,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "3142754",
-   "title": "I See the Light (From \"Tangled\" / Soundtrack Version)",
-   "artist": "Mandy Moore, Zachary Levi, Disney",
-   "album": "라푼젤 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/011/72/751/1172751_20261114113823_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 80,
-   "movement": {
-    "type": "down",
-    "by": 6
-   },
-   "songNumber": "38545320",
-   "title": "스타티니핑송",
-   "artist": "캐치! 티니핑",
-   "album": "슈팅스타 캐치! 티니핑 : 스타티니핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/12/308/11712308_20250211174159_500.jpg?da9aa51bd48c7b0d17e95ed77192543c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Seutatinipingsong"
-  },
-  {
-   "rank": 81,
-   "movement": {
-    "type": "up",
-    "by": 8
-   },
-   "songNumber": "35553797",
-   "title": "알쏭달쏭 캐치! 티니핑 주제곡",
-   "artist": "캐치! 티니핑",
-   "album": "알쏭달쏭 캐치! 티니핑 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/36/241/11036241_20220823172805_500.jpg?50b58470b3442fe5dc2e3d78e627e7ed/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Alssongdalssong kaechi! tiniping jujegok"
-  },
-  {
-   "rank": 82,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "32814346",
-   "title": "한국을 빛낸 100명의 위인들",
-   "artist": "톰토미 (TOMTOMI)",
-   "album": "톰토미 위인 동요 - 한국을 빛낸 100명의 위인들",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/67/107/10467107_20200724175852_500.jpg?df55edc3971792ae84cf8f516082f11f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "100 Great People Who Made Korea Shine"
-  },
-  {
-   "rank": 83,
-   "movement": {
-    "type": "up",
-    "by": 11
-   },
-   "songNumber": "604277727",
-   "title": "하츄핑송 REMIX",
-   "artist": "캐치! 티니핑",
-   "album": "하츄핑송 REMIX",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/509/15399509_20261211160706_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Hachyupingsong"
-  },
-  {
    "rank": 84,
    "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "31937262",
-   "title": "얼굴찌푸리지말아요",
-   "artist": "쑥쑥키즈",
-   "album": "여름방학 여름동요 스페셜 70",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/09/036/10309036_500.jpg?523fe47e400e05ba7b5d921bd5cae7d1/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eolguljjipurijimarayo"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "up",
-    "by": 7
-   },
-   "songNumber": "3498542",
-   "title": "포켓몬스터 주제곡 (우리는 모두친구)",
-   "artist": "Various Artists",
-   "album": "엄마랑 아빠랑 신나는 Time '차에서 듣는 유아동요 100'",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/013/47/759/1347759_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Pokenmonseuteo jujegok"
-  },
-  {
-   "rank": 86,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "34294022",
-   "title": "섬 집 아기",
-   "artist": "베베팝",
-   "album": "베베팝의 포근한 동요 자장가",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/83/984/10783984_20211118180445_500.jpg?dd06dcd1a65035c0ef4fff0be417ea2d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Island Baby"
-  },
-  {
-   "rank": 87,
-   "movement": {
-    "type": "up",
-    "by": 4
-   },
-   "songNumber": "37262320",
-   "title": "새콤핑달콤핑송",
-   "artist": "캐치! 티니핑",
-   "album": "새콤달콤 캐치! 티니핑 : 새콤핑달콤핑송",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/30/240/11430240_20240228122743_500.jpg?0f33abf554d4907c3ddf408d68b4fd03/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Saekompingdalkompingsong"
-  },
-  {
-   "rank": 88,
-   "movement": {
-    "type": "down",
-    "by": 11
-   },
-   "songNumber": "33149076",
-   "title": "눈을 굴려서",
-   "artist": "김하정",
-   "album": "GG STUDIO가 만든 캐롤 & 겨울동요",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/36/177/10536177_20201217205852_500.jpg?c1d9d2b628686848ddfe532082f2153c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nuneul gullyeoseo"
-  },
-  {
-   "rank": 89,
-   "movement": {
-    "type": "down",
-    "by": 18
+    "by": 5
    },
    "songNumber": "5553404",
    "title": "만나서 반가워요",
@@ -1129,47 +1076,72 @@
    "secondTitle": "Mannaseo bangawoyo"
   },
   {
-   "rank": 90,
+   "rank": 85,
    "movement": {
     "type": "down",
-    "by": 15
+    "by": 13
    },
-   "songNumber": "896242",
-   "title": "활주 ('나루토' 여는 노래)",
-   "artist": "버즈",
-   "album": "We 3 (투니버스 만화영화 주제가 Best)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/06/248/306248_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Hwalju"
+   "songNumber": "4345621",
+   "title": "Love Is An Open Door",
+   "artist": "Kristen Bell, Santino Fontana",
+   "album": "겨울왕국 OST (Deluxe Edition)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/433/2219433_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 91,
+   "rank": 86,
    "movement": {
     "type": "down",
-    "by": 25
+    "by": 7
    },
-   "songNumber": "33102940",
-   "title": "루돌프 사슴 코 (Rudolph The Red Nosed Reindeer)",
-   "artist": "톰토미 (TOMTOMI)",
-   "album": "톰토미 키즈 캐롤 (톰토미 크리스마스 동요)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/27/045/10527045_20231208112828_500.jpg?9dd311d10256f44c2f5b1ea1b0f044d3/melon/resize/120/quality/80/optimize"
+   "songNumber": "3142754",
+   "title": "I See the Light (From \"Tangled\" / Soundtrack Version)",
+   "artist": "Mandy Moore, Zachary Levi, Disney",
+   "album": "라푼젤 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/011/72/751/1172751_20261114113823_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 92,
+   "rank": 87,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "34294022",
+   "title": "섬 집 아기",
+   "artist": "베베팝",
+   "album": "베베팝의 포근한 동요 자장가",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/83/984/10783984_20211118180445_500.jpg?dd06dcd1a65035c0ef4fff0be417ea2d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Island Baby"
+  },
+  {
+   "rank": 88,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "3498542",
+   "title": "포켓몬스터 주제곡 (우리는 모두친구)",
+   "artist": "Various Artists",
+   "album": "엄마랑 아빠랑 신나는 Time '차에서 듣는 유아동요 100'",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/013/47/759/1347759_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Pokenmonseuteo jujegok"
+  },
+  {
+   "rank": 89,
    "movement": {
     "type": "up",
-    "by": 6
+    "by": 9
    },
-   "songNumber": "37703358",
-   "title": "처음 본 순간 (영화 사랑의 하츄핑 OST)",
-   "artist": "윈터 (WINTER)",
-   "album": "처음 본 순간 (영화 사랑의 하츄핑 OST)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/27/471/11527471_20240702111644_500.jpg?bf5f2e296c04f62ded8db7069551aad4/melon/resize/120/quality/80/optimize",
-   "secondTitle": "With You"
+   "songNumber": "896251",
+   "title": "질풍가도 ('쾌걸 근육맨 2세' 여는노래)",
+   "artist": "유정석",
+   "album": "We 3 (투니버스 만화영화 주제가 Best)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/06/248/306248_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jilpunggado"
   },
   {
-   "rank": 93,
+   "rank": 90,
    "movement": {
-    "type": "down",
+    "type": "up",
     "by": 3
    },
    "songNumber": "5412870",
@@ -1180,10 +1152,48 @@
    "secondTitle": "Robocar POLI Theme Song"
   },
   {
-   "rank": 94,
+   "rank": 91,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "37703358",
+   "title": "처음 본 순간 (영화 사랑의 하츄핑 OST)",
+   "artist": "윈터 (WINTER)",
+   "album": "처음 본 순간 (영화 사랑의 하츄핑 OST)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/27/471/11527471_20240702111644_500.jpg?bf5f2e296c04f62ded8db7069551aad4/melon/resize/120/quality/80/optimize",
+   "secondTitle": "With You"
+  },
+  {
+   "rank": 92,
    "movement": {
     "type": "down",
-    "by": 8
+    "by": 18
+   },
+   "songNumber": "30753173",
+   "title": "징글벨",
+   "artist": "캐롤",
+   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jinggeulbel"
+  },
+  {
+   "rank": 93,
+   "movement": {
+    "type": "down",
+    "by": 29
+   },
+   "songNumber": "30753181",
+   "title": "멋진 눈사람",
+   "artist": "캐롤",
+   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Meotjin nunsaram"
+  },
+  {
+   "rank": 94,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "34917596",
    "title": "수면 유도 음악",
@@ -1195,20 +1205,8 @@
   {
    "rank": 95,
    "movement": {
-    "type": "down",
-    "by": 13
-   },
-   "songNumber": "30400443",
-   "title": "거미가 줄을 타고 올라갑니다",
-   "artist": "뽀로로",
-   "album": "뽀로로 인기동요 1",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/60/181/10060181_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geomiga jureul tago ollagamnida"
-  },
-  {
-   "rank": 96,
-   "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "30273566",
    "title": "헬로 헬로 (헬로카봇 시즌5 엔딩)",
@@ -1218,9 +1216,10 @@
    "secondTitle": "Hello Hello"
   },
   {
-   "rank": 97,
+   "rank": 96,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "36051545",
    "title": "그대로 멈춰라!",
@@ -1230,33 +1229,35 @@
    "secondTitle": "Geudaero meomchwora!"
   },
   {
-   "rank": 98,
+   "rank": 97,
    "movement": {
     "type": "new"
    },
-   "songNumber": "896251",
-   "title": "질풍가도 ('쾌걸 근육맨 2세' 여는노래)",
-   "artist": "유정석",
-   "album": "We 3 (투니버스 만화영화 주제가 Best)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/06/248/306248_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jilpunggado"
+   "songNumber": "36614268",
+   "title": "고양이송",
+   "artist": "베베핀",
+   "album": "베베핀 가족 동요",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/85/314/11285314_20230712165619_500.jpg?8d20ea0e6b57ca7e3ec8e4352ee2094f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Goyangisong"
+  },
+  {
+   "rank": 98,
+   "movement": {
+    "type": "down",
+    "by": 28
+   },
+   "songNumber": "30753175",
+   "title": "창밖을 보라",
+   "artist": "캐롤",
+   "album": "유치원에서 인기있는 빅히트 캐롤&겨울동요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/842/10114842_500.jpg?3d8c2ea38b3f47e1c21d077b15ea6054/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Changbakkeul bora"
   },
   {
    "rank": 99,
    "movement": {
-    "type": "new"
-   },
-   "songNumber": "30746626",
-   "title": "코끼리 아저씨",
-   "artist": "Various Artists",
-   "album": "그뤠잇! 인기 동요 베스트 100",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/13/879/10113879_500.jpg?7601dce4daa2b410ed03cdf5b3c16f62/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kokkiri ajeossi"
-  },
-  {
-   "rank": 100,
-   "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "36659641",
    "title": "사과 같은 내 얼굴",
@@ -1264,6 +1265,18 @@
    "album": "똑똑키즈 최신! 인기 동요 100곡",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/95/243/11295243_20230727163952_500.jpg?57f44ca5752bf6fa0e137abc3fb6e0d4/melon/resize/120/quality/80/optimize",
    "secondTitle": "Sagwa gateun nae eolgul"
+  },
+  {
+   "rank": 100,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "33102940",
+   "title": "루돌프 사슴 코 (Rudolph The Red Nosed Reindeer)",
+   "artist": "톰토미 (TOMTOMI)",
+   "album": "톰토미 키즈 캐롤 (톰토미 크리스마스 동요)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/27/045/10527045_20231208112828_500.jpg?9dd311d10256f44c2f5b1ea1b0f044d3/melon/resize/120/quality/80/optimize"
   }
  ]
 }
