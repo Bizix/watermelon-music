@@ -36,9 +36,26 @@ test("reads the date and every song field in rank order", () => {
   assert.deepEqual(chart.songs[3].movement, { type: "same" });
 });
 
-test("reads the title of a song that cannot be played", () => {
-  const chart = readChart(changed(4, { title: "Locked&nbsp;Door", unplayable: true }), { today });
-  assert.equal(chart.songs[4].title, "Locked Door");
+test("reads a song that cannot be played using its checkbox number", () => {
+  const page = changed(44, {
+    title: "Locked&nbsp;Door",
+    unplayable: true,
+    movement: { type: "down", by: 2 },
+  });
+  assert.deepEqual(readChart(page, { today }).songs[44], {
+    rank: 45,
+    movement: { type: "down", by: 2 },
+    songNumber: "1044",
+    title: "Locked Door",
+    artist: "The Tin Kites",
+    album: "Attic Lights",
+    art: "https://cdnimg.melon.co.kr/cm2/album/images/1044_500.jpg",
+  });
+});
+
+test("prefers the row number when the checkbox differs", () => {
+  const page = samplePage().replace('value="1000"', 'value="2000"');
+  assert.equal(readChart(page, { today }).songs[0].songNumber, "1000");
 });
 
 test("shows no movement when its number cannot be read", () => {
@@ -74,6 +91,8 @@ const refused = {
   "a missing title": [changed(5, { title: " " }), /rank 6 has no title/],
   "a missing artist": [changed(5, { artists: [] }), /rank 6 has no artist/],
   "a missing song number": [changed(5, { songNumber: "" }), /rank 6 has no songNumber/],
+  "an empty checkbox without a row number": [changed(44, { unplayable: true, songNumber: "" }), /rank 45 has no songNumber/],
+  "a zero checkbox number": [changed(44, { unplayable: true, songNumber: "0" }), /rank 45 has no songNumber/],
   "a song number that is not a number": [changed(5, { songNumber: "12a" }), /rank 6 has no songNumber/],
   "no date": [samplePage(sampleSongs(), ""), /no readable date/],
   "an impossible date": [samplePage(sampleSongs(), "2026.02.31"), /no readable date/],

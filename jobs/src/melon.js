@@ -72,13 +72,15 @@ export function readChart(html, { today, previousDate }) {
 }
 
 function readSong(row) {
+  const songNumber = row.attribs["data-song-no"] ??
+    selectOne('input[type="checkbox"][name="input_check"]', row)?.attribs.value;
   const album = textOf(row, ".rank03 > a");
   const art = selectOne(".image_typeAll img", row)?.attribs.src?.trim();
 
   return {
     rank: wholeNumber(textOf(row, ".rank")),
     movement: readMovement(row),
-    songNumber: row.attribs["data-song-no"]?.match(/^[1-9]\d*$/)?.[0],
+    songNumber: songNumber?.match(/^[1-9]\d*$/)?.[0],
     title: textOf(row, ".rank01 > span > a, .rank01 > span > span"),
     artist: readArtist(row),
     ...(album && { album }),
