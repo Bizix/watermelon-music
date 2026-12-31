@@ -1,8 +1,8 @@
 {
  "version": 1,
  "genre": "GN1700",
- "chartDate": "2026-12-29",
- "fetchedAt": "2026-12-30T12:48:10.885Z",
+ "chartDate": "2026-12-30",
+ "fetchedAt": "2026-12-31T18:48:30.732Z",
  "songs": [
   {
    "rank": 1,
@@ -52,7 +52,20 @@
   {
    "rank": 5,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "37631308",
+   "title": "Before spring ends（在春天消失之前）",
+   "artist": "Wang OK, 李天责",
+   "album": "Before Spring Ends",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/12/119/11512119_20240613155957_500.jpg?a462ed010aa3b2bf0b95168914bbbde3/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 6,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "35885325",
    "title": "The Christmas Song",
@@ -61,26 +74,16 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/14/338/11114338_20221201102118_500.jpg?862a94439e3d778ee1d04d34798d9a74/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30784188",
    "title": "Let It Snow",
    "artist": "태연 (TAEYEON)",
    "album": "This Christmas - Winter is Coming",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/101/19/324/10119324_500.jpg?88b0570752945bdb85050a778dfbbb5a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 7,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "37631308",
-   "title": "Before spring ends（在春天消失之前）",
-   "artist": "Wang OK, 李天责",
-   "album": "Before Spring Ends",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/12/119/11512119_20240613155957_500.jpg?a462ed010aa3b2bf0b95168914bbbde3/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 8,
@@ -96,8 +99,7 @@
   {
    "rank": 9,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "732503",
    "title": "Home",
@@ -107,6 +109,18 @@
   },
   {
    "rank": 10,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "486940",
+   "title": "Nothing's Gonna Change My Love For You",
+   "artist": "George Benson",
+   "album": "In Your Eyes",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/764/32764_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 11,
    "movement": {
     "type": "down",
     "by": 1
@@ -118,42 +132,19 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 11,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "34047875",
-   "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
-   "artist": "Nat King Cole, John Legend",
-   "album": "The Christmas Song (Chestnuts Roasting on An Open Fire)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/32/834/10732834_20211006115932_500.jpg?00dabc35ed6f0b5f3c32bab99a7a50f4/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 12,
    "movement": {
     "type": "up",
-    "by": 1
+    "by": 3
    },
-   "songNumber": "486940",
-   "title": "Nothing's Gonna Change My Love For You",
-   "artist": "George Benson",
-   "album": "In Your Eyes",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/764/32764_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "36445373",
+   "title": "From The Start",
+   "artist": "Laufey",
+   "album": "From The Start",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/43/675/11243675_20230515101156_500.jpg?56c33e6beca01876da75e82111e2e0b7/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 13,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "3614367",
-   "title": "Have Yourself a Merry Little Christmas",
-   "artist": "Michael Buble",
-   "album": "Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 14,
    "movement": {
     "type": "up",
     "by": 1
@@ -165,22 +156,33 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/000/22/183/22183_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 14,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "34047875",
+   "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
+   "artist": "Nat King Cole, John Legend",
+   "album": "The Christmas Song (Chestnuts Roasting on An Open Fire)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/32/834/10732834_20211006115932_500.jpg?00dabc35ed6f0b5f3c32bab99a7a50f4/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 15,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
-   "songNumber": "36445373",
-   "title": "From The Start",
-   "artist": "Laufey",
-   "album": "From The Start",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/43/675/11243675_20230515101156_500.jpg?56c33e6beca01876da75e82111e2e0b7/melon/resize/120/quality/80/optimize"
+   "songNumber": "3614367",
+   "title": "Have Yourself a Merry Little Christmas",
+   "artist": "Michael Buble",
+   "album": "Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 16,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "33018509",
    "title": "Summer Is for Falling in Love",
@@ -191,8 +193,7 @@
   {
    "rank": 17,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "31733304",
    "title": "A Lover's Concerto",
@@ -203,8 +204,7 @@
   {
    "rank": 18,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "3562012",
    "title": "Misty",
@@ -215,14 +215,14 @@
   {
    "rank": 19,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "up",
+    "by": 2
    },
-   "songNumber": "34038935",
-   "title": "Let It Snow! (10th Anniversary)",
-   "artist": "Michael Buble",
-   "album": "Let It Snow! (10th Anniversary)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/30/924/10730924_20211005104632_500.jpg?290745f79f26b35d5fd90108a8fbb67e/melon/resize/120/quality/80/optimize"
+   "songNumber": "229112",
+   "title": "I Fall In Love Too Easily",
+   "artist": "Chet Baker",
+   "album": "My Funny Valentine",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/17/422/17422_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 20,
@@ -238,19 +238,32 @@
   {
    "rank": 21,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
    },
-   "songNumber": "229112",
-   "title": "I Fall In Love Too Easily",
-   "artist": "Chet Baker",
-   "album": "My Funny Valentine",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/17/422/17422_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "107041",
+   "title": "When I Dream",
+   "artist": "Carol Kidd",
+   "album": "백야 3.98 OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/419/8419_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 22,
    "movement": {
-    "type": "up",
-    "by": 12
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "34038935",
+   "title": "Let It Snow! (10th Anniversary)",
+   "artist": "Michael Buble",
+   "album": "Let It Snow! (10th Anniversary)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/30/924/10730924_20211005104632_500.jpg?290745f79f26b35d5fd90108a8fbb67e/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 23,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30809740",
    "title": "고양이 (Feat. 아이유)",
@@ -260,21 +273,22 @@
    "secondTitle": "Cat"
   },
   {
-   "rank": 23,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "107041",
-   "title": "When I Dream",
-   "artist": "Carol Kidd",
-   "album": "백야 3.98 OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/419/8419_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 24,
    "movement": {
     "type": "up",
-    "by": 9
+    "by": 3
+   },
+   "songNumber": "38906431",
+   "title": "Everything Happens To Me",
+   "artist": "Crush",
+   "album": "Everything Happens To Me",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/99/608/11799608_20250507180141_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 25,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "33152906",
    "title": "Keep Me Warm",
@@ -283,22 +297,9 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/37/136/10537136_20201221141142_500.jpg?2423474660abbe59628567a0e04ebd22/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 25,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "1770872",
-   "title": "The Christmas Song",
-   "artist": "Nat King Cole",
-   "album": "Nat King Cole Songs For Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/61/382/361382_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 26,
    "movement": {
-    "type": "up",
-    "by": 6
+    "type": "same"
    },
    "songNumber": "5013225",
    "title": "L-O-V-E",
@@ -310,43 +311,7 @@
    "rank": 27,
    "movement": {
     "type": "up",
-    "by": 4
-   },
-   "songNumber": "38906431",
-   "title": "Everything Happens To Me",
-   "artist": "Crush",
-   "album": "Everything Happens To Me",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/99/608/11799608_20250507180141_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 28,
-   "movement": {
-    "type": "down",
     "by": 3
-   },
-   "songNumber": "3614363",
-   "title": "White Christmas (with Shania Twain)",
-   "artist": "Michael Buble",
-   "album": "Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 29,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "1084924",
-   "title": "What Are You Doing New Year's Eve?",
-   "artist": "Nancy Wilson",
-   "album": "Yesterday's Love Songs, Today's Blues",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/12/126/312126_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 30,
-   "movement": {
-    "type": "up",
-    "by": 5
    },
    "songNumber": "4291181",
    "title": "My Way (Remastered 2008)",
@@ -355,22 +320,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/12/629/2212629_500.jpg?065d8468b534111bef114ccf02678d5a/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 31,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "3614372",
-   "title": "I'll Be Home for Christmas",
-   "artist": "Michael Buble",
-   "album": "Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 32,
+   "rank": 28,
    "movement": {
     "type": "up",
-    "by": 8
+    "by": 4
    },
    "songNumber": "8035456",
    "title": "Sleeping Beauty (하트시그널 삽입곡)",
@@ -379,46 +332,46 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/026/64/524/2664524_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 33,
+   "rank": 29,
    "movement": {
     "type": "down",
     "by": 4
    },
-   "songNumber": "33101670",
-   "title": "Jingle Bells (Feat. The Ken Lane Singers)",
-   "artist": "Frank Sinatra",
-   "album": "Let It Snow! Let It Snow! Let It Snow!",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/26/717/10526717_20201201115831_500.jpg?341f1ed3f0f2aa823ba2c936363b01c6/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 34,
-   "movement": {
-    "type": "down",
-    "by": 6
-   },
-   "songNumber": "32949253",
-   "title": "It's Christmas Time Again",
-   "artist": "Peggy Lee",
-   "album": "Ultimate Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/95/206/10495206_20200923163510_500.jpg?67a6816ff65548d888a01de8ff86ffb2/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 35,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "2507636",
-   "title": "O Holy Night (1999 Digital Remaster)",
+   "songNumber": "1770872",
+   "title": "The Christmas Song",
    "artist": "Nat King Cole",
-   "album": "The Christmas Song",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
+   "album": "Nat King Cole Songs For Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/61/382/361382_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 36,
+   "rank": 30,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "3614363",
+   "title": "White Christmas (with Shania Twain)",
+   "artist": "Michael Buble",
+   "album": "Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 31,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "1084924",
+   "title": "What Are You Doing New Year's Eve?",
+   "artist": "Nancy Wilson",
+   "album": "Yesterday's Love Songs, Today's Blues",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/12/126/312126_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 32,
    "movement": {
     "type": "up",
-    "by": 14
+    "by": 4
    },
    "songNumber": "732502",
    "title": "Quando, Quando, Quando (with Nelly Furtado)",
@@ -427,22 +380,94 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/00/641/300641_20260723214153_500.jpg?1fd9c9501ef262ec57be29db47edefec/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 33,
+   "movement": {
+    "type": "up",
+    "by": 26
+   },
+   "songNumber": "35888161",
+   "title": "Snow March",
+   "artist": "byvinyl",
+   "album": "Snow March",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/14/869/11114869_20221201170236_500.jpg?c2bceee26241b4e4ba0d4536ff761132/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 34,
+   "movement": {
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "1515502",
+   "title": "L - O - V - E",
+   "artist": "Olivia Ong",
+   "album": "A Girl Meets Bossanova 2",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/34/471/334471_20260309054828_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 35,
+   "movement": {
+    "type": "up",
+    "by": 11
+   },
+   "songNumber": "106742787",
+   "title": "Cheek To Cheek",
+   "artist": "Ella Fitzgerald, Louis Armstrong",
+   "album": "Ella and Louis",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/42/047/5642047_500.jpg?39b9dfbebdad50b8306de8bbe3ce94ce/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 36,
+   "movement": {
+    "type": "up",
+    "by": 18
+   },
+   "songNumber": "34274405",
+   "title": "Christmas in New York",
+   "artist": "José James",
+   "album": "Merry Christmas from José James",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/79/131/10779131_20211116145925_500.jpg?516f9ed743e81b101f0d4e8d828b849a/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 37,
    "movement": {
     "type": "down",
-    "by": 7
+    "by": 6
    },
-   "songNumber": "600391390",
-   "title": "Christmas Dreaming",
-   "artist": "Laufey",
-   "album": "A Very Laufey Holiday",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/84/497/12184497_20251030001919_500.jpg?YUV444/melon/resize/120"
+   "songNumber": "3614372",
+   "title": "I'll Be Home for Christmas",
+   "artist": "Michael Buble",
+   "album": "Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 38,
    "movement": {
     "type": "up",
-    "by": 8
+    "by": 4
+   },
+   "songNumber": "732499",
+   "title": "Feeling Good",
+   "artist": "Michael Buble",
+   "album": "It's Time",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/00/641/300641_20260723214153_500.jpg?1fd9c9501ef262ec57be29db47edefec/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 39,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "32949253",
+   "title": "It's Christmas Time Again",
+   "artist": "Peggy Lee",
+   "album": "Ultimate Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/95/206/10495206_20200923163510_500.jpg?67a6816ff65548d888a01de8ff86ffb2/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 40,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "4291169",
    "title": "Fly Me To The Moon (Remastered) (Feat. Count Basie And His Orchestra)",
@@ -451,7 +476,19 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/12/629/2212629_500.jpg?065d8468b534111bef114ccf02678d5a/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 39,
+   "rank": 41,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "33101670",
+   "title": "Jingle Bells (Feat. The Ken Lane Singers)",
+   "artist": "Frank Sinatra",
+   "album": "Let It Snow! Let It Snow! Let It Snow!",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/26/717/10526717_20201201115831_500.jpg?341f1ed3f0f2aa823ba2c936363b01c6/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 42,
    "movement": {
     "type": "down",
     "by": 3
@@ -463,45 +500,70 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/61/611/11361611_20231108143206_500.jpg?50f42810a861b9d4cd80f91917038dff/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 40,
+   "rank": 43,
    "movement": {
     "type": "up",
-    "by": 5
+    "by": 15
    },
-   "songNumber": "38054839",
-   "title": "White Christmas",
-   "artist": "Moon (혜원), Tsuyoshi Yamamoto",
-   "album": "Holiday gift from MOON",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/04/590/11604590_20240930152255_500.jpg?YUV444/melon/resize/120"
+   "songNumber": "4518944",
+   "title": "Creep",
+   "artist": "Karen Souza",
+   "album": "Karen Souza Essentials",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/41/840/2241840_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 41,
+   "rank": 44,
+   "movement": {
+    "type": "down",
+    "by": 7
+   },
+   "songNumber": "600391390",
+   "title": "Christmas Dreaming",
+   "artist": "Laufey",
+   "album": "A Very Laufey Holiday",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/84/497/12184497_20251030001919_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 45,
+   "movement": {
+    "type": "up",
+    "by": 18
+   },
+   "songNumber": "600681161",
+   "title": "THE CHRISTMAS SONG",
+   "artist": "변우석",
+   "album": "신우석의 도시동화 EP.1 ‘The Christmas Song’",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/36/032/12436032_20251212145042_500.jpg?8d6a4ccd29766082daee3509fdf99a1c/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 46,
    "movement": {
     "type": "up",
     "by": 11
    },
-   "songNumber": "1515502",
-   "title": "L - O - V - E",
-   "artist": "Olivia Ong",
-   "album": "A Girl Meets Bossanova 2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/34/471/334471_20260309054828_500.jpg?YUV444/melon/resize/120"
+   "songNumber": "35915259",
+   "title": "Damaged",
+   "artist": "쟈드 (Jade)",
+   "album": "Retrospect",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/19/881/11119881_20221230165831_500.jpg?4f61c269a156392e93c8ed9dd3c70964/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 42,
+   "rank": 47,
    "movement": {
-    "type": "up",
-    "by": 6
+    "type": "down",
+    "by": 12
    },
-   "songNumber": "732499",
-   "title": "Feeling Good",
-   "artist": "Michael Buble",
-   "album": "It's Time",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/00/641/300641_20260723214153_500.jpg?1fd9c9501ef262ec57be29db47edefec/melon/resize/120/quality/80/optimize"
+   "songNumber": "2507636",
+   "title": "O Holy Night (1999 Digital Remaster)",
+   "artist": "Nat King Cole",
+   "album": "The Christmas Song",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 43,
+   "rank": 48,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 5
    },
    "songNumber": "38058899",
    "title": "Christmas Dreaming",
@@ -510,22 +572,35 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/05/489/11605489_20240930215750_500.jpg?916e9177ab6eb5050035fd0c972dfb1d/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 44,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "38268680",
-   "title": "Last Christmas",
-   "artist": "Tom Gaebel",
-   "album": "A Christmas to Remember (Extended Edition)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/53/613/11653613_20241128102948_500.jpg?be4b7402fc88dbb3288bc0a47cc5bc24/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 45,
+   "rank": 49,
    "movement": {
     "type": "up",
-    "by": 19
+    "by": 3
+   },
+   "songNumber": "39076938",
+   "title": "Nothing",
+   "artist": "Milena (밀레나)",
+   "album": "Nothing",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/37/495/11837495_20250529115338_500.jpg?2511c3286d4ee476d6d05c4260e14168/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 50,
+   "movement": {
+    "type": "up",
+    "by": 10
+   },
+   "songNumber": "35008526",
+   "title": "손이 참 곱던 그대",
+   "artist": "임영웅",
+   "album": "IM HERO",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/23/444/10923444_20220502140600_500.jpg?5bd42dcc031a23cd1cae99ae37a606aa/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Lovely Touch"
+  },
+  {
+   "rank": 51,
+   "movement": {
+    "type": "down",
+    "by": 6
    },
    "songNumber": "5711158",
    "title": "Autumn Leaves",
@@ -534,19 +609,19 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/20/429/2320429_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 46,
+   "rank": 52,
    "movement": {
-    "type": "up",
-    "by": 34
+    "type": "down",
+    "by": 2
    },
-   "songNumber": "106742787",
-   "title": "Cheek To Cheek",
-   "artist": "Ella Fitzgerald, Louis Armstrong",
-   "album": "Ella and Louis",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/42/047/5642047_500.jpg?39b9dfbebdad50b8306de8bbe3ce94ce/melon/resize/120/quality/80/optimize"
+   "songNumber": "397864",
+   "title": "Don't Worry Be Happy",
+   "artist": "Bobby McFerrin",
+   "album": "Simple Pleasures",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/28/363/28363_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 47,
+   "rank": 53,
    "movement": {
     "type": "down",
     "by": 6
@@ -558,46 +633,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/026/58/350/2658350_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 48,
+   "rank": 54,
    "movement": {
     "type": "down",
     "by": 10
    },
-   "songNumber": "2507631",
-   "title": "O Come All Ye Faithful (1999 Digital Remaster)",
-   "artist": "Nat King Cole",
-   "album": "The Christmas Song",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "38268680",
+   "title": "Last Christmas",
+   "artist": "Tom Gaebel",
+   "album": "A Christmas to Remember (Extended Edition)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/53/613/11653613_20241128102948_500.jpg?be4b7402fc88dbb3288bc0a47cc5bc24/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 49,
+   "rank": 55,
    "movement": {
     "type": "down",
-    "by": 7
-   },
-   "songNumber": "647729",
-   "title": "Smooth Jazz Christmas Overture",
-   "artist": "Dave Koz",
-   "album": "A Smooth Jazz Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/45/697/45697_500.jpg?6c1cbcd68e64600b62b968c67bba3296/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 50,
-   "movement": {
-    "type": "up",
     "by": 4
-   },
-   "songNumber": "397864",
-   "title": "Don't Worry Be Happy",
-   "artist": "Bobby McFerrin",
-   "album": "Simple Pleasures",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/28/363/28363_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 51,
-   "movement": {
-    "type": "down",
-    "by": 2
    },
    "songNumber": "5022501",
    "title": "Christmas Heart",
@@ -606,130 +657,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/001/41/182/141182_500.jpg?36a779d30fbff7d5a9ff98bcc076ba8a/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 52,
-   "movement": {
-    "type": "up",
-    "by": 25
-   },
-   "songNumber": "39076938",
-   "title": "Nothing",
-   "artist": "Milena (밀레나)",
-   "album": "Nothing",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/37/495/11837495_20250529115338_500.jpg?2511c3286d4ee476d6d05c4260e14168/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 53,
-   "movement": {
-    "type": "down",
-    "by": 14
-   },
-   "songNumber": "30662306",
-   "title": "The Christmas Waltz (Alternate Version/Remastered 1999)",
-   "artist": "Frank Sinatra",
-   "album": "Ultimate Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/01/068/10101068_500.jpg?b03de3c06e19ad0aed286be6a67d52f6/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 54,
-   "movement": {
-    "type": "up",
-    "by": 28
-   },
-   "songNumber": "34274405",
-   "title": "Christmas in New York",
-   "artist": "José James",
-   "album": "Merry Christmas from José James",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/79/131/10779131_20211116145925_500.jpg?516f9ed743e81b101f0d4e8d828b849a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 55,
-   "movement": {
-    "type": "down",
-    "by": 11
-   },
-   "songNumber": "38085346",
-   "title": "The Man With The Bag",
-   "artist": "Diana Krall",
-   "album": "The Man With The Bag",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/12/029/11612029_20241010142859_500.jpg?YUV444/melon/resize/120"
-  },
-  {
    "rank": 56,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "106756655",
-   "title": "Frosty The Snowman",
-   "artist": "Ella Fitzgerald",
-   "album": "Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/43/269/5643269_500.jpg?f5959f43d7e22d5b1baf377be548b819/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 57,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "35915259",
-   "title": "Damaged",
-   "artist": "쟈드 (Jade)",
-   "album": "Retrospect",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/19/881/11119881_20221230165831_500.jpg?4f61c269a156392e93c8ed9dd3c70964/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 58,
-   "movement": {
-    "type": "up",
-    "by": 29
-   },
-   "songNumber": "4518944",
-   "title": "Creep",
-   "artist": "Karen Souza",
-   "album": "Karen Souza Essentials",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/41/840/2241840_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 59,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "35888161",
-   "title": "Snow March",
-   "artist": "byvinyl",
-   "album": "Snow March",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/14/869/11114869_20221201170236_500.jpg?c2bceee26241b4e4ba0d4536ff761132/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 60,
-   "movement": {
-    "type": "up",
-    "by": 28
-   },
-   "songNumber": "35008526",
-   "title": "손이 참 곱던 그대",
-   "artist": "임영웅",
-   "album": "IM HERO",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/23/444/10923444_20220502140600_500.jpg?5bd42dcc031a23cd1cae99ae37a606aa/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Lovely Touch"
-  },
-  {
-   "rank": 61,
    "movement": {
     "type": "down",
     "by": 8
    },
-   "songNumber": "106756644",
-   "title": "Rudolph The Red-Nosed Reindeer",
-   "artist": "Ella Fitzgerald",
-   "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/43/268/5643268_500.jpg?7c51cd4ee290a36113a482a8ed43dd5e/melon/resize/120/quality/80/optimize"
+   "songNumber": "2507631",
+   "title": "O Come All Ye Faithful (1999 Digital Remaster)",
+   "artist": "Nat King Cole",
+   "album": "The Christmas Song",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 62,
+   "rank": 57,
    "movement": {
     "type": "up",
-    "by": 6
+    "by": 5
    },
    "songNumber": "36951956",
    "title": "Better Than Snow",
@@ -738,30 +681,19 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/61/611/11361611_20231108143206_500.jpg?50f42810a861b9d4cd80f91917038dff/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 63,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "600681161",
-   "title": "THE CHRISTMAS SONG",
-   "artist": "변우석",
-   "album": "신우석의 도시동화 EP.1 ‘The Christmas Song’",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/36/032/12436032_20251212145042_500.jpg?8d6a4ccd29766082daee3509fdf99a1c/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 64,
+   "rank": 58,
    "movement": {
     "type": "down",
-    "by": 9
+    "by": 18
    },
-   "songNumber": "36876836",
-   "title": "Sleigh Ride",
-   "artist": "Seth MacFarlane, Liz Gillies",
-   "album": "Sleigh Ride",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/45/310/11345310_20231017114655_500.jpg?fbd584504f6068aa9815253d7a34eb84/melon/resize/120/quality/80/optimize"
+   "songNumber": "38054839",
+   "title": "White Christmas",
+   "artist": "Moon (혜원), Tsuyoshi Yamamoto",
+   "album": "Holiday gift from MOON",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/04/590/11604590_20240930152255_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 65,
+   "rank": 59,
    "movement": {
     "type": "up",
     "by": 6
@@ -773,57 +705,129 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/36/855/336855_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 66,
+   "rank": 60,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "647729",
+   "title": "Smooth Jazz Christmas Overture",
+   "artist": "Dave Koz",
+   "album": "A Smooth Jazz Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/45/697/45697_500.jpg?6c1cbcd68e64600b62b968c67bba3296/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 61,
+   "movement": {
+    "type": "up",
+    "by": 13
+   },
+   "songNumber": "38747939",
+   "title": "cozy you",
+   "artist": "aron!",
+   "album": "cozy you",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/60/473/11760473_20250402121154_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 62,
+   "movement": {
+    "type": "up",
+    "by": 21
+   },
+   "songNumber": "35249261",
+   "title": "Orange Splash (feat. 진동욱)",
+   "artist": "정바스 (J.BASS)",
+   "album": "Orange Splash",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/74/159/10974159_20220602145037_500.jpg?91024fd9ec400ef1148998a775bb3efa/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 63,
+   "movement": {
+    "type": "down",
+    "by": 10
+   },
+   "songNumber": "30662306",
+   "title": "The Christmas Waltz (Alternate Version/Remastered 1999)",
+   "artist": "Frank Sinatra",
+   "album": "Ultimate Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/01/068/10101068_500.jpg?b03de3c06e19ad0aed286be6a67d52f6/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 64,
    "movement": {
     "type": "down",
     "by": 9
    },
-   "songNumber": "11992755",
-   "title": "There Is No Christmas Like a Home Christmas",
-   "artist": "Perry Como",
-   "album": "The Classic Christmas Album",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/029/63/076/2963076_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "38085346",
+   "title": "The Man With The Bag",
+   "artist": "Diana Krall",
+   "album": "The Man With The Bag",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/12/029/11612029_20241010142859_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 65,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "106756655",
+   "title": "Frosty The Snowman",
+   "artist": "Ella Fitzgerald",
+   "album": "Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/43/269/5643269_500.jpg?f5959f43d7e22d5b1baf377be548b819/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 66,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "106756644",
+   "title": "Rudolph The Red-Nosed Reindeer",
+   "artist": "Ella Fitzgerald",
+   "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/43/268/5643268_500.jpg?7c51cd4ee290a36113a482a8ed43dd5e/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 67,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 12
    },
-   "songNumber": "3614366",
-   "title": "Santa Baby",
-   "artist": "Michael Buble",
-   "album": "Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "601099981",
+   "title": "(I Love You) For Sentimental Reasons",
+   "artist": "Jason LaPierre",
+   "album": "(I Love You) For Sentimental Reasons",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/128/19/184/12819184_20260127142029_500.jpg?b0a60329a7a9a925529e9442f29224ae/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 68,
    "movement": {
     "type": "down",
-    "by": 8
+    "by": 4
    },
-   "songNumber": "2507634",
-   "title": "O Little Town Of Bethlehem (1999 Digital Remaster)",
-   "artist": "Nat King Cole",
-   "album": "The Christmas Song",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "36876836",
+   "title": "Sleigh Ride",
+   "artist": "Seth MacFarlane, Liz Gillies",
+   "album": "Sleigh Ride",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/45/310/11345310_20231017114655_500.jpg?fbd584504f6068aa9815253d7a34eb84/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 69,
    "movement": {
     "type": "up",
-    "by": 27
+    "by": 18
    },
-   "songNumber": "615963",
-   "title": "(I Left My Heart) In San Francisco",
-   "artist": "Tony Bennett",
-   "album": "I Left My Heart In San Francisco",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/42/079/42079_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "38463635",
+   "title": "Little Earthquakes",
+   "artist": "Anthony Lazaro, Ebony Loren",
+   "album": "Little Earthquakes",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/94/273/11694273_20250116180544_500.jpg?2dbb86bdb440b80e6abadbb660881387/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 70,
    "movement": {
-    "type": "new"
+    "type": "same"
    },
    "songNumber": "377480",
    "title": "Fly Me To The Moon",
@@ -835,53 +839,19 @@
    "rank": 71,
    "movement": {
     "type": "down",
-    "by": 20
+    "by": 2
    },
-   "songNumber": "1016713",
-   "title": "Christmas Time Is Here",
-   "artist": "Diana Krall",
-   "album": "Christmas Songs (Feat. The Clayton-Hamilton Jazz Orchestra)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/10/629/310629_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "615963",
+   "title": "(I Left My Heart) In San Francisco",
+   "artist": "Tony Bennett",
+   "album": "I Left My Heart In San Francisco",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/42/079/42079_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 72,
    "movement": {
-    "type": "down",
-    "by": 11
-   },
-   "songNumber": "38314603",
-   "title": "For Sentimental Reasons",
-   "artist": "정기고",
-   "album": "For Sentimental Reasons",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/62/745/11662745_20241210115110_500.jpg?d29aaf8d2560d9370091f4d1939dbd9a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "down",
-    "by": 11
-   },
-   "songNumber": "37043785",
-   "title": "Winter Wonderland",
-   "artist": "Laufey",
-   "album": "Winter Wonderland",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/80/972/11380972_20231208115948_500.jpg?f29db055a81dd18b44ac0806f686ba48/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 74,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "38747939",
-   "title": "cozy you",
-   "artist": "aron!",
-   "album": "cozy you",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/60/473/11760473_20250402121154_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 75,
-   "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 3
    },
    "songNumber": "33154546",
    "title": "New Year's Eve",
@@ -890,57 +860,33 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/37/532/10537532_20201222103828_500.jpg?85fdec5b5801d546f1ebd772758f031f/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 76,
-   "movement": {
-    "type": "down",
-    "by": 18
-   },
-   "songNumber": "35839642",
-   "title": "Warm In December (Edit)",
-   "artist": "Samara Joy",
-   "album": "Warm In December (Edit)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/03/663/11103663_20221116134111_500.jpg?9cc9999a23004822a003b19663583de4/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 77,
-   "movement": {
-    "type": "down",
-    "by": 12
-   },
-   "songNumber": "32949240",
-   "title": "Here Comes Santa Claus (Feat. Peggy Lee)",
-   "artist": "Bing Crosby",
-   "album": "Ultimate Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/95/206/10495206_20200923163510_500.jpg?67a6816ff65548d888a01de8ff86ffb2/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 78,
-   "movement": {
-    "type": "down",
-    "by": 19
-   },
-   "songNumber": "5022505",
-   "title": "The Merriest",
-   "artist": "June Christy",
-   "album": "This Time Of The Year",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/001/41/182/141182_500.jpg?36a779d30fbff7d5a9ff98bcc076ba8a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 79,
+   "rank": 73,
    "movement": {
     "type": "new"
    },
-   "songNumber": "601099981",
-   "title": "(I Love You) For Sentimental Reasons",
-   "artist": "Jason LaPierre",
-   "album": "(I Love You) For Sentimental Reasons",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/128/19/184/12819184_20260127142029_500.jpg?b0a60329a7a9a925529e9442f29224ae/melon/resize/120/quality/80/optimize"
+   "songNumber": "603034207",
+   "title": "I Guess That's What Love Can Do",
+   "artist": "Anthony Lazaro, Sarah Kang",
+   "album": "I Guess That's What Love Can Do",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/30/155/14530155_20260908095418_500.jpg?e9db124fee40973ebb2038028850d4fb/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 80,
+   "rank": 74,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "11992755",
+   "title": "There Is No Christmas Like a Home Christmas",
+   "artist": "Perry Como",
+   "album": "The Classic Christmas Album",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/029/63/076/2963076_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 75,
    "movement": {
     "type": "up",
-    "by": 12
+    "by": 5
    },
    "songNumber": "35363882",
    "title": "안녕 김녕 (Bye Gimnyeong)",
@@ -949,21 +895,10 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/95/973/10995973_20220704120924_500.jpg?6798947a8bdd7dd2a3ead848d252a9dc/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 81,
+   "rank": 76,
    "movement": {
-    "type": "down",
-    "by": 14
-   },
-   "songNumber": "38186979",
-   "title": "Snowman (feat. Eric Legnini)",
-   "artist": "나윤선",
-   "album": "Silent Night (feat. Eric Legnini)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/35/134/11635134_20241106170945_500.jpg?2eb5bcb5fa8817588eaee8a0d31582bd/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 82,
-   "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 6
    },
    "songNumber": "600514961",
    "title": "미친 건가 (Re-Make)",
@@ -972,137 +907,126 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/123/92/563/12392563_20251117152353_500.jpg?e79efcc2424187345baa0f5860e33ffc/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 83,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "35249261",
-   "title": "Orange Splash (feat. 진동욱)",
-   "artist": "정바스 (J.BASS)",
-   "album": "Orange Splash",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/74/159/10974159_20220602145037_500.jpg?91024fd9ec400ef1148998a775bb3efa/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 84,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "7865985",
-   "title": "Alone Again (Naturally)",
-   "artist": "Diana Krall, Michael Buble",
-   "album": "Wallflower (The Complete Sessions)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/42/059/2642059_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "2300125",
-   "title": "Fly Me To The Moon",
-   "artist": "Lisa Ono",
-   "album": "Cheek To Cheek -Jazz Standards From RIO-",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/006/71/953/671953_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 86,
+   "rank": 77,
    "movement": {
     "type": "down",
-    "by": 14
+    "by": 6
    },
-   "songNumber": "1016715",
-   "title": "Have Yourself A Merry Little Christmas",
+   "songNumber": "1016713",
+   "title": "Christmas Time Is Here",
    "artist": "Diana Krall",
    "album": "Christmas Songs (Feat. The Clayton-Hamilton Jazz Orchestra)",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/10/629/310629_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 87,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "38463635",
-   "title": "Little Earthquakes",
-   "artist": "Anthony Lazaro, Ebony Loren",
-   "album": "Little Earthquakes",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/94/273/11694273_20250116180544_500.jpg?2dbb86bdb440b80e6abadbb660881387/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 88,
+   "rank": 78,
    "movement": {
     "type": "down",
-    "by": 15
+    "by": 5
    },
-   "songNumber": "32537261",
-   "title": "I've Got My Love To Keep Me Warm",
-   "artist": "Billie Holiday",
-   "album": "Stay With Me",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/18/521/10418521_20200416183420_500.jpg?7eea7946bf91188399c06ebe11a0b312/melon/resize/120/quality/80/optimize"
+   "songNumber": "37043785",
+   "title": "Winter Wonderland",
+   "artist": "Laufey",
+   "album": "Winter Wonderland",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/80/972/11380972_20231208115948_500.jpg?f29db055a81dd18b44ac0806f686ba48/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 89,
-   "movement": {
-    "type": "down",
-    "by": 23
-   },
-   "songNumber": "38133436",
-   "title": "We Have All The Time In The World (Cam Blackwood & Swindle Version)",
-   "artist": "Gregory Porter",
-   "album": "We Have All The Time In The World (Cam Blackwood & Swindle Version)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/23/032/11623032_20241023123658_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 90,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "38173727",
-   "title": "Have Yourself A Merry Little Christmas",
-   "artist": "Ashe",
-   "album": "Have Yourself A Merry Little Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/32/049/11632049_20241104114014_500.jpg?b8d446ac460a42674390b8f2511710a2/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 91,
-   "movement": {
-    "type": "down",
-    "by": 16
-   },
-   "songNumber": "38282158",
-   "title": "Baby, It's Cold Outside (feat. 박지은)",
-   "artist": "김주환",
-   "album": "Baby, It's Cold Outside",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/56/181/11656181_20241202152251_500.jpg?02c67435faf46eedcd14db623b6b752a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 92,
+   "rank": 79,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 20
    },
-   "songNumber": "37029433",
-   "title": "Wish",
-   "artist": "규현 (KYUHYUN), 권진아, 샘킴 (SAM KIM)",
-   "album": "Wish",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/77/827/11377827_20231204153708_500.jpg?a8a85199674a67191cfda24d5fc66245/melon/resize/120/quality/80/optimize"
+   "songNumber": "33152908",
+   "title": "Remember",
+   "artist": "Sam Ock",
+   "album": "Snowy",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/37/136/10537136_20201221141142_500.jpg?2423474660abbe59628567a0e04ebd22/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 93,
-   "movement": {
-    "type": "down",
-    "by": 19
-   },
-   "songNumber": "35715737",
-   "title": "Christmas Time Is Here (Vocal / 2022 Mix)",
-   "artist": "Vince Guaraldi Trio",
-   "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/75/188/11075188_20221012122957_500.jpg?4ad0ec3b9af48135e3f30e070f1a0371/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 94,
+   "rank": 80,
    "movement": {
     "type": "new"
+   },
+   "songNumber": "5456667",
+   "title": "Hey Laura",
+   "artist": "Gregory Porter",
+   "album": "Liquid Spirit",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/90/117/2290117_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 81,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "1536866",
+   "title": "Blue Moon",
+   "artist": "Billie Holiday",
+   "album": "Love For Sale",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/38/439/338439_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 82,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "34009868",
+   "title": "문득 (Duet with 송희진)",
+   "artist": "도운 (DAY6)",
+   "album": "문득",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/23/669/10723669_20210927151832_500.jpg?e8d438d6626bab7f7dbd262b95136f38/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Out of the Blue"
+  },
+  {
+   "rank": 83,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "871471",
+   "title": "Shinjuku Twilight",
+   "artist": "Eddie Higgins Trio",
+   "album": "If Dreams Come True",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/67/438/67438_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 84,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "35839642",
+   "title": "Warm In December (Edit)",
+   "artist": "Samara Joy",
+   "album": "Warm In December (Edit)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/03/663/11103663_20221116134111_500.jpg?9cc9999a23004822a003b19663583de4/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 85,
+   "movement": {
+    "type": "down",
+    "by": 17
+   },
+   "songNumber": "2507634",
+   "title": "O Little Town Of Bethlehem (1999 Digital Remaster)",
+   "artist": "Nat King Cole",
+   "album": "The Christmas Song",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/43/327/743327_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 86,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "368173",
+   "title": "Everything Happens To Me",
+   "artist": "Chet Baker",
+   "album": "Let's Get Lost",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/26/192/26192_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 87,
+   "movement": {
+    "type": "up",
+    "by": 7
    },
    "songNumber": "453956",
    "title": "Time After Time (Vocal Version)",
@@ -1111,21 +1035,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/000/31/095/31095_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 95,
+   "rank": 88,
    "movement": {
-    "type": "down",
-    "by": 16
+    "type": "up",
+    "by": 4
    },
-   "songNumber": "38259955",
-   "title": "Deck the Hall Boughs of Holly",
-   "artist": "Eddie Higgins Trio",
-   "album": "Christmas Carols",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/51/736/11651736_20241127103708_500.jpg?bcc3e4767ea55d79d719f545e5fa54be/melon/resize/120/quality/80/optimize"
+   "songNumber": "37029433",
+   "title": "Wish",
+   "artist": "규현 (KYUHYUN), 권진아, 샘킴 (SAM KIM)",
+   "album": "Wish",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/77/827/11377827_20231204153708_500.jpg?a8a85199674a67191cfda24d5fc66245/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 96,
+   "rank": 89,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 7
    },
    "songNumber": "37033291",
    "title": "모르는 사람",
@@ -1135,52 +1060,132 @@
    "secondTitle": "Stranger"
   },
   {
+   "rank": 90,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "1016715",
+   "title": "Have Yourself A Merry Little Christmas",
+   "artist": "Diana Krall",
+   "album": "Christmas Songs (Feat. The Clayton-Hamilton Jazz Orchestra)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/10/629/310629_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "down",
+    "by": 24
+   },
+   "songNumber": "3614366",
+   "title": "Santa Baby",
+   "artist": "Michael Buble",
+   "album": "Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/36/035/2036035_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 92,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "7865985",
+   "title": "Alone Again (Naturally)",
+   "artist": "Diana Krall, Michael Buble",
+   "album": "Wallflower (The Complete Sessions)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/42/059/2642059_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 93,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "38994712",
+   "title": "First Date",
+   "artist": "Anthony Lazaro",
+   "album": "First Date",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/18/322/11818322_20250522173639_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 94,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "38556431",
+   "title": "Here To Stay",
+   "artist": "Jason LaPierre, Anthony Lazaro",
+   "album": "Here To Stay",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/14/909/11714909_20250213160456_500.jpg?4a65084f955aa6bbf53be6297028730f/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 95,
+   "movement": {
+    "type": "down",
+    "by": 23
+   },
+   "songNumber": "38314603",
+   "title": "For Sentimental Reasons",
+   "artist": "정기고",
+   "album": "For Sentimental Reasons",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/62/745/11662745_20241210115110_500.jpg?d29aaf8d2560d9370091f4d1939dbd9a/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 96,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "39337840",
+   "title": "maybe let’s wait?",
+   "artist": "Jason LaPierre, Braiden Sunshine",
+   "album": "There Are Things I’d Like to Say",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/119/04/702/11904702_20250717143344_500.jpg?acf1aeb839507e143f4d60bae4fe0bfa/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 97,
    "movement": {
     "type": "down",
-    "by": 14
+    "by": 12
    },
-   "songNumber": "38106924",
-   "title": "Silver Bells",
-   "artist": "Jane Monheit",
-   "album": "Silver Bells",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/16/973/11616973_20241015181301_500.jpg?5f30b416ca2d76703d1ece9ba88974a7/melon/resize/120/quality/80/optimize"
+   "songNumber": "2300125",
+   "title": "Fly Me To The Moon",
+   "artist": "Lisa Ono",
+   "album": "Cheek To Cheek -Jazz Standards From RIO-",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/006/71/953/671953_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 98,
    "movement": {
     "type": "down",
-    "by": 22
+    "by": 21
    },
-   "songNumber": "30662314",
-   "title": "Have Yourself A Merry Little Christmas",
-   "artist": "Frank Sinatra",
+   "songNumber": "32949240",
+   "title": "Here Comes Santa Claus (Feat. Peggy Lee)",
+   "artist": "Bing Crosby",
    "album": "Ultimate Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/01/068/10101068_500.jpg?b03de3c06e19ad0aed286be6a67d52f6/melon/resize/120/quality/80/optimize"
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/95/206/10495206_20200923163510_500.jpg?67a6816ff65548d888a01de8ff86ffb2/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 99,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 18
    },
-   "songNumber": "33152908",
-   "title": "Remember",
-   "artist": "Sam Ock",
-   "album": "Snowy",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/37/136/10537136_20201221141142_500.jpg?2423474660abbe59628567a0e04ebd22/melon/resize/120/quality/80/optimize"
+   "songNumber": "38186979",
+   "title": "Snowman (feat. Eric Legnini)",
+   "artist": "나윤선",
+   "album": "Silent Night (feat. Eric Legnini)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/35/134/11635134_20241106170945_500.jpg?2eb5bcb5fa8817588eaee8a0d31582bd/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 100,
    "movement": {
-    "type": "down",
-    "by": 31
+    "type": "new"
    },
-   "songNumber": "30176722",
-   "title": "Christmas Night In Harlem (Single Version)",
-   "artist": "Louis Armstrong, Benny Carter And His Orchestra",
-   "album": "The Decca Singles 1949-1958",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/27/108/10027108_500.jpg?eadcd2e100a1db9083b31014bd180431/melon/resize/120/quality/80/optimize"
+   "songNumber": "394160",
+   "title": "I Love You For Sentimental Reasons",
+   "artist": "John Pizzarelli",
+   "album": "P.S. Mr. Cole",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/28/105/28105_500.jpg/melon/resize/120/quality/80/optimize"
   }
  ]
 }
