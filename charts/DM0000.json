@@ -1,8 +1,8 @@
 {
  "version": 1,
  "genre": "DM0000",
- "chartDate": "2026-12-30",
- "fetchedAt": "2026-12-31T18:47:57.862Z",
+ "chartDate": "2026-12-31",
+ "fetchedAt": "2027-01-01T13:37:00.073Z",
  "songs": [
   {
    "rank": 1,
@@ -107,14 +107,16 @@
   {
    "rank": 9,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
    },
-   "songNumber": "604165914",
-   "title": "Love is Blind (Feat. Jung Kook of BTS)",
-   "artist": "코드 쿤스트 (CODE KUNST), 정국",
-   "album": "Prankstar",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/079/15233079_20261202161743_500.jpg?7d2bc97ee4e49d67dff524ff49c677ea/melon/resize/120/quality/80/optimize",
-   "youtubeId": "12s3TIigzeI"
+   "songNumber": "604409156",
+   "title": "별이 떨어지네",
+   "artist": "민희",
+   "album": "천천히 강렬하게 (Soundtrack from Netflix Series)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/943/15948943_20261222112258_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "The Stars Are Falling",
+   "youtubeId": "2IMmmchVhMU"
   },
   {
    "rank": 10,
@@ -132,19 +134,31 @@
   {
    "rank": 11,
    "movement": {
-    "type": "up",
-    "by": 15
+    "type": "down",
+    "by": 2
    },
-   "songNumber": "604409156",
-   "title": "별이 떨어지네",
-   "artist": "민희",
-   "album": "천천히 강렬하게 (Soundtrack from Netflix Series)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/943/15948943_20261222112258_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "The Stars Are Falling",
-   "youtubeId": "2IMmmchVhMU"
+   "songNumber": "604165914",
+   "title": "Love is Blind (Feat. Jung Kook of BTS)",
+   "artist": "코드 쿤스트 (CODE KUNST), 정국",
+   "album": "Prankstar",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/079/15233079_20261202161743_500.jpg?7d2bc97ee4e49d67dff524ff49c677ea/melon/resize/120/quality/80/optimize",
+   "youtubeId": "12s3TIigzeI"
   },
   {
    "rank": 12,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "36397952",
+   "title": "Drowning",
+   "artist": "WOODZ",
+   "album": "OO-LI",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/83/506/11183506_20230426141236_500.jpg?ed1baf91f606271d73e02b62b18d8333/melon/resize/120/quality/80/optimize",
+   "youtubeId": "tiKFuzpX-NA"
+  },
+  {
+   "rank": 13,
    "movement": {
     "type": "down",
     "by": 1
@@ -157,23 +171,9 @@
    "youtubeId": "re8HXvsK3xM"
   },
   {
-   "rank": 13,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "36397952",
-   "title": "Drowning",
-   "artist": "WOODZ",
-   "album": "OO-LI",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/83/506/11183506_20230426141236_500.jpg?ed1baf91f606271d73e02b62b18d8333/melon/resize/120/quality/80/optimize",
-   "youtubeId": "tiKFuzpX-NA"
-  },
-  {
    "rank": 14,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "601807965",
    "title": "REDRED",
@@ -185,8 +185,7 @@
   {
    "rank": 15,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "39231685",
    "title": "Deja Vu",
@@ -198,8 +197,7 @@
   {
    "rank": 16,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "602322595",
    "title": "BAD",
@@ -211,7 +209,35 @@
   {
    "rank": 17,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "602377105",
+   "title": "만찬가",
+   "artist": "태연 (TAEYEON)",
+   "album": "J-POP REMAKE Vol.1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/65/551/13765551_20260626112146_500.jpg?e5fd209ff686e3e356061d7b0f671916/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bansanka",
+   "youtubeId": "VVO05mYGFY8"
+  },
+  {
+   "rank": 18,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "602450078",
+   "title": "Pretty Girl",
+   "artist": "RESCENE (리센느)",
+   "album": "Pretty Girl - Special Single",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/88/545/13788545_20260707111659_500.jpg?3ef0f9e6af1ea09e3f919c7cb69065ed/melon/resize/120/quality/80/optimize",
+   "youtubeId": "qZlu2j2SiBA"
+  },
+  {
+   "rank": 19,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "603448999",
    "title": "Looks Can Kill",
@@ -221,7 +247,7 @@
    "youtubeId": "rsNhWkC4neE"
   },
   {
-   "rank": 18,
+   "rank": 20,
    "movement": {
     "type": "down",
     "by": 2
@@ -235,34 +261,20 @@
    "youtubeId": "v8mCh6TZfEU"
   },
   {
-   "rank": 19,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "602377105",
-   "title": "만찬가",
-   "artist": "태연 (TAEYEON)",
-   "album": "J-POP REMAKE Vol.1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/65/551/13765551_20260626112146_500.jpg?e5fd209ff686e3e356061d7b0f671916/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bansanka",
-   "youtubeId": "VVO05mYGFY8"
-  },
-  {
-   "rank": 20,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "602450078",
-   "title": "Pretty Girl",
-   "artist": "RESCENE (리센느)",
-   "album": "Pretty Girl - Special Single",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/88/545/13788545_20260707111659_500.jpg?3ef0f9e6af1ea09e3f919c7cb69065ed/melon/resize/120/quality/80/optimize",
-   "youtubeId": "qZlu2j2SiBA"
-  },
-  {
    "rank": 21,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "601879407",
+   "title": "Heavy Serenade",
+   "artist": "NMIXX",
+   "album": "Heavy Serenade",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/57/541/13357541_20260511133217_500.jpg?acef6fef7d975effef4694c7da744d64/melon/resize/120/quality/80/optimize",
+   "youtubeId": "6Ycn9qZK09I"
+  },
+  {
+   "rank": 22,
    "movement": {
     "type": "down",
     "by": 1
@@ -276,22 +288,23 @@
    "youtubeId": "i2aRMXZR1k0"
   },
   {
-   "rank": 22,
+   "rank": 23,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "601899271",
+   "title": "It′s Me",
+   "artist": "아일릿(ILLIT)",
+   "album": "MAMIHLAPINATAPAI",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/62/401/13362401_20260430094059_500.jpg?55f79d81921bc12a94b513909300f415/melon/resize/120/quality/80/optimize",
+   "youtubeId": "bMhDJ0S0OBA"
+  },
+  {
+   "rank": 24,
    "movement": {
     "type": "down",
     "by": 1
-   },
-   "songNumber": "601879407",
-   "title": "Heavy Serenade",
-   "artist": "NMIXX",
-   "album": "Heavy Serenade",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/57/541/13357541_20260511133217_500.jpg?acef6fef7d975effef4694c7da744d64/melon/resize/120/quality/80/optimize",
-   "youtubeId": "6Ycn9qZK09I"
-  },
-  {
-   "rank": 23,
-   "movement": {
-    "type": "same"
    },
    "songNumber": "32061975",
    "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
@@ -302,9 +315,9 @@
    "youtubeId": "m3DZsBw5bnE"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 1
    },
    "songNumber": "600287375",
@@ -315,10 +328,24 @@
    "youtubeId": "Qe8fa4b5xNU"
   },
   {
-   "rank": 25,
+   "rank": 26,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "4352438",
+   "title": "첫 눈",
+   "artist": "EXO",
+   "album": "겨울 스페셜 앨범 '12월의 기적 (Miracles In December)'",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/671/2219671_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "The First Snow",
+   "youtubeId": "qxrpa1mKpAk"
+  },
+  {
+   "rank": 27,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
    "songNumber": "604028779",
    "title": "기립 (GiiiRIP)",
@@ -328,36 +355,23 @@
    "youtubeId": "EWLIVoDJ26s"
   },
   {
-   "rank": 26,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "601899271",
-   "title": "It′s Me",
-   "artist": "아일릿(ILLIT)",
-   "album": "MAMIHLAPINATAPAI",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/62/401/13362401_20260430094059_500.jpg?55f79d81921bc12a94b513909300f415/melon/resize/120/quality/80/optimize",
-   "youtubeId": "bMhDJ0S0OBA"
-  },
-  {
-   "rank": 27,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "603538665",
-   "title": "삐그덕 (Feat. 아이유)",
-   "artist": "Crush",
-   "album": "삐그덕 (Feat. 아이유)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/149/55/418/14955418_20261019111743_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "seesaw",
-   "youtubeId": "bSs1gepe_cY"
-  },
-  {
    "rank": 28,
    "movement": {
     "type": "up",
+    "by": 2
+   },
+   "songNumber": "36730261",
+   "title": "사랑하게 될 거야",
+   "artist": "한로로",
+   "album": "이상비행",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/12/872/11312872_20230823162414_500.jpg?c6eca6aca9a6de40b17f1f03028892bc/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Landing in Love",
+   "youtubeId": "h0KIWaUEIgQ"
+  },
+  {
+   "rank": 29,
+   "movement": {
+    "type": "down",
     "by": 1
    },
    "songNumber": "38104031",
@@ -369,36 +383,37 @@
    "youtubeId": "5ly8tAU-n_w"
   },
   {
-   "rank": 29,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "4352438",
-   "title": "첫 눈",
-   "artist": "EXO",
-   "album": "겨울 스페셜 앨범 '12월의 기적 (Miracles In December)'",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/19/671/2219671_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "The First Snow",
-   "youtubeId": "qxrpa1mKpAk"
-  },
-  {
    "rank": 30,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 3
    },
-   "songNumber": "36730261",
-   "title": "사랑하게 될 거야",
-   "artist": "한로로",
-   "album": "이상비행",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/12/872/11312872_20230823162414_500.jpg?c6eca6aca9a6de40b17f1f03028892bc/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Landing in Love",
-   "youtubeId": "h0KIWaUEIgQ"
+   "songNumber": "34360855",
+   "title": "눈이 오잖아(Feat.헤이즈)",
+   "artist": "이무진",
+   "album": "눈이 오잖아(Feat.헤이즈)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/01/677/10801677_20211202181813_500.jpg?0dbebfc379c6b9edd29b9db943c32308/melon/resize/120/quality/80/optimize",
+   "secondTitle": "When it snows",
+   "youtubeId": "-axanJNPbqg"
   },
   {
    "rank": 31,
    "movement": {
-    "type": "up",
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "603538665",
+   "title": "삐그덕 (Feat. 아이유)",
+   "artist": "Crush",
+   "album": "삐그덕 (Feat. 아이유)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/149/55/418/14955418_20261019111743_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "seesaw",
+   "youtubeId": "bSs1gepe_cY"
+  },
+  {
+   "rank": 32,
+   "movement": {
+    "type": "down",
     "by": 1
    },
    "songNumber": "601719416",
@@ -410,9 +425,9 @@
    "youtubeId": "h46otxivn0o"
   },
   {
-   "rank": 32,
+   "rank": 33,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 1
    },
    "songNumber": "38733032",
@@ -422,20 +437,6 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/56/010/11756010_20250331135525_500.jpg?1253aed12fbd252ff6263490542c2739/melon/resize/120/quality/80/optimize",
    "secondTitle": "Sadder Than Yesterday",
    "youtubeId": "1mZ-hoIvEx8"
-  },
-  {
-   "rank": 33,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "34360855",
-   "title": "눈이 오잖아(Feat.헤이즈)",
-   "artist": "이무진",
-   "album": "눈이 오잖아(Feat.헤이즈)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/01/677/10801677_20211202181813_500.jpg?0dbebfc379c6b9edd29b9db943c32308/melon/resize/120/quality/80/optimize",
-   "secondTitle": "When it snows",
-   "youtubeId": "-axanJNPbqg"
   },
   {
    "rank": 34,
@@ -469,33 +470,6 @@
     "type": "up",
     "by": 2
    },
-   "songNumber": "37473973",
-   "title": "Popcorn",
-   "artist": "도경수(D.O.)",
-   "album": "성장 - THE 3RD MINI ALBUM",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/77/689/11477689_20240507151429_500.jpg?da59e0849d54eb7e6ccff961e44f8d70/melon/resize/120/quality/80/optimize",
-   "youtubeId": "3AoruwUKQ3I"
-  },
-  {
-   "rank": 37,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "33411344",
-   "title": "봄 내음보다 너를",
-   "artist": "김나영",
-   "album": "봄 내음보다 너를",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/92/109/10592109_20210413181735_500.jpg?fa092ba912e527a05fc53fcb31ffe6c4/melon/resize/120/quality/80/optimize",
-   "secondTitle": "A Letter for You",
-   "youtubeId": "w2SuylgZdvY"
-  },
-  {
-   "rank": 38,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
    "songNumber": "601332163",
    "title": "RUDE!",
    "artist": "Hearts2Hearts (하츠투하츠)",
@@ -504,9 +478,23 @@
    "youtubeId": "F7sGJVUrkjQ"
   },
   {
-   "rank": 39,
+   "rank": 37,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "37473973",
+   "title": "Popcorn",
+   "artist": "도경수(D.O.)",
+   "album": "성장 - THE 3RD MINI ALBUM",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/77/689/11477689_20240507151429_500.jpg?da59e0849d54eb7e6ccff961e44f8d70/melon/resize/120/quality/80/optimize",
+   "youtubeId": "3AoruwUKQ3I"
+  },
+  {
+   "rank": 38,
+   "movement": {
+    "type": "up",
+    "by": 1
    },
    "songNumber": "37228861",
    "title": "천상연",
@@ -515,6 +503,20 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/21/941/11421941_20240220105008_500.jpg?cdfb359c895c503a708e40d10bdbada7/melon/resize/120/quality/80/optimize",
    "secondTitle": "Heavenly fate",
    "youtubeId": "fQ84rvbfa08"
+  },
+  {
+   "rank": 39,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "33411344",
+   "title": "봄 내음보다 너를",
+   "artist": "김나영",
+   "album": "봄 내음보다 너를",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/92/109/10592109_20210413181735_500.jpg?fa092ba912e527a05fc53fcb31ffe6c4/melon/resize/120/quality/80/optimize",
+   "secondTitle": "A Letter for You",
+   "youtubeId": "w2SuylgZdvY"
   },
   {
    "rank": 40,
@@ -543,8 +545,7 @@
   {
    "rank": 42,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "36699489",
    "title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
@@ -557,15 +558,16 @@
   {
    "rank": 43,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "up",
+    "by": 11
    },
-   "songNumber": "602115220",
-   "title": "LEMONADE",
-   "artist": "aespa",
-   "album": "LEMONADE - The 2nd Album",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/84/085/13384085_20260528181046_500.jpg?YUV444/melon/resize/120",
-   "youtubeId": "83C3TZ4Zm_o"
+   "songNumber": "31927275",
+   "title": "한 페이지가 될 수 있게",
+   "artist": "DAY6 (데이식스)",
+   "album": "The Book of Us : Gravity",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg?84c9c2f6f52301ab6327b78cf41efe82/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Time of Our Life",
+   "youtubeId": "vnS_jn2uibs"
   },
   {
    "rank": 44,
@@ -582,7 +584,35 @@
   {
    "rank": 45,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "602115220",
+   "title": "LEMONADE",
+   "artist": "aespa",
+   "album": "LEMONADE - The 2nd Album",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/84/085/13384085_20260528181046_500.jpg?YUV444/melon/resize/120",
+   "youtubeId": "83C3TZ4Zm_o"
+  },
+  {
+   "rank": 46,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "38071559",
+   "title": "청춘만화",
+   "artist": "이무진",
+   "album": "만화 (滿花)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/08/521/11608521_20241004161722_500.jpg?b5d322a7503e7764ea9c459500077642/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Coming Of Age Story",
+   "youtubeId": "qLJq2muxhWc"
+  },
+  {
+   "rank": 47,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "38429074",
    "title": "모르시나요(PROD.로코베리)",
@@ -593,9 +623,10 @@
    "youtubeId": "tfmwbxBKPh0"
   },
   {
-   "rank": 46,
+   "rank": 48,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
    "songNumber": "38242510",
    "title": "HOME SWEET HOME (feat. 태양, 대성)",
@@ -605,22 +636,23 @@
    "youtubeId": "QtFNIZV_RO8"
   },
   {
-   "rank": 47,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "37390939",
-   "title": "소나기",
-   "artist": "이클립스 (ECLIPSE)",
-   "album": "선재 업고 튀어 OST Part 1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/59/325/11459325_20240405171054_500.jpg?d0a5cf78d5ff0fd792ede55996016f66/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sudden Shower",
-   "youtubeId": "fBB4MaBybyg"
-  },
-  {
-   "rank": 48,
+   "rank": 49,
    "movement": {
     "type": "up",
+    "by": 2
+   },
+   "songNumber": "601719413",
+   "title": "소문의 낙원",
+   "artist": "AKMU (악뮤)",
+   "album": "개화",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/398/13312398_20260406142544_500.jpg?f30cb025baa0cc9d840d16c30d53259f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Paradise of Rumors",
+   "youtubeId": "D54StAZFUrc"
+  },
+  {
+   "rank": 50,
+   "movement": {
+    "type": "down",
     "by": 2
    },
    "songNumber": "39307948",
@@ -632,9 +664,24 @@
    "youtubeId": "19oT04OuBhg"
   },
   {
-   "rank": 49,
+   "rank": 51,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "37390939",
+   "title": "소나기",
+   "artist": "이클립스 (ECLIPSE)",
+   "album": "선재 업고 튀어 OST Part 1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/59/325/11459325_20240405171054_500.jpg?d0a5cf78d5ff0fd792ede55996016f66/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sudden Shower",
+   "youtubeId": "fBB4MaBybyg"
+  },
+  {
+   "rank": 52,
+   "movement": {
+    "type": "down",
+    "by": 3
    },
    "songNumber": "33241003",
    "title": "그대 작은 나의 세상이 되어",
@@ -645,37 +692,10 @@
    "youtubeId": "ERlE9AqiYfQ"
   },
   {
-   "rank": 50,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "38071559",
-   "title": "청춘만화",
-   "artist": "이무진",
-   "album": "만화 (滿花)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/08/521/11608521_20241004161722_500.jpg?b5d322a7503e7764ea9c459500077642/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Coming Of Age Story",
-   "youtubeId": "qLJq2muxhWc"
-  },
-  {
-   "rank": 51,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "601719413",
-   "title": "소문의 낙원",
-   "artist": "AKMU (악뮤)",
-   "album": "개화",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/398/13312398_20260406142544_500.jpg?f30cb025baa0cc9d840d16c30d53259f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Paradise of Rumors",
-   "youtubeId": "D54StAZFUrc"
-  },
-  {
-   "rank": 52,
+   "rank": 53,
    "movement": {
     "type": "down",
-    "by": 4
+    "by": 1
    },
    "songNumber": "31666417",
    "title": "주저하는 연인들을 위해",
@@ -686,10 +706,23 @@
    "youtubeId": "GdoNGNe5CSg"
   },
   {
-   "rank": 53,
+   "rank": 54,
+   "movement": {
+    "type": "up",
+    "by": 16
+   },
+   "songNumber": "37323944",
+   "title": "HAPPY",
+   "artist": "DAY6 (데이식스)",
+   "album": "Fourever",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
+   "youtubeId": "sWXGbkM0tBI"
+  },
+  {
+   "rank": 55,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
    "songNumber": "38300904",
    "title": "toxic till the end",
@@ -699,21 +732,7 @@
    "youtubeId": "eA0lHNZ1KCA"
   },
   {
-   "rank": 54,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "31927275",
-   "title": "한 페이지가 될 수 있게",
-   "artist": "DAY6 (데이식스)",
-   "album": "The Book of Us : Gravity",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg?84c9c2f6f52301ab6327b78cf41efe82/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Time of Our Life",
-   "youtubeId": "vnS_jn2uibs"
-  },
-  {
-   "rank": 55,
+   "rank": 56,
    "movement": {
     "type": "down",
     "by": 1
@@ -726,10 +745,10 @@
    "youtubeId": "rsZwrTNklos"
   },
   {
-   "rank": 56,
+   "rank": 57,
    "movement": {
-    "type": "up",
-    "by": 2
+    "type": "down",
+    "by": 1
    },
    "songNumber": "38626852",
    "title": "너에게 닿기를",
@@ -740,10 +759,10 @@
    "youtubeId": "Ry1RrIVyl1M"
   },
   {
-   "rank": 57,
+   "rank": 58,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 1
    },
    "songNumber": "601013499",
    "title": "404 (New Era)",
@@ -753,7 +772,7 @@
    "youtubeId": "zhHB4dZTChw"
   },
   {
-   "rank": 58,
+   "rank": 59,
    "movement": {
     "type": "down",
     "by": 1
@@ -767,48 +786,22 @@
    "youtubeId": "MezvFK_r-MI"
   },
   {
-   "rank": 59,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "36382580",
-   "title": "헤어지자 말해요",
-   "artist": "박재정",
-   "album": "1집 Alone",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/27/533/11227533_20230419162238_500.jpg?f2aaefe2470b9694d40b0ad16df118a6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Let's Say Goodbye",
-   "youtubeId": "EYzgL19wj2g"
-  },
-  {
    "rank": 60,
    "movement": {
-    "type": "same"
+    "type": "new"
    },
-   "songNumber": "601237102",
-   "title": "BANG BANG",
-   "artist": "IVE (아이브)",
-   "album": "REVIVE+",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/128/45/274/12845274_20260223113048_500.jpg?72cb1aa9aeb78dfbb6b09bdf93941b14/melon/resize/120/quality/80/optimize",
-   "youtubeId": "9qkpcLK422o"
+   "songNumber": "32185128",
+   "title": "이루리",
+   "artist": "우주소녀",
+   "album": "As You Wish",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/53/510/10353510_500.jpg?bf9a247a11c8e991727b0d225107f099/melon/resize/120/quality/80/optimize",
+   "secondTitle": "As You Wish",
+   "youtubeId": "Q93dY2qeMeU"
   },
   {
    "rank": 61,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "34657844",
-   "title": "사랑인가 봐",
-   "artist": "멜로망스",
-   "album": "사랑인가 봐 (사내맞선 OST 스페셜 트랙)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/71/162/10871162_20220217162422_500.jpg?d77ecb572464fd179c5e963a6fe0a351/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sarangninga bwa",
-   "youtubeId": "UoBsiQW23IY"
-  },
-  {
-   "rank": 62,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "34061322",
@@ -820,50 +813,64 @@
    "youtubeId": "LKQ-18LoFQk"
   },
   {
+   "rank": 62,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "601237102",
+   "title": "BANG BANG",
+   "artist": "IVE (아이브)",
+   "album": "REVIVE+",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/128/45/274/12845274_20260223113048_500.jpg?72cb1aa9aeb78dfbb6b09bdf93941b14/melon/resize/120/quality/80/optimize",
+   "youtubeId": "9qkpcLK422o"
+  },
+  {
    "rank": 63,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 4
    },
-   "songNumber": "38123332",
-   "title": "Whiplash",
-   "artist": "aespa",
-   "album": "Whiplash - The 5th Mini Album",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/20/540/11620540_20241018183208_500.jpg?e88933ef18e678ee69ac497989368c77/melon/resize/120/quality/80/optimize",
-   "youtubeId": "jWQx2f-CErU"
+   "songNumber": "36382580",
+   "title": "헤어지자 말해요",
+   "artist": "박재정",
+   "album": "1집 Alone",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/27/533/11227533_20230419162238_500.jpg?f2aaefe2470b9694d40b0ad16df118a6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Let's Say Goodbye",
+   "youtubeId": "EYzgL19wj2g"
   },
   {
    "rank": 64,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 4
    },
-   "songNumber": "37140709",
-   "title": "첫 만남은 계획대로 되지 않아",
-   "artist": "TWS (투어스)",
-   "album": "Sparkling Blue",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/91/902/11391902_20250922111638_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "plot twist",
-   "youtubeId": "9f6AdfijSTg"
+   "songNumber": "30877002",
+   "title": "눈사람",
+   "artist": "정승환",
+   "album": "그리고 봄",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/36/251/10136251_500.jpg?ee6449dbf9f72573726a8f0b7ca56651/melon/resize/120/quality/80/optimize",
+   "secondTitle": "The Snowman",
+   "youtubeId": "gPNu9OIj4Zo"
   },
   {
    "rank": 65,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 4
    },
-   "songNumber": "602839323",
-   "title": "BiiiG",
-   "artist": "BIGBANG (빅뱅)",
-   "album": "BiiiG",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/63/127/14463127_20260819092848_500.jpg?c4f29d951c41970cde93c9ca539ea488/melon/resize/120/quality/80/optimize",
-   "youtubeId": "L8ZnXgbyUuc"
+   "songNumber": "34657844",
+   "title": "사랑인가 봐",
+   "artist": "멜로망스",
+   "album": "사랑인가 봐 (사내맞선 OST 스페셜 트랙)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/71/162/10871162_20220217162422_500.jpg?d77ecb572464fd179c5e963a6fe0a351/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sarangninga bwa",
+   "youtubeId": "UoBsiQW23IY"
   },
   {
    "rank": 66,
    "movement": {
-    "type": "up",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "37145732",
    "title": "Love wins all",
@@ -876,7 +883,21 @@
    "rank": 67,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 3
+   },
+   "songNumber": "37140709",
+   "title": "첫 만남은 계획대로 되지 않아",
+   "artist": "TWS (투어스)",
+   "album": "Sparkling Blue",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/91/902/11391902_20250922111638_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "plot twist",
+   "youtubeId": "9f6AdfijSTg"
+  },
+  {
+   "rank": 68,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "37375706",
    "title": "청혼하지 않을 이유를 못 찾았어",
@@ -887,23 +908,49 @@
    "youtubeId": "j9DEUmZuhP4"
   },
   {
-   "rank": 68,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "30877002",
-   "title": "눈사람",
-   "artist": "정승환",
-   "album": "그리고 봄",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/36/251/10136251_500.jpg?ee6449dbf9f72573726a8f0b7ca56651/melon/resize/120/quality/80/optimize",
-   "secondTitle": "The Snowman",
-   "youtubeId": "gPNu9OIj4Zo"
-  },
-  {
    "rank": 69,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "37323943",
+   "title": "Welcome to the Show",
+   "artist": "DAY6 (데이식스)",
+   "album": "Fourever",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
+   "youtubeId": "RowlrvmyFEk"
+  },
+  {
+   "rank": 70,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "602839323",
+   "title": "BiiiG",
+   "artist": "BIGBANG (빅뱅)",
+   "album": "BiiiG",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/63/127/14463127_20260819092848_500.jpg?c4f29d951c41970cde93c9ca539ea488/melon/resize/120/quality/80/optimize",
+   "youtubeId": "L8ZnXgbyUuc"
+  },
+  {
+   "rank": 71,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "38123332",
+   "title": "Whiplash",
+   "artist": "aespa",
+   "album": "Whiplash - The 5th Mini Album",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/20/540/11620540_20241018183208_500.jpg?e88933ef18e678ee69ac497989368c77/melon/resize/120/quality/80/optimize",
+   "youtubeId": "jWQx2f-CErU"
+  },
+  {
+   "rank": 72,
+   "movement": {
+    "type": "down",
+    "by": 3
    },
    "songNumber": "30232719",
    "title": "예뻤어",
@@ -914,23 +961,10 @@
    "youtubeId": "BS7tz2rAOSA"
   },
   {
-   "rank": 70,
-   "movement": {
-    "type": "up",
-    "by": 4
-   },
-   "songNumber": "37323944",
-   "title": "HAPPY",
-   "artist": "DAY6 (데이식스)",
-   "album": "Fourever",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-   "youtubeId": "sWXGbkM0tBI"
-  },
-  {
-   "rank": 71,
+   "rank": 73,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
    "songNumber": "602939768",
    "title": "노스탈지아",
@@ -941,10 +975,10 @@
    "youtubeId": "lCev6efEaY8"
   },
   {
-   "rank": 72,
+   "rank": 74,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
    "songNumber": "33496587",
    "title": "다정히 내 이름을 부르면",
@@ -955,9 +989,10 @@
    "youtubeId": "YPvrhziJAno"
   },
   {
-   "rank": 73,
+   "rank": 75,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
    "songNumber": "39298775",
    "title": "뛰어(JUMP)",
@@ -967,22 +1002,10 @@
    "youtubeId": "CgCVZdcKcqY"
   },
   {
-   "rank": 74,
+   "rank": 76,
    "movement": {
     "type": "down",
-    "by": 2
-   },
-   "songNumber": "36617841",
-   "title": "Seven (feat. Latto) - Clean Ver.",
-   "artist": "정국",
-   "album": "Seven (feat. Latto) - Clean Ver.",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/86/070/11286070_20230713181059_500.jpg?0b3a98d363e31435d805d60e3041a54b/melon/resize/120/quality/80/optimize",
-   "youtubeId": "Vs64cZbeY88"
-  },
-  {
-   "rank": 75,
-   "movement": {
-    "type": "same"
+    "by": 1
    },
    "songNumber": "37928383",
    "title": "Pinball",
@@ -992,20 +1015,20 @@
    "youtubeId": "B8JJ8RNM-60"
   },
   {
-   "rank": 76,
+   "rank": 77,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 3
    },
-   "songNumber": "37323943",
-   "title": "Welcome to the Show",
-   "artist": "DAY6 (데이식스)",
-   "album": "Fourever",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-   "youtubeId": "RowlrvmyFEk"
+   "songNumber": "36617841",
+   "title": "Seven (feat. Latto) - Clean Ver.",
+   "artist": "정국",
+   "album": "Seven (feat. Latto) - Clean Ver.",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/86/070/11286070_20230713181059_500.jpg?0b3a98d363e31435d805d60e3041a54b/melon/resize/120/quality/80/optimize",
+   "youtubeId": "Vs64cZbeY88"
   },
   {
-   "rank": 77,
+   "rank": 78,
    "movement": {
     "type": "down",
     "by": 1
@@ -1018,7 +1041,7 @@
    "youtubeId": "lQ-w9M447w0"
   },
   {
-   "rank": 78,
+   "rank": 79,
    "movement": {
     "type": "down",
     "by": 1
@@ -1032,23 +1055,23 @@
    "youtubeId": "xEeFrLSkMm8"
   },
   {
-   "rank": 79,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "600791038",
-   "title": "이 밤을 빌려 말해요",
-   "artist": "PLAVE",
-   "album": "이 밤을 빌려 말해요 (오늘 밤, 세계에서 이 사랑이 사라진다 해도 X PLAVE)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/58/320/12458320_20251226151630_500.jpg?f65d0d69f34272cc30d9c8920425a607/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Borrow your night",
-   "youtubeId": "1vcSpgCuQXU"
-  },
-  {
    "rank": 80,
    "movement": {
     "type": "up",
+    "by": 2
+   },
+   "songNumber": "34753369",
+   "title": "입춘",
+   "artist": "한로로",
+   "album": "입춘",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/90/163/10890163_20220311160155_500.jpg?330d8a2dcfe633ae36d500fb42d3ee1b/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Let Me Love My Youth",
+   "youtubeId": "pNi9PjmbUrI"
+  },
+  {
+   "rank": 81,
+   "movement": {
+    "type": "down",
     "by": 1
    },
    "songNumber": "38426197",
@@ -1060,10 +1083,24 @@
    "youtubeId": "B4mLKcVIERs"
   },
   {
-   "rank": 81,
+   "rank": 82,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 3
+   },
+   "songNumber": "600791038",
+   "title": "이 밤을 빌려 말해요",
+   "artist": "PLAVE",
+   "album": "이 밤을 빌려 말해요 (오늘 밤, 세계에서 이 사랑이 사라진다 해도 X PLAVE)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/58/320/12458320_20251226151630_500.jpg?f65d0d69f34272cc30d9c8920425a607/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Borrow your night",
+   "youtubeId": "1vcSpgCuQXU"
+  },
+  {
+   "rank": 83,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "32872978",
    "title": "Dynamite",
@@ -1073,49 +1110,10 @@
    "youtubeId": "82wGTOAdt2A"
   },
   {
-   "rank": 82,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "34753369",
-   "title": "입춘",
-   "artist": "한로로",
-   "album": "입춘",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/90/163/10890163_20220311160155_500.jpg?330d8a2dcfe633ae36d500fb42d3ee1b/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Let Me Love My Youth",
-   "youtubeId": "pNi9PjmbUrI"
-  },
-  {
-   "rank": 83,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "38120327",
-   "title": "APT.",
-   "artist": "로제 (ROSÉ), Bruno Mars",
-   "album": "APT.",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/19/809/11619809_20241018103507_500.jpg?6bf26e2f623ff5208bebf9c51f9e2fcf/melon/resize/120/quality/80/optimize",
-   "youtubeId": "ekr2nIex040"
-  },
-  {
    "rank": 84,
    "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "603052340",
-   "title": "Dear my crazy soulmate",
-   "artist": "아이유",
-   "album": "이 별로부터",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/35/765/14535765_20260909154035_500.jpg?0b64762c3d99481dd8244f57cf5baa06/melon/resize/120/quality/80/optimize",
-   "youtubeId": "RdUV9Ms5GM4"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "up",
-    "by": 9
+    "by": 1
    },
    "songNumber": "604409157",
    "title": "비 오는 새벽 소리",
@@ -1126,10 +1124,22 @@
    "youtubeId": "mVp_uC7kkgc"
   },
   {
-   "rank": 86,
+   "rank": 85,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
+   },
+   "songNumber": "38120327",
+   "title": "APT.",
+   "artist": "로제 (ROSÉ), Bruno Mars",
+   "album": "APT.",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/19/809/11619809_20241018103507_500.jpg?6bf26e2f623ff5208bebf9c51f9e2fcf/melon/resize/120/quality/80/optimize",
+   "youtubeId": "ekr2nIex040"
+  },
+  {
+   "rank": 86,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "602313594",
    "title": "Lemon Tang",
@@ -1142,7 +1152,20 @@
    "rank": 87,
    "movement": {
     "type": "down",
-    "by": 4
+    "by": 3
+   },
+   "songNumber": "603052340",
+   "title": "Dear my crazy soulmate",
+   "artist": "아이유",
+   "album": "이 별로부터",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/35/765/14535765_20260909154035_500.jpg?0b64762c3d99481dd8244f57cf5baa06/melon/resize/120/quality/80/optimize",
+   "youtubeId": "RdUV9Ms5GM4"
+  },
+  {
+   "rank": 88,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "1489805",
    "title": "Must Have Love",
@@ -1152,7 +1175,19 @@
    "youtubeId": "B9PS6nOuF3c"
   },
   {
-   "rank": 88,
+   "rank": 89,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "37347913",
+   "title": "Lucky Girl Syndrome",
+   "artist": "아일릿(ILLIT)",
+   "album": "SUPER REAL ME",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/50/069/11450069_20240325110702_500.jpg?96139e1442ce3ea2eafc2742733b3bb2/melon/resize/120/quality/80/optimize",
+   "youtubeId": "UCmgGZbfjmk"
+  },
+  {
+   "rank": 90,
    "movement": {
     "type": "down",
     "by": 2
@@ -1165,36 +1200,9 @@
    "youtubeId": "vBtlj4d-OZA"
   },
   {
-   "rank": 89,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "38629386",
-   "title": "like JENNIE",
-   "artist": "제니 (JENNIE)",
-   "album": "Ruby",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/30/946/11730946_20250307173452_500.jpg?4bb4ad8df2c3d590e5b8445c1e81c9a3/melon/resize/120/quality/80/optimize",
-   "youtubeId": "JSFG-IE8n_c"
-  },
-  {
-   "rank": 90,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "601555642",
-   "title": "SWIM",
-   "artist": "방탄소년단",
-   "album": "ARIRANG",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/129/27/820/12927820_20260320091310_500.jpg?8c6afc236e001953b193762fdf912f90/melon/resize/120/quality/80/optimize",
-   "youtubeId": "JWuJWia0MbY"
-  },
-  {
    "rank": 91,
    "movement": {
-    "type": "down",
-    "by": 3
+    "type": "same"
    },
    "songNumber": "2511767",
    "title": "로맨틱 겨울 (Feat. 김진호 Of SG워너비)",
@@ -1207,7 +1215,34 @@
   {
    "rank": 92,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "38629386",
+   "title": "like JENNIE",
+   "artist": "제니 (JENNIE)",
+   "album": "Ruby",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/30/946/11730946_20250307173452_500.jpg?4bb4ad8df2c3d590e5b8445c1e81c9a3/melon/resize/120/quality/80/optimize",
+   "youtubeId": "JSFG-IE8n_c"
+  },
+  {
+   "rank": 93,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "601555642",
+   "title": "SWIM",
+   "artist": "방탄소년단",
+   "album": "ARIRANG",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/129/27/820/12927820_20260320091310_500.jpg?8c6afc236e001953b193762fdf912f90/melon/resize/120/quality/80/optimize",
+   "youtubeId": "JWuJWia0MbY"
+  },
+  {
+   "rank": 94,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "34908740",
    "title": "우리들의 블루스",
@@ -1218,9 +1253,10 @@
    "youtubeId": "JPPIrXdocjQ"
   },
   {
-   "rank": 93,
+   "rank": 95,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
    "songNumber": "603712836",
    "title": "MEME",
@@ -1230,10 +1266,10 @@
    "youtubeId": "pey3E47eSc8"
   },
   {
-   "rank": 94,
+   "rank": 96,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 2
    },
    "songNumber": "3973781",
    "title": "크리스마스니까",
@@ -1244,10 +1280,22 @@
    "youtubeId": "JkRKxxLiDNI"
   },
   {
-   "rank": 95,
+   "rank": 97,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "new"
+   },
+   "songNumber": "601356371",
+   "title": "BLACKHOLE",
+   "artist": "IVE (아이브)",
+   "album": "REVIVE+",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/128/45/274/12845274_20260223113048_500.jpg?72cb1aa9aeb78dfbb6b09bdf93941b14/melon/resize/120/quality/80/optimize",
+   "youtubeId": "1Lmy7qwmSMc"
+  },
+  {
+   "rank": 98,
+   "movement": {
+    "type": "down",
+    "by": 3
    },
    "songNumber": "603712837",
    "title": "Dragon",
@@ -1257,10 +1305,10 @@
    "youtubeId": "9XttLI0oH0I"
   },
   {
-   "rank": 96,
+   "rank": 99,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 3
    },
    "songNumber": "602732384",
    "title": "Pop Off Pop Off",
@@ -1270,9 +1318,10 @@
    "youtubeId": "UsbRoaH6y-Q"
   },
   {
-   "rank": 97,
+   "rank": 100,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
    },
    "songNumber": "39765727",
    "title": "순간을 영원처럼",
@@ -1281,45 +1330,6 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/120/83/192/12083192_20250828155052_500.jpg?cb0b44883a8b13fccb78b2ff216a0323/melon/resize/120/quality/80/optimize",
    "secondTitle": "Eternal Moment",
    "youtubeId": "sFK89gemgKM"
-  },
-  {
-   "rank": 98,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "603339939",
-   "title": "Star Trace",
-   "artist": "PLAVE",
-   "album": "HYPERDRIVE",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/146/29/242/14629242_20261007150642_500.jpg?YUV444/melon/resize/120",
-   "youtubeId": "TBmE7m0yEwY"
-  },
-  {
-   "rank": 99,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "603801191",
-   "title": "Angel Bite",
-   "artist": "투모로우바이투게더",
-   "album": "PERFECT STORM",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/15/131/15115131_20261102175232_500.jpg?8bab7bb269dc3769e329fb7df245cec8/melon/resize/120/quality/80/optimize",
-   "youtubeId": "bFLkXVvHV64"
-  },
-  {
-   "rank": 100,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "602951446",
-   "title": "또또",
-   "artist": "임영웅",
-   "album": "IM HERO 10",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/98/154/14498154_20260910102107_500.jpg?0276413be119ceca5ac0a4814b926a09/melon/resize/120/quality/80/optimize",
-   "secondTitle": "ToTo",
-   "youtubeId": "d6rrtRhN9YM"
   }
  ]
 }

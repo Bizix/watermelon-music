@@ -1,13 +1,39 @@
 {
  "version": 1,
  "genre": "GN1800",
- "chartDate": "2026-12-30",
- "fetchedAt": "2026-12-31T18:48:34.008Z",
+ "chartDate": "2026-12-31",
+ "fetchedAt": "2027-01-01T13:37:35.728Z",
  "songs": [
   {
    "rank": 1,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 59
+   },
+   "songNumber": "5655192",
+   "title": "듣기만 해도 성공하는 음악",
+   "artist": "조빈",
+   "album": "조빈 일집 명상판타지",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/12/944/2312944_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Deutgiman haedo seonggonghaneun eumak"
+  },
+  {
+   "rank": 2,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "5655186",
+   "title": "듣기만 해도 부자 되는 음악",
+   "artist": "조빈",
+   "album": "조빈 일집 명상판타지",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/12/944/2312944_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Deutgiman haedo buja doeneun eumak"
+  },
+  {
+   "rank": 3,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "4365585",
    "title": "River Flows In You",
@@ -16,9 +42,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/22/024/2222024_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
    "songNumber": "36467456",
    "title": "Merry Christmas Mr. Lawrence",
@@ -27,45 +54,9 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/49/363/11249363_20230522145855_500.jpg?a36c5bd3c777d9b98dd45f7ddf7ab5f0/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 3,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "3623788",
-   "title": "Reminiscent (회상)",
-   "artist": "이루마",
-   "album": "The Best - Reminiscent 10th Anniversary",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/39/606/2039606_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 4,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "6677",
-   "title": "Lake Louise",
-   "artist": "Yuhki Kuramoto",
-   "album": "Reminiscence (Piano Solo Selection)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/005/2005_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 5,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "3956375",
-   "title": "Merry Christmas Mr. Lawrence",
-   "artist": "Sakamoto Ryuichi",
-   "album": "Three",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/66/387/2166387_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 6,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "5624221",
@@ -75,12 +66,25 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/08/557/2308557_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 6,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "3623788",
+   "title": "Reminiscent (회상)",
+   "artist": "이루마",
+   "album": "The Best - Reminiscent 10th Anniversary",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/39/606/2039606_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 7,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
    },
-   "songNumber": "6676",
-   "title": "Romance",
+   "songNumber": "6677",
+   "title": "Lake Louise",
    "artist": "Yuhki Kuramoto",
    "album": "Reminiscence (Piano Solo Selection)",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/005/2005_500.jpg/melon/resize/120/quality/80/optimize"
@@ -88,7 +92,20 @@
   {
    "rank": 8,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "3956375",
+   "title": "Merry Christmas Mr. Lawrence",
+   "artist": "Sakamoto Ryuichi",
+   "album": "Three",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/66/387/2166387_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 9,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "493148",
    "title": "Last Carnival",
@@ -97,9 +114,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/000/33/074/33074_20210302151907_500.jpg?77b40c95db0f106fff89da8662a60c6a/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "6676",
+   "title": "Romance",
+   "artist": "Yuhki Kuramoto",
+   "album": "Reminiscence (Piano Solo Selection)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/005/2005_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 11,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "5624241",
    "title": "May Be",
@@ -108,9 +138,9 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/08/557/2308557_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 10,
+   "rank": 12,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 2
    },
    "songNumber": "31469331",
@@ -119,30 +149,6 @@
    "album": "수면을 위한 빗소리",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/102/29/280/10229280_500.jpg?cd69f05244ab80a1a74348eeb43341a6/melon/resize/120/quality/80/optimize",
    "secondTitle": "Sumyeoneul wihan bitsori"
-  },
-  {
-   "rank": 11,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "5480252",
-   "title": "Chaconne",
-   "artist": "이루마",
-   "album": "너에게 보내는 피아노",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/92/594/2292594_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 12,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "2642762",
-   "title": "사랑하는 이들에게",
-   "artist": "정재형",
-   "album": "Le Petit Piano",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/008/57/554/857554_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Running"
   },
   {
    "rank": 13,
@@ -158,8 +164,33 @@
   {
    "rank": 14,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "5480252",
+   "title": "Chaconne",
+   "artist": "이루마",
+   "album": "너에게 보내는 피아노",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/92/594/2292594_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 15,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "2642762",
+   "title": "사랑하는 이들에게",
+   "artist": "정재형",
+   "album": "Le Petit Piano",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/008/57/554/857554_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Running"
+  },
+  {
+   "rank": 16,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "729875",
    "title": "얼음연못",
@@ -169,10 +200,10 @@
    "secondTitle": "Eoreummyeonmot"
   },
   {
-   "rank": 15,
+   "rank": 17,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
    "songNumber": "7888662",
    "title": "참 좋은날 당신을 만났습니다",
@@ -182,47 +213,10 @@
    "secondTitle": "Cham joeunnal dangsineul mannatseumnida"
   },
   {
-   "rank": 16,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8063846",
-   "title": "그 시절, 너와 나",
-   "artist": "Afternoon Walk",
-   "album": "그 시절, 너와 나",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/68/723/2668723_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geu sijeol, neowa na"
-  },
-  {
-   "rank": 17,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "5806483",
-   "title": "가장 조용했던 밤의 위로",
-   "artist": "Yellow Bridge",
-   "album": "가장 조용했던 밤의 위로",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/33/047/2333047_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gajang joyonghaetdeon bamui wiro"
-  },
-  {
    "rank": 18,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "30414229",
-   "title": "f l o w e r",
-   "artist": "이루마",
-   "album": "f l o w e r",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/62/379/10062379_500.jpg?9f05b8c101b0cfddbcf951e3b48418b7/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 19,
-   "movement": {
-    "type": "down",
-    "by": 2
+    "by": 1
    },
    "songNumber": "4840681",
    "title": "Love Me",
@@ -231,60 +225,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/77/419/2277419_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "movement": {
     "type": "down",
-    "by": 2
-   },
-   "songNumber": "7990907",
-   "title": "꽃이 되어 피다",
-   "artist": "Kian",
-   "album": "꽃이 되어 피다",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/58/520/2658520_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kkochi doeeo pida"
-  },
-  {
-   "rank": 21,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "446547",
-   "title": "Meditation",
-   "artist": "Yuhki Kuramoto",
-   "album": "Concertino",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/30/759/30759_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 22,
-   "movement": {
-    "type": "up",
     "by": 1
    },
-   "songNumber": "490467",
-   "title": "Indigo",
+   "songNumber": "30414229",
+   "title": "f l o w e r",
    "artist": "이루마",
-   "album": "From The Yellow Room",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/969/32969_500.jpg/melon/resize/120/quality/80/optimize"
+   "album": "f l o w e r",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/62/379/10062379_500.jpg?9f05b8c101b0cfddbcf951e3b48418b7/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 23,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "8016134",
-   "title": "너의 별이 반짝일 때",
-   "artist": "Wish Tree",
-   "album": "너의 별이 반짝일 때",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/62/032/2662032_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Neoui byeori banjjangnil ttae"
-  },
-  {
-   "rank": 24,
+   "rank": 20,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 4
    },
    "songNumber": "9611345",
    "title": "언제나 몇 번이라도 (센과 치히로의 행방불명)",
@@ -294,7 +250,95 @@
    "secondTitle": "Eonjena myeot beonirado"
   },
   {
+   "rank": 21,
+   "movement": {
+    "type": "up",
+    "by": 11
+   },
+   "songNumber": "30748939",
+   "title": "Summer (기쿠지로의 여름 OST)",
+   "artist": "Various Artists",
+   "album": "세상에서 가장 아름다운 선율 (피아노 명곡 모음집)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/163/10114163_500.jpg?c26d55bee3c78ca52a47457cde11a748/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 22,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "8063846",
+   "title": "그 시절, 너와 나",
+   "artist": "Afternoon Walk",
+   "album": "그 시절, 너와 나",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/68/723/2668723_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geu sijeol, neowa na"
+  },
+  {
+   "rank": 23,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "7990907",
+   "title": "꽃이 되어 피다",
+   "artist": "Kian",
+   "album": "꽃이 되어 피다",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/58/520/2658520_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Kkochi doeeo pida"
+  },
+  {
+   "rank": 24,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "8016134",
+   "title": "너의 별이 반짝일 때",
+   "artist": "Wish Tree",
+   "album": "너의 별이 반짝일 때",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/62/032/2662032_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Neoui byeori banjjangnil ttae"
+  },
+  {
    "rank": 25,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "446547",
+   "title": "Meditation",
+   "artist": "Yuhki Kuramoto",
+   "album": "Concertino",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/30/759/30759_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 26,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "490467",
+   "title": "Indigo",
+   "artist": "이루마",
+   "album": "From The Yellow Room",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/969/32969_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 27,
+   "movement": {
+    "type": "down",
+    "by": 10
+   },
+   "songNumber": "5806483",
+   "title": "가장 조용했던 밤의 위로",
+   "artist": "Yellow Bridge",
+   "album": "가장 조용했던 밤의 위로",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/33/047/2333047_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gajang joyonghaetdeon bamui wiro"
+  },
+  {
+   "rank": 28,
    "movement": {
     "type": "down",
     "by": 3
@@ -307,145 +351,10 @@
    "secondTitle": "Syopaeng nokteon yasanggok Chopin - Nocturne op.9 No.2"
   },
   {
-   "rank": 26,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "7997098",
-   "title": "너의 순간들(Your Moments)",
-   "artist": "에쉬톤 (Ashtone)",
-   "album": "Your Moments",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/59/479/2659479_500.jpg?abf35d8c1f5bdfac2f5b38e75bb58b53/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 27,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "490468",
-   "title": "Kiss The Rain",
-   "artist": "이루마",
-   "album": "From The Yellow Room",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/969/32969_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 28,
-   "movement": {
-    "type": "up",
-    "by": 7
-   },
-   "songNumber": "5816228",
-   "title": "별의 바다 (Sea Of Stars)",
-   "artist": "로맨틱브리즈",
-   "album": "별의 바다 (Sea Of Stars)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/34/492/2334492_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 29,
    "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "7847678",
-   "title": "우리가 아름답던 날들",
-   "artist": "느긋",
-   "album": "니가 떠나고, 열한번째 비",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/240/2639240_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Uriga areumdapdeon naldeul"
-  },
-  {
-   "rank": 30,
-   "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "30065331",
-   "title": "위로가 필요한 밤에",
-   "artist": "Little Fish",
-   "album": "위로가 필요한 밤에",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/10/784/10010784_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Wiroga pillyohan bame"
-  },
-  {
-   "rank": 31,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "4746428",
-   "title": "Blue Sea",
-   "artist": "Bird",
-   "album": "Blue Sea",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/67/144/2267144_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 32,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "30748939",
-   "title": "Summer (기쿠지로의 여름 OST)",
-   "artist": "Various Artists",
-   "album": "세상에서 가장 아름다운 선율 (피아노 명곡 모음집)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/14/163/10114163_500.jpg?c26d55bee3c78ca52a47457cde11a748/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 33,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "5689910",
-   "title": "Happy Day",
-   "artist": "Green Diary",
-   "album": "New Beginnings",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/17/613/2317613_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 34,
-   "movement": {
-    "type": "up",
-    "by": 7
-   },
-   "songNumber": "493145",
-   "title": "Long Long Ago",
-   "artist": "Acoustic Cafe",
-   "album": "For Your Memories",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/000/33/074/33074_20210302151907_500.jpg?77b40c95db0f106fff89da8662a60c6a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 35,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "3811079",
-   "title": "기억에 머무르다 - Stay In Memory",
-   "artist": "이루마",
-   "album": "기억에 머무르다 - Stay In Memory",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/25/020/2125020_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Stay in Memory"
-  },
-  {
-   "rank": 36,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8043255",
-   "title": "돌아오는 길 위에 서서",
-   "artist": "데이 모먼트",
-   "album": "돌아오는 길 위에 서서",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/65/606/2665606_500.jpg?3afb848f0755ff29840e4a048af49e8c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Doraoneun gil wie seoseo"
-  },
-  {
-   "rank": 37,
-   "movement": {
-    "type": "down",
-    "by": 10
+    "by": 8
    },
    "songNumber": "7963707",
    "title": "자장가",
@@ -455,10 +364,10 @@
    "secondTitle": "Jajangga"
   },
   {
-   "rank": 38,
+   "rank": 30,
    "movement": {
     "type": "up",
-    "by": 1
+    "by": 8
    },
    "songNumber": "4189613",
    "title": "Ballade Pour Adeline",
@@ -467,45 +376,106 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/021/94/836/2194836_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 39,
+   "rank": 31,
    "movement": {
-    "type": "up",
-    "by": 4
+    "type": "down",
+    "by": 5
    },
-   "songNumber": "5480251",
-   "title": "When The Love Falls",
+   "songNumber": "7997098",
+   "title": "너의 순간들(Your Moments)",
+   "artist": "에쉬톤 (Ashtone)",
+   "album": "Your Moments",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/59/479/2659479_500.jpg?abf35d8c1f5bdfac2f5b38e75bb58b53/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 32,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "490468",
+   "title": "Kiss The Rain",
    "artist": "이루마",
-   "album": "너에게 보내는 피아노",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/92/594/2292594_500.jpg/melon/resize/120/quality/80/optimize"
+   "album": "From The Yellow Room",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/32/969/32969_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 40,
+   "rank": 33,
    "movement": {
-    "type": "up",
-    "by": 10
+    "type": "down",
+    "by": 5
    },
-   "songNumber": "8001293",
-   "title": "바다가 보이는 언덕",
+   "songNumber": "5816228",
+   "title": "별의 바다 (Sea Of Stars)",
    "artist": "로맨틱브리즈",
-   "album": "바다가 보이는 언덕",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/60/092/2660092_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Badaga boineun eondeok"
+   "album": "별의 바다 (Sea Of Stars)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/34/492/2334492_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 41,
+   "rank": 34,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "4746428",
+   "title": "Blue Sea",
+   "artist": "Bird",
+   "album": "Blue Sea",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/67/144/2267144_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 35,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "7847678",
+   "title": "우리가 아름답던 날들",
+   "artist": "느긋",
+   "album": "니가 떠나고, 열한번째 비",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/240/2639240_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Uriga areumdapdeon naldeul"
+  },
+  {
+   "rank": 36,
    "movement": {
     "type": "down",
     "by": 1
    },
-   "songNumber": "104083",
-   "title": "지금은 우리가 멀리 있을지라도",
-   "artist": "김광민",
-   "album": "보내지 못한 편지",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/332/8332_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jigeumeun uriga meolli isseuljirado"
+   "songNumber": "3811079",
+   "title": "기억에 머무르다 - Stay In Memory",
+   "artist": "이루마",
+   "album": "기억에 머무르다 - Stay In Memory",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/25/020/2125020_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Stay in Memory"
   },
   {
-   "rank": 42,
+   "rank": 37,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "493145",
+   "title": "Long Long Ago",
+   "artist": "Acoustic Cafe",
+   "album": "For Your Memories",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/000/33/074/33074_20210302151907_500.jpg?77b40c95db0f106fff89da8662a60c6a/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 38,
+   "movement": {
+    "type": "up",
+    "by": 20
+   },
+   "songNumber": "32425246",
+   "title": "시대를 초월한 마음 - 이누야샤 1기 극장판",
+   "artist": "알베스 (Alves)",
+   "album": "일본 애니메이션 OST 모음",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/96/764/10396764_20200302145835_500.jpg?458f36e0e29078a1160f65aab65e9f76/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sidaereul chowolhan maeum - inuyasya 1gi geukjangpan"
+  },
+  {
+   "rank": 39,
    "movement": {
     "type": "up",
     "by": 3
@@ -517,7 +487,108 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/101/65/517/10165517_500.jpg?a820435f51d234be6a284d26615b6080/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 40,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "8043255",
+   "title": "돌아오는 길 위에 서서",
+   "artist": "데이 모먼트",
+   "album": "돌아오는 길 위에 서서",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/65/606/2665606_500.jpg?3afb848f0755ff29840e4a048af49e8c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Doraoneun gil wie seoseo"
+  },
+  {
+   "rank": 41,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "5689910",
+   "title": "Happy Day",
+   "artist": "Green Diary",
+   "album": "New Beginnings",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/17/613/2317613_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 42,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "5480251",
+   "title": "When The Love Falls",
+   "artist": "이루마",
+   "album": "너에게 보내는 피아노",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/92/594/2292594_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 43,
+   "movement": {
+    "type": "down",
+    "by": 13
+   },
+   "songNumber": "30065331",
+   "title": "위로가 필요한 밤에",
+   "artist": "Little Fish",
+   "album": "위로가 필요한 밤에",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/10/784/10010784_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Wiroga pillyohan bame"
+  },
+  {
+   "rank": 44,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "7963723",
+   "title": "할아버지 시계",
+   "artist": "피아노자장가",
+   "album": "굿나잇 자장자장 예쁜꿈 Vol 2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/54/740/2654740_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Harabeoji sigye"
+  },
+  {
+   "rank": 45,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "104083",
+   "title": "지금은 우리가 멀리 있을지라도",
+   "artist": "김광민",
+   "album": "보내지 못한 편지",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/332/8332_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jigeumeun uriga meolli isseuljirado"
+  },
+  {
+   "rank": 46,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "8001293",
+   "title": "바다가 보이는 언덕",
+   "artist": "로맨틱브리즈",
+   "album": "바다가 보이는 언덕",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/60/092/2660092_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Badaga boineun eondeok"
+  },
+  {
+   "rank": 47,
+   "movement": {
+    "type": "same"
+   },
+   "songNumber": "30070862",
+   "title": "마음으로 가는 길",
+   "artist": "마음스케치",
+   "album": "마음으로 가는 길",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/11/618/10011618_500.jpg?7d14f5978d76295272636f4ec40d0ebb/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Maeumeuro ganeun gil"
+  },
+  {
+   "rank": 48,
    "movement": {
     "type": "down",
     "by": 5
@@ -530,34 +601,59 @@
    "secondTitle": "Barami bureooneun goseuro"
   },
   {
-   "rank": 44,
+   "rank": 49,
    "movement": {
     "type": "up",
-    "by": 17
+    "by": 4
    },
-   "songNumber": "6694",
-   "title": "Lake Louis Ⅱ",
-   "artist": "Yuhki Kuramoto",
-   "album": "Lake Misty Blue",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/006/2006_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "5542764",
+   "title": "Fresh Morning",
+   "artist": "Healing",
+   "album": "Fresh Morning",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/99/357/2299357_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 45,
+   "rank": 50,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "272495",
+   "title": "Thanksgiving",
+   "artist": "George Winston",
+   "album": "An Invitation To Windham Hill Vol.1",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/20/886/20886_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 51,
+   "movement": {
+    "type": "up",
+    "by": 10
+   },
+   "songNumber": "7902343",
+   "title": "따뜻한 그날",
+   "artist": "우리집",
+   "album": "따뜻한 그날",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/47/163/2647163_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ttatteutan geunal"
+  },
+  {
+   "rank": 52,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 4
    },
-   "songNumber": "7963723",
-   "title": "할아버지 시계",
-   "artist": "피아노자장가",
-   "album": "굿나잇 자장자장 예쁜꿈 Vol 2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/54/740/2654740_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Harabeoji sigye"
+   "songNumber": "5718650",
+   "title": "Daily Life",
+   "artist": "Green Tea",
+   "album": "Daily Life",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/429/2321429_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 46,
+   "rank": 53,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 7
    },
    "songNumber": "8005697",
    "title": "너의 기억은 눈부시다",
@@ -567,34 +663,9 @@
    "secondTitle": "Neoui gieogeun nunbusida"
   },
   {
-   "rank": 47,
+   "rank": 54,
    "movement": {
     "type": "down",
-    "by": 10
-   },
-   "songNumber": "30070862",
-   "title": "마음으로 가는 길",
-   "artist": "마음스케치",
-   "album": "마음으로 가는 길",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/11/618/10011618_500.jpg?7d14f5978d76295272636f4ec40d0ebb/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Maeumeuro ganeun gil"
-  },
-  {
-   "rank": 48,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "5718650",
-   "title": "Daily Life",
-   "artist": "Green Tea",
-   "album": "Daily Life",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/429/2321429_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 49,
-   "movement": {
-    "type": "up",
     "by": 5
    },
    "songNumber": "1630033",
@@ -604,10 +675,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/50/655/350655_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 50,
+   "rank": 55,
    "movement": {
     "type": "down",
-    "by": 6
+    "by": 5
    },
    "songNumber": "5768338",
    "title": "우리가 아니라는 이유로",
@@ -617,71 +688,9 @@
    "secondTitle": "From the heart"
   },
   {
-   "rank": 51,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8030000",
-   "title": "오늘은 왠지...",
-   "artist": "My Tree",
-   "album": "오늘은 왠지...",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/63/842/2663842_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Oneureun waenji..."
-  },
-  {
-   "rank": 52,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "5829487",
-   "title": "그날의 너, 눈부시던 햇살",
-   "artist": "143am",
-   "album": "Am 1:43",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/36/562/2336562_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geunarui neo, nunbusideon haetsal"
-  },
-  {
-   "rank": 53,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "5542764",
-   "title": "Fresh Morning",
-   "artist": "Healing",
-   "album": "Fresh Morning",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/99/357/2299357_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 54,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "272495",
-   "title": "Thanksgiving",
-   "artist": "George Winston",
-   "album": "An Invitation To Windham Hill Vol.1",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/20/886/20886_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 55,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "7998989",
-   "title": "둘이서 걷던 길",
-   "artist": "레인시티 (RainCity)",
-   "album": "둘이서 걷던 길",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/59/801/2659801_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Duriseo geotdeon gil"
-  },
-  {
    "rank": 56,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "4433068",
    "title": "Happy And Sad",
@@ -693,33 +702,31 @@
    "rank": 57,
    "movement": {
     "type": "down",
-    "by": 10
+    "by": 13
    },
-   "songNumber": "8025485",
-   "title": "골목길 너의 집 앞",
-   "artist": "Acoustic Mate",
-   "album": "골목길 너의 집 앞",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/63/242/2663242_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Golmokgil neoui jip ap"
+   "songNumber": "6694",
+   "title": "Lake Louis Ⅱ",
+   "artist": "Yuhki Kuramoto",
+   "album": "Lake Misty Blue",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/006/2006_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 58,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 7
    },
-   "songNumber": "32425246",
-   "title": "시대를 초월한 마음 - 이누야샤 1기 극장판",
-   "artist": "알베스 (Alves)",
-   "album": "일본 애니메이션 OST 모음",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/96/764/10396764_20200302145835_500.jpg?458f36e0e29078a1160f65aab65e9f76/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sidaereul chowolhan maeum - inuyasya 1gi geukjangpan"
+   "songNumber": "8030000",
+   "title": "오늘은 왠지...",
+   "artist": "My Tree",
+   "album": "오늘은 왠지...",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/63/842/2663842_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Oneureun waenji..."
   },
   {
    "rank": 59,
    "movement": {
-    "type": "up",
-    "by": 4
+    "type": "same"
    },
    "songNumber": "7849440",
    "title": "Suddenly",
@@ -730,45 +737,33 @@
   {
    "rank": 60,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 8
    },
-   "songNumber": "5655192",
-   "title": "듣기만 해도 성공하는 음악",
-   "artist": "조빈",
-   "album": "조빈 일집 명상판타지",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/12/944/2312944_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Deutgiman haedo seonggonghaneun eumak"
+   "songNumber": "5829487",
+   "title": "그날의 너, 눈부시던 햇살",
+   "artist": "143am",
+   "album": "Am 1:43",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/36/562/2336562_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geunarui neo, nunbusideon haetsal"
   },
   {
    "rank": 61,
    "movement": {
-    "type": "down",
-    "by": 13
+    "type": "up",
+    "by": 5
    },
-   "songNumber": "7902343",
-   "title": "따뜻한 그날",
-   "artist": "우리집",
-   "album": "따뜻한 그날",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/47/163/2647163_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ttatteutan geunal"
+   "songNumber": "7852159",
+   "title": "늦은밤 , 시린안녕 (Late Night, Goodbye)",
+   "artist": "Acoustic Mate",
+   "album": "늦은밤 , 시린안녕",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/866/2639866_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 62,
    "movement": {
     "type": "up",
-    "by": 9
-   },
-   "songNumber": "8070302",
-   "title": "My Romance",
-   "artist": "Remember My Song",
-   "album": "My Romance",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/69/642/2669642_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 63,
-   "movement": {
-    "type": "up",
-    "by": 4
+    "by": 1
    },
    "songNumber": "8029126",
    "title": "버스 창가에 기대",
@@ -778,22 +773,22 @@
    "secondTitle": "Beoseu changgae gidae"
   },
   {
-   "rank": 64,
+   "rank": 63,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "up",
+    "by": 16
    },
-   "songNumber": "5763446",
-   "title": "Morning Calm",
-   "artist": "El",
-   "album": "Morning Calm",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/27/363/2327363_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "37592734",
+   "title": "바다가 보이는 마을(A Town With An Ocean View) (마녀 배달부 키키 OST)",
+   "artist": "강다스름",
+   "album": "한국인이 가장 좋아하는 지브리 애니메이션 OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/02/662/11502662_20240531142922_500.jpg?8609c35315c8b45ec1a5cf51d4a21856/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 65,
+   "rank": 64,
    "movement": {
-    "type": "down",
-    "by": 9
+    "type": "up",
+    "by": 1
    },
    "songNumber": "7878918",
    "title": "프라하로 가는 야간열차",
@@ -803,35 +798,72 @@
    "secondTitle": "Night Train to Prague"
   },
   {
-   "rank": 66,
+   "rank": 65,
    "movement": {
     "type": "down",
-    "by": 7
+    "by": 10
    },
-   "songNumber": "7852159",
-   "title": "늦은밤 , 시린안녕 (Late Night, Goodbye)",
-   "artist": "Acoustic Mate",
-   "album": "늦은밤 , 시린안녕",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/866/2639866_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "7998989",
+   "title": "둘이서 걷던 길",
+   "artist": "레인시티 (RainCity)",
+   "album": "둘이서 걷던 길",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/59/801/2659801_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Duriseo geotdeon gil"
+  },
+  {
+   "rank": 66,
+   "movement": {
+    "type": "up",
+    "by": 6
+   },
+   "songNumber": "5787971",
+   "title": "너의 위로",
+   "artist": "에이프릴데이즈 (April Days)",
+   "album": "너의 위로",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/30/477/2330477_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Neoui wiro"
   },
   {
    "rank": 67,
    "movement": {
-    "type": "up",
-    "by": 10
+    "type": "new"
    },
-   "songNumber": "7966715",
-   "title": "바람따라 가는 기차여행",
-   "artist": "감성노트",
-   "album": "바람따라 가는 기차여행",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/55/201/2655201_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Baramttara ganeun gichayeohaeng"
+   "songNumber": "39501367",
+   "title": "Hitorigotsu (Piano Version)",
+   "artist": "Piano Echoes",
+   "album": "ちいかわの曲/CHIIKAWA Songs(치이카와의 노래)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/119/81/529/11981529_20250801104838_500.jpg?457bce434f6ae2654a8a1b9efb385b6f/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 68,
    "movement": {
+    "type": "up",
+    "by": 9
+   },
+   "songNumber": "3712903",
+   "title": "It's Your Day",
+   "artist": "이루마",
+   "album": "아기의 감성지수(EQ)를 높이는 피아노 태교음악 (All Music By 이루마)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/82/751/2082751_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 69,
+   "movement": {
     "type": "down",
-    "by": 3
+    "by": 12
+   },
+   "songNumber": "8025485",
+   "title": "골목길 너의 집 앞",
+   "artist": "Acoustic Mate",
+   "album": "골목길 너의 집 앞",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/63/242/2663242_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Golmokgil neoui jip ap"
+  },
+  {
+   "rank": 70,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "30112123",
    "title": "오후 햇살에 기대어",
@@ -841,7 +873,44 @@
    "secondTitle": "Ohu haetsare gidaeeo"
   },
   {
-   "rank": 69,
+   "rank": 71,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "5385282",
+   "title": "Rain",
+   "artist": "Sakamoto Ryuichi",
+   "album": "Playing The Orchestra 2013",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/82/443/2282443_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 72,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "2642761",
+   "title": "오솔길",
+   "artist": "정재형",
+   "album": "Le Petit Piano",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/008/57/554/857554_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Osolgil"
+  },
+  {
+   "rank": 73,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "4320750",
+   "title": "This Morning",
+   "artist": "제이 리",
+   "album": "Emotion Piano",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/16/236/2216236_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 74,
    "movement": {
     "type": "down",
     "by": 5
@@ -853,83 +922,47 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/26/513/2326513_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 70,
-   "movement": {
-    "type": "up",
-    "by": 4
-   },
-   "songNumber": "5802580",
-   "title": "다시 계절이 돌아오면 (When The Season Is Back)",
-   "artist": "새벽감성",
-   "album": "다시 계절이 돌아오면",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/32/537/2332537_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 71,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "4320750",
-   "title": "This Morning",
-   "artist": "제이 리",
-   "album": "Emotion Piano",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/16/236/2216236_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 72,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "5787971",
-   "title": "너의 위로",
-   "artist": "에이프릴데이즈 (April Days)",
-   "album": "너의 위로",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/30/477/2330477_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Neoui wiro"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "2642761",
-   "title": "오솔길",
-   "artist": "정재형",
-   "album": "Le Petit Piano",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/008/57/554/857554_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Osolgil"
-  },
-  {
-   "rank": 74,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "6680",
-   "title": "Meditation",
-   "artist": "Yuhki Kuramoto",
-   "album": "Reminiscence (Piano Solo Selection)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/005/2005_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 75,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 8
    },
-   "songNumber": "5385282",
-   "title": "Rain",
-   "artist": "Sakamoto Ryuichi",
-   "album": "Playing The Orchestra 2013",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/82/443/2282443_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "7966715",
+   "title": "바람따라 가는 기차여행",
+   "artist": "감성노트",
+   "album": "바람따라 가는 기차여행",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/55/201/2655201_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Baramttara ganeun gichayeohaeng"
   },
   {
    "rank": 76,
    "movement": {
     "type": "down",
-    "by": 4
+    "by": 12
+   },
+   "songNumber": "5763446",
+   "title": "Morning Calm",
+   "artist": "El",
+   "album": "Morning Calm",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/27/363/2327363_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 77,
+   "movement": {
+    "type": "down",
+    "by": 15
+   },
+   "songNumber": "8070302",
+   "title": "My Romance",
+   "artist": "Remember My Song",
+   "album": "My Romance",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/69/642/2669642_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 78,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "1609728",
    "title": "The Way To School (학교가는 길)",
@@ -938,58 +971,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/48/716/348716_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 77,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "3712903",
-   "title": "It's Your Day",
-   "artist": "이루마",
-   "album": "아기의 감성지수(EQ)를 높이는 피아노 태교음악 (All Music By 이루마)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/82/751/2082751_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 78,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "8022070",
-   "title": "눈물빛 (The Tear Light)",
-   "artist": "피아노레터",
-   "album": "두번째 편지",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/62/806/2662806_500.jpg?3dc0390fd86ea47253afbdd49e2fa637/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 79,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 5
    },
-   "songNumber": "37592734",
-   "title": "바다가 보이는 마을(A Town With An Ocean View) (마녀 배달부 키키 OST)",
-   "artist": "강다스름",
-   "album": "한국인이 가장 좋아하는 지브리 애니메이션 OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/02/662/11502662_20240531142922_500.jpg?8609c35315c8b45ec1a5cf51d4a21856/melon/resize/120/quality/80/optimize"
+   "songNumber": "6680",
+   "title": "Meditation",
+   "artist": "Yuhki Kuramoto",
+   "album": "Reminiscence (Piano Solo Selection)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/02/005/2005_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 80,
    "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "7979965",
-   "title": "겨울, 어느밤",
-   "artist": "윈터트리",
-   "album": "겨울, 어느밤",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/57/079/2657079_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gyeoul, eoneubam"
-  },
-  {
-   "rank": 81,
-   "movement": {
     "type": "up",
-    "by": 4
+    "by": 1
    },
    "songNumber": "31451391",
    "title": "인생의 회전목마 (하울의 움직이는 성OST) (Live)",
@@ -999,47 +996,34 @@
    "secondTitle": "Insaengui hoejeonmongma"
   },
   {
+   "rank": 81,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "5802580",
+   "title": "다시 계절이 돌아오면 (When The Season Is Back)",
+   "artist": "새벽감성",
+   "album": "다시 계절이 돌아오면",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/32/537/2332537_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 82,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 4
    },
-   "songNumber": "7850836",
-   "title": "Refreshing",
-   "artist": "Healing",
-   "album": "Refreshing",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/695/2639695_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "8022070",
+   "title": "눈물빛 (The Tear Light)",
+   "artist": "피아노레터",
+   "album": "두번째 편지",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/62/806/2662806_500.jpg?3dc0390fd86ea47253afbdd49e2fa637/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 83,
    "movement": {
     "type": "up",
-    "by": 10
-   },
-   "songNumber": "30078480",
-   "title": "Moonlight Shadow",
-   "artist": "Kian",
-   "album": "Moonlight Shadow",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/12/792/10012792_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 84,
-   "movement": {
-    "type": "up",
-    "by": 6
-   },
-   "songNumber": "8057283",
-   "title": "별 헤는 밤",
-   "artist": "Yellow Bridge",
-   "album": "별 헤는 밤",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/67/771/2667771_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Byeol heneun bam"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "down",
-    "by": 3
+    "by": 2
    },
    "songNumber": "7963715",
    "title": "천사들의 노래가",
@@ -1049,22 +1033,10 @@
    "secondTitle": "Cheonsadeurui noraega"
   },
   {
-   "rank": 86,
+   "rank": 84,
    "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "4083793",
-   "title": "난 당신을 원해요 (Je Te Veux / Erik Satie)",
-   "artist": "Acoustic Cafe",
-   "album": "For Your Loneliness (Re-Issue)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/81/209/2181209_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 87,
-   "movement": {
-    "type": "down",
-    "by": 6
+    "type": "up",
+    "by": 3
    },
    "songNumber": "5761451",
    "title": "집에 가는 길",
@@ -1074,22 +1046,46 @@
    "secondTitle": "Jibe ganeun gil"
   },
   {
+   "rank": 85,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "7850836",
+   "title": "Refreshing",
+   "artist": "Healing",
+   "album": "Refreshing",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/39/695/2639695_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 86,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "7979965",
+   "title": "겨울, 어느밤",
+   "artist": "윈터트리",
+   "album": "겨울, 어느밤",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/57/079/2657079_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gyeoul, eoneubam"
+  },
+  {
+   "rank": 87,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "7963709",
+   "title": "White Christmas (화이트 크리스마스)",
+   "artist": "피아노자장가",
+   "album": "굿나잇 자장자장 예쁜꿈 Vol 2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/54/740/2654740_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 88,
    "movement": {
     "type": "up",
-    "by": 6
-   },
-   "songNumber": "8160522",
-   "title": "오늘 하루는 어땠나요",
-   "artist": "러브 페이지",
-   "album": "오늘 하루는 어땠나요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/81/717/2681717_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Oneul haruneun eottaennayo"
-  },
-  {
-   "rank": 89,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "8029851",
@@ -1100,81 +1096,10 @@
    "secondTitle": "Sonkkeute daeul deusi"
   },
   {
-   "rank": 90,
+   "rank": 89,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "1370395",
-   "title": "Dance Of The Dragonfly",
-   "artist": "Kevin Kern",
-   "album": "Summer Daydreams",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/25/141/325141_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 91,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "7963709",
-   "title": "White Christmas (화이트 크리스마스)",
-   "artist": "피아노자장가",
-   "album": "굿나잇 자장자장 예쁜꿈 Vol 2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/54/740/2654740_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 92,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "8054777",
-   "title": "이제는 안녕",
-   "artist": "Mono Tape",
-   "album": "이제는 안녕",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/67/427/2667427_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ijeneun annyeong"
-  },
-  {
-   "rank": 93,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "335618",
-   "title": "River Flows In You",
-   "artist": "이루마",
-   "album": "First Love (Repackage)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/10/411/10411_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 94,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "36366942",
-   "title": "non è la fine",
-   "artist": "이루마",
-   "album": "non è la fine",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/23/401/11223401_20230412184219_500.jpg?eda32612abf1baf71f1d6d8ed685af0a/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 95,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "7939314",
-   "title": "피아노 숲 (Piano Forest)",
-   "artist": "피아노 포레스트",
-   "album": "A Long Walk",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/51/829/2651829_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 96,
-   "movement": {
-    "type": "down",
-    "by": 9
+    "by": 7
    },
    "songNumber": "7963711",
    "title": "오 베들레헴 작은 골(O Little Town Of Bethlehem)",
@@ -1183,22 +1108,108 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/026/54/740/2654740_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 90,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "335618",
+   "title": "River Flows In You",
+   "artist": "이루마",
+   "album": "First Love (Repackage)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/10/411/10411_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "4083793",
+   "title": "난 당신을 원해요 (Je Te Veux / Erik Satie)",
+   "artist": "Acoustic Cafe",
+   "album": "For Your Loneliness (Re-Issue)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/81/209/2181209_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 92,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "8057283",
+   "title": "별 헤는 밤",
+   "artist": "Yellow Bridge",
+   "album": "별 헤는 밤",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/67/771/2667771_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Byeol heneun bam"
+  },
+  {
+   "rank": 93,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "7939314",
+   "title": "피아노 숲 (Piano Forest)",
+   "artist": "피아노 포레스트",
+   "album": "A Long Walk",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/51/829/2651829_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 94,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "8160522",
+   "title": "오늘 하루는 어땠나요",
+   "artist": "러브 페이지",
+   "album": "오늘 하루는 어땠나요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/81/717/2681717_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Oneul haruneun eottaennayo"
+  },
+  {
+   "rank": 95,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "8077041",
+   "title": "반갑다 봄아",
+   "artist": "러브 페이지",
+   "album": "반갑다 봄아",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/70/701/2670701_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bangapda boma"
+  },
+  {
+   "rank": 96,
+   "movement": {
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "1370395",
+   "title": "Dance Of The Dragonfly",
+   "artist": "Kevin Kern",
+   "album": "Summer Daydreams",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/25/141/325141_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 97,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 14
    },
-   "songNumber": "7877897",
-   "title": "소풍가는 길",
-   "artist": "연필 (The Pencil)",
-   "album": "Go On A Picnic",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/43/735/2643735_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sopungganeun gil"
+   "songNumber": "30078480",
+   "title": "Moonlight Shadow",
+   "artist": "Kian",
+   "album": "Moonlight Shadow",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/12/792/10012792_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 98,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "7885742",
    "title": "바람에 쓴 편지 (Written On The Wind)",
@@ -1209,27 +1220,27 @@
   {
    "rank": 99,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 7
    },
-   "songNumber": "8077041",
-   "title": "반갑다 봄아",
-   "artist": "러브 페이지",
-   "album": "반갑다 봄아",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/70/701/2670701_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bangapda boma"
+   "songNumber": "8054777",
+   "title": "이제는 안녕",
+   "artist": "Mono Tape",
+   "album": "이제는 안녕",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/67/427/2667427_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ijeneun annyeong"
   },
   {
    "rank": 100,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 6
    },
-   "songNumber": "8010229",
-   "title": "조금씩 천천히 스며들어",
-   "artist": "에이프릴데이즈 (April Days)",
-   "album": "조금씩 천천히 스며들어",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/61/254/2661254_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jogeumssik cheoncheonhi seumyeodeureo"
+   "songNumber": "36366942",
+   "title": "non è la fine",
+   "artist": "이루마",
+   "album": "non è la fine",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/23/401/11223401_20230412184219_500.jpg?eda32612abf1baf71f1d6d8ed685af0a/melon/resize/120/quality/80/optimize"
   }
  ]
 }

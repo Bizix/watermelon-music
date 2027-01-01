@@ -1,14 +1,13 @@
 {
  "version": 1,
  "genre": "GN1500",
- "chartDate": "2026-12-30",
- "fetchedAt": "2026-12-31T18:48:27.454Z",
+ "chartDate": "2026-12-31",
+ "fetchedAt": "2027-01-01T13:37:29.251Z",
  "songs": [
   {
    "rank": 1,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "604409156",
    "title": "별이 떨어지네",
@@ -21,8 +20,7 @@
   {
    "rank": 2,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "4446485",
    "title": "너의 모든 순간",
@@ -63,20 +61,6 @@
     "type": "up",
     "by": 1
    },
-   "songNumber": "34657844",
-   "title": "사랑인가 봐",
-   "artist": "멜로망스",
-   "album": "사랑인가 봐 (사내맞선 OST 스페셜 트랙)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/71/162/10871162_20220217162422_500.jpg?d77ecb572464fd179c5e963a6fe0a351/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sarangninga bwa",
-   "youtubeId": "UoBsiQW23IY"
-  },
-  {
-   "rank": 6,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
    "songNumber": "34061322",
    "title": "사랑은 늘 도망가",
    "artist": "임영웅",
@@ -84,6 +68,20 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/35/654/10735654_20211008114339_500.jpg?7eeae0e5c1f24c5ae9fa04f626e74c34/melon/resize/120/quality/80/optimize",
    "secondTitle": "Love Always Run Away",
    "youtubeId": "LKQ-18LoFQk"
+  },
+  {
+   "rank": 6,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "34657844",
+   "title": "사랑인가 봐",
+   "artist": "멜로망스",
+   "album": "사랑인가 봐 (사내맞선 OST 스페셜 트랙)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/71/162/10871162_20220217162422_500.jpg?d77ecb572464fd179c5e963a6fe0a351/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sarangninga bwa",
+   "youtubeId": "UoBsiQW23IY"
   },
   {
    "rank": 7,
@@ -125,8 +123,7 @@
   {
    "rank": 10,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "604409158",
    "title": "눈물이 나",
@@ -139,8 +136,7 @@
   {
    "rank": 11,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "30190630",
    "title": "첫눈처럼 너에게 가겠다",
@@ -153,7 +149,21 @@
   {
    "rank": 12,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 21
+   },
+   "songNumber": "32345931",
+   "title": "시작",
+   "artist": "가호 (Gaho)",
+   "album": "이태원 클라쓰 OST Part.2",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/81/712/10381712_20200131110358_500.jpg?336dfd739d81da76bc98410f2ddc1069/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Start Over"
+  },
+  {
+   "rank": 13,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "686651",
    "title": "응급실",
@@ -164,9 +174,10 @@
    "youtubeId": "k-mOS0kWsMI"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "623902",
    "title": "눈의 꽃",
@@ -176,9 +187,10 @@
    "secondTitle": "Wild Flower"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "37344905",
    "title": "미안해 미워해 사랑해",
@@ -189,9 +201,10 @@
    "youtubeId": "Z4qVfCi_lUI"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "8203900",
    "title": "너였다면",
@@ -202,9 +215,10 @@
    "youtubeId": "cuhQ5G3jkK8"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "8071102",
    "title": "이 사랑",
@@ -215,9 +229,10 @@
    "youtubeId": "KYEys-YDDaE"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30985406",
    "title": "어른",
@@ -226,19 +241,6 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/101/52/984/10152984_500.jpg?abf44dc79206b79a48080a7538b0cc9b/melon/resize/120/quality/80/optimize",
    "secondTitle": "Grown Ups",
    "youtubeId": "5a-tqIQc8RM"
-  },
-  {
-   "rank": 18,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "603692934",
-   "title": "널",
-   "artist": "이소라",
-   "album": "100일의 거짓말 OST Part 2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/150/74/946/15074946_20261023160416_500.jpg?8d302826b42571fdff6fc53f08d4ea53/melon/resize/120/quality/80/optimize",
-   "secondTitle": "You",
-   "youtubeId": "ADPX3xuYE28"
   },
   {
    "rank": 19,
@@ -256,19 +258,21 @@
   {
    "rank": 20,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
-   "songNumber": "32156032",
-   "title": "Last Christmas",
-   "artist": "WHAM!",
-   "album": "George Michael & Wham! Last Christmas: The Original Motion Picture Soundtrack (영화 '라스트 크리스마스' OST)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/48/764/10348764_500.jpg?fdac1953383daa1ed98d57bceab84ffa/melon/resize/120/quality/80/optimize"
+   "songNumber": "603692934",
+   "title": "널",
+   "artist": "이소라",
+   "album": "100일의 거짓말 OST Part 2",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/150/74/946/15074946_20261023160416_500.jpg?8d302826b42571fdff6fc53f08d4ea53/melon/resize/120/quality/80/optimize",
+   "secondTitle": "You",
+   "youtubeId": "ADPX3xuYE28"
   },
   {
    "rank": 21,
    "movement": {
-    "type": "up",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "604164043",
    "title": "The End Of The World (From “어벤져스: 둠스데이”)",
@@ -278,6 +282,18 @@
   },
   {
    "rank": 22,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "32156032",
+   "title": "Last Christmas",
+   "artist": "WHAM!",
+   "album": "George Michael & Wham! Last Christmas: The Original Motion Picture Soundtrack (영화 '라스트 크리스마스' OST)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/48/764/10348764_500.jpg?fdac1953383daa1ed98d57bceab84ffa/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 23,
    "movement": {
     "type": "down",
     "by": 1
@@ -291,7 +307,7 @@
    "youtubeId": "XyuXkbM3oL4"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "movement": {
     "type": "down",
     "by": 1
@@ -305,9 +321,10 @@
    "youtubeId": "bLoO0FSXncg"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "39166705",
    "title": "Soda Pop",
@@ -316,28 +333,16 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/59/863/11859863_20250620104512_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 25,
+   "rank": 26,
    "movement": {
-    "type": "up",
-    "by": 3
+    "type": "down",
+    "by": 1
    },
    "songNumber": "3890826",
    "title": "All For You",
    "artist": "서인국, 정은지",
    "album": "응답하라 1997 Love Story Part 1",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/021/48/020/2148020_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 26,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8224585",
-   "title": "기다린 만큼, 더",
-   "artist": "검정치마",
-   "album": "또 오해영 OST Part.7",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/90/838/2690838_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gidarin mankeum, deo"
   },
   {
    "rank": 27,
@@ -355,7 +360,20 @@
    "rank": 28,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 2
+   },
+   "songNumber": "8224585",
+   "title": "기다린 만큼, 더",
+   "artist": "검정치마",
+   "album": "또 오해영 OST Part.7",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/90/838/2690838_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gidarin mankeum, deo"
+  },
+  {
+   "rank": 29,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "34461065",
    "title": "Christmas Tree",
@@ -365,9 +383,9 @@
    "youtubeId": "lj8TV9q59P4"
   },
   {
-   "rank": 29,
+   "rank": 30,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 1
    },
    "songNumber": "32491274",
@@ -376,19 +394,6 @@
    "album": "슬기로운 의사생활 OST Part 3",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/09/054/10409054_20200326163459_500.jpg?bd91fef6249cc3926545d7d163e35325/melon/resize/120/quality/80/optimize",
    "secondTitle": "Aloha"
-  },
-  {
-   "rank": 30,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "32378104",
-   "title": "마음을 드려요",
-   "artist": "아이유",
-   "album": "사랑의 불시착 OST Part 11",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/744/10388744_20200214175740_500.jpg?edbdd3b688c5f2725769dbcf9ad270b0/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Give You My Heart"
   },
   {
    "rank": 31,
@@ -417,17 +422,30 @@
    "rank": 33,
    "movement": {
     "type": "up",
-    "by": 6
+    "by": 4
    },
-   "songNumber": "32345931",
-   "title": "시작",
-   "artist": "가호 (Gaho)",
-   "album": "이태원 클라쓰 OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/81/712/10381712_20200131110358_500.jpg?336dfd739d81da76bc98410f2ddc1069/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Start Over"
+   "songNumber": "2017349",
+   "title": "내 머리가 나빠서",
+   "artist": "SS501",
+   "album": "꽃보다 남자 OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/004/63/151/463151_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nae meoriga nappaseo"
   },
   {
    "rank": 34,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "32378104",
+   "title": "마음을 드려요",
+   "artist": "아이유",
+   "album": "사랑의 불시착 OST Part 11",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/744/10388744_20200214175740_500.jpg?edbdd3b688c5f2725769dbcf9ad270b0/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Give You My Heart"
+  },
+  {
+   "rank": 35,
    "movement": {
     "type": "down",
     "by": 1
@@ -438,19 +456,6 @@
    "album": "쾌도 홍길동 OST",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/66/925/366925_500.jpg/melon/resize/120/quality/80/optimize",
    "secondTitle": "If"
-  },
-  {
-   "rank": 35,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "604018652",
-   "title": "그대 꼭 행복해요",
-   "artist": "로이킴",
-   "album": "100일의 거짓말 OST Part 6",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/82/301/15182301_20261119145441_500.jpg?f8153fef2dc0f9a56776d3a98f35f9e9/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Please Be Happy"
   },
   {
    "rank": 36,
@@ -467,20 +472,19 @@
    "rank": 37,
    "movement": {
     "type": "up",
-    "by": 1
+    "by": 4
    },
-   "songNumber": "2017349",
-   "title": "내 머리가 나빠서",
-   "artist": "SS501",
-   "album": "꽃보다 남자 OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/004/63/151/463151_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nae meoriga nappaseo"
+   "songNumber": "3414749",
+   "title": "내 손을 잡아",
+   "artist": "아이유",
+   "album": "최고의 사랑 OST Part.4",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/012/86/252/1286252_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Hold My Hand"
   },
   {
    "rank": 38,
    "movement": {
-    "type": "down",
-    "by": 3
+    "type": "same"
    },
    "songNumber": "31984204",
    "title": "안녕",
@@ -492,8 +496,7 @@
   {
    "rank": 39,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "604426807",
    "title": "불꽃놀이",
@@ -505,8 +508,21 @@
   {
    "rank": 40,
    "movement": {
-    "type": "up",
-    "by": 3
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "604018652",
+   "title": "그대 꼭 행복해요",
+   "artist": "로이킴",
+   "album": "100일의 거짓말 OST Part 6",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/82/301/15182301_20261119145441_500.jpg?f8153fef2dc0f9a56776d3a98f35f9e9/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Please Be Happy"
+  },
+  {
+   "rank": 41,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "36490426",
    "title": "Steal The Show (From \"Elemental\")",
@@ -515,22 +531,45 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/54/858/11254858_20230531233847_500.jpg?bbc15539cb524942c7ecdf7e1389b81f/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 41,
-   "movement": {
-    "type": "up",
-    "by": 6
-   },
-   "songNumber": "3414749",
-   "title": "내 손을 잡아",
-   "artist": "아이유",
-   "album": "최고의 사랑 OST Part.4",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/012/86/252/1286252_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Hold My Hand"
-  },
-  {
    "rank": 42,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "600906236",
+   "title": "사랑의 언어 (Love Language)",
+   "artist": "김민석 (멜로망스)",
+   "album": "이 사랑 통역 되나요? (Soundtrack from the Netflix Series)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/126/01/479/12601479_20260114163702_500.jpg?3f1174a8c8000f6e4005b15f6d4695aa/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 43,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "34002233",
+   "title": "Ling Ling",
+   "artist": "검정치마",
+   "album": "유미의 세포들 OST Part 3",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/22/046/10722046_20210924154115_500.jpg?1c178a050fd30670bae3c89aa2557bf9/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 44,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "2228949",
+   "title": "Butterfly",
+   "artist": "러브홀릭스",
+   "album": "국가대표 OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/006/11/652/611652_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 45,
+   "movement": {
+    "type": "down",
+    "by": 3
    },
    "songNumber": "2319548",
    "title": "잊지 말아요",
@@ -540,33 +579,10 @@
    "secondTitle": "Itji marayo"
   },
   {
-   "rank": 43,
+   "rank": 46,
    "movement": {
     "type": "down",
-    "by": 3
-   },
-   "songNumber": "600032332",
-   "title": "IRIS OUT",
-   "artist": "Kenshi Yonezu",
-   "album": "IRIS OUT",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/00/141/12100141_20250905110500_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 44,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "600906236",
-   "title": "사랑의 언어 (Love Language)",
-   "artist": "김민석 (멜로망스)",
-   "album": "이 사랑 통역 되나요? (Soundtrack from the Netflix Series)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/126/01/479/12601479_20260114163702_500.jpg?3f1174a8c8000f6e4005b15f6d4695aa/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 45,
-   "movement": {
-    "type": "down",
-    "by": 4
+    "by": 1
    },
    "songNumber": "30178900",
    "title": "첫 눈",
@@ -576,19 +592,19 @@
    "secondTitle": "The First Snow"
   },
   {
-   "rank": 46,
+   "rank": 47,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 4
    },
-   "songNumber": "34002233",
-   "title": "Ling Ling",
-   "artist": "검정치마",
-   "album": "유미의 세포들 OST Part 3",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/22/046/10722046_20210924154115_500.jpg?1c178a050fd30670bae3c89aa2557bf9/melon/resize/120/quality/80/optimize"
+   "songNumber": "600032332",
+   "title": "IRIS OUT",
+   "artist": "Kenshi Yonezu",
+   "album": "IRIS OUT",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/00/141/12100141_20250905110500_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 47,
+   "rank": 48,
    "movement": {
     "type": "down",
     "by": 1
@@ -601,22 +617,9 @@
    "secondTitle": "Cheoeum geu jarie"
   },
   {
-   "rank": 48,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "37489444",
-   "title": "그랬나봐",
-   "artist": "유회승 (엔플라잉)",
-   "album": "선재 업고 튀어 OST Part 6",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/80/740/11480740_20240503112506_500.jpg?0fcdf3c1ecf4cd63ec49752cf52f2f61/melon/resize/120/quality/80/optimize",
-   "secondTitle": "I Think I Did"
-  },
-  {
    "rank": 49,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "9619959",
    "title": "Say Yes",
@@ -627,8 +630,7 @@
   {
    "rank": 50,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "30177818",
    "title": "I Miss You",
@@ -639,8 +641,7 @@
   {
    "rank": 51,
    "movement": {
-    "type": "up",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "32003395",
    "title": "흔들리는 꽃들 속에서 네 샴푸향이 느껴진거야",
@@ -652,45 +653,8 @@
   {
    "rank": 52,
    "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "32377231",
-   "title": "그때 그 아인",
-   "artist": "김필",
-   "album": "이태원 클라쓰 OST Part.6",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/581/10388581_20200214160016_500.jpg?1b8ac3e8194af800c1c7e1a3278cc672/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geuttae geu ain"
-  },
-  {
-   "rank": 53,
-   "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "604373256",
-   "title": "그때의 나",
-   "artist": "나얼",
-   "album": "두번째 시그널 OST Part.4",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/969/15799969_20261218111649_500.jpg?T15-gYxDmtmVHwEsLjp1yg==/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Lost"
-  },
-  {
-   "rank": 54,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "3602098",
-   "title": "a thousand years",
-   "artist": "christina perri",
-   "album": "The Twilight Saga: Breaking Dawn - Part 1 (Original Motion Picture Soundtrack)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/31/026/2031026_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 55,
-   "movement": {
-    "type": "same"
+    "by": 3
    },
    "songNumber": "2017350",
    "title": "알고있나요",
@@ -700,7 +664,20 @@
    "secondTitle": "Algoinnayo"
   },
   {
-   "rank": 56,
+   "rank": 53,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "37489444",
+   "title": "그랬나봐",
+   "artist": "유회승 (엔플라잉)",
+   "album": "선재 업고 튀어 OST Part 6",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/80/740/11480740_20240503112506_500.jpg?0fcdf3c1ecf4cd63ec49752cf52f2f61/melon/resize/120/quality/80/optimize",
+   "secondTitle": "I Think I Did"
+  },
+  {
+   "rank": 54,
    "movement": {
     "type": "up",
     "by": 2
@@ -712,10 +689,60 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/102/09/384/10209384_500.jpg?4620fa0d701db971868ce1ca03e65359/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 55,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "3602098",
+   "title": "a thousand years",
+   "artist": "christina perri",
+   "album": "The Twilight Saga: Breaking Dawn - Part 1 (Original Motion Picture Soundtrack)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/31/026/2031026_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 56,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "32377231",
+   "title": "그때 그 아인",
+   "artist": "김필",
+   "album": "이태원 클라쓰 OST Part.6",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/581/10388581_20200214160016_500.jpg?1b8ac3e8194af800c1c7e1a3278cc672/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geuttae geu ain"
+  },
+  {
    "rank": 57,
    "movement": {
     "type": "up",
+    "by": 3
+   },
+   "songNumber": "31496476",
+   "title": "Sunflower (Spider-Man: Into the Spider-Verse)",
+   "artist": "Post Malone, Swae Lee",
+   "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/33/384/10233384_500.jpg?9a443b95ca66088115f5e74ff3e1ed58/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 58,
+   "movement": {
+    "type": "up",
     "by": 4
+   },
+   "songNumber": "7921208",
+   "title": "걱정말아요 그대",
+   "artist": "이적",
+   "album": "응답하라 1988 OST Part.2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/49/434/2649434_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Don't Worry (From \"Reply 1988, Pt. 2\") (Original Television Soundtrack)"
+  },
+  {
+   "rank": 59,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "5650996",
    "title": "우연히 봄",
@@ -726,123 +753,10 @@
    "youtubeId": "3FMnm2Qpf7I"
   },
   {
-   "rank": 58,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "603766513",
-   "title": "나를 잊지 마요",
-   "artist": "소수빈",
-   "album": "100일의 거짓말 OST Part 4",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/02/298/15102298_20261029165451_500.jpg?86b14ec1788ac30313a5efbd54a14d32/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Remember Me"
-  },
-  {
-   "rank": 59,
-   "movement": {
-    "type": "up",
-    "by": 6
-   },
-   "songNumber": "30731442",
-   "title": "Rewrite The Stars",
-   "artist": "Zac Efron, Zendaya",
-   "album": "위대한 쇼맨 (The Greatest Showman) OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/05/928/10105928_500.jpg?d5401d649998f0cf408d61c85a5002de/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 60,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "31496476",
-   "title": "Sunflower (Spider-Man: Into the Spider-Verse)",
-   "artist": "Post Malone, Swae Lee",
-   "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/33/384/10233384_500.jpg?9a443b95ca66088115f5e74ff3e1ed58/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 61,
-   "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "37526257",
-   "title": "봄눈",
-   "artist": "10CM",
-   "album": "선재 업고 튀어 OST Part 8",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/87/566/11487566_20240513144509_500.jpg?a12103dec5de6bd1c515886d54db09b7/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Spring Snow"
-  },
-  {
-   "rank": 62,
-   "movement": {
-    "type": "up",
-    "by": 8
-   },
-   "songNumber": "7921208",
-   "title": "걱정말아요 그대",
-   "artist": "이적",
-   "album": "응답하라 1988 OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/49/434/2649434_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Don't Worry (From \"Reply 1988, Pt. 2\") (Original Television Soundtrack)"
-  },
-  {
-   "rank": 63,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "1093692",
-   "title": "Perhaps Love (사랑인가요)",
-   "artist": "하울, 제이",
-   "album": "궁 OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/12/880/312880_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 64,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "38862952",
-   "title": "영원해",
-   "artist": "도경수(D.O.)",
-   "album": "언젠가는 슬기로울 전공의생활 OST Part 6",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/88/908/11788908_20250425144129_500.jpg?a68ede87ce3572ecb64cb8bb5fae3b20/melon/resize/120/quality/80/optimize",
-   "secondTitle": "FOREVER"
-  },
-  {
-   "rank": 65,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "1046278",
-   "title": "서쪽 하늘",
-   "artist": "이승철",
-   "album": "청연 OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/11/401/311401_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "The Western Sky"
-  },
-  {
-   "rank": 66,
-   "movement": {
-    "type": "down",
     "by": 7
-   },
-   "songNumber": "38695608",
-   "title": "내사랑 내곁에",
-   "artist": "홍이삭",
-   "album": "폭싹 속았수다 OST from the Netflix Series - 3막",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/46/813/11746813_20250321135438_500.jpg?b8b3b6861c72409d5d8a3cf4d8638d21/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Naesarang naegyeote"
-  },
-  {
-   "rank": 67,
-   "movement": {
-    "type": "down",
-    "by": 1
    },
    "songNumber": "3914860",
    "title": "사랑은 눈꽃처럼",
@@ -852,9 +766,85 @@
    "secondTitle": "Sarangeun nunkkotcheoreom"
   },
   {
-   "rank": 68,
+   "rank": 61,
    "movement": {
     "type": "down",
+    "by": 2
+   },
+   "songNumber": "30731442",
+   "title": "Rewrite The Stars",
+   "artist": "Zac Efron, Zendaya",
+   "album": "위대한 쇼맨 (The Greatest Showman) OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/05/928/10105928_500.jpg?d5401d649998f0cf408d61c85a5002de/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 62,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "37526257",
+   "title": "봄눈",
+   "artist": "10CM",
+   "album": "선재 업고 튀어 OST Part 8",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/87/566/11487566_20240513144509_500.jpg?a12103dec5de6bd1c515886d54db09b7/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Spring Snow"
+  },
+  {
+   "rank": 63,
+   "movement": {
+    "type": "up",
+    "by": 18
+   },
+   "songNumber": "1172576",
+   "title": "질풍가도 ('쾌걸 근육맨 2세' 1기 여는노래)",
+   "artist": "유정석",
+   "album": "쾌걸 근육맨 2세",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/16/819/316819_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jilpunggado"
+  },
+  {
+   "rank": 64,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "604373256",
+   "title": "그때의 나",
+   "artist": "나얼",
+   "album": "두번째 시그널 OST Part.4",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/969/15799969_20261218111649_500.jpg?T15-gYxDmtmVHwEsLjp1yg==/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Lost"
+  },
+  {
+   "rank": 65,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "1093692",
+   "title": "Perhaps Love (사랑인가요)",
+   "artist": "하울, 제이",
+   "album": "궁 OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/12/880/312880_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 66,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "38862952",
+   "title": "영원해",
+   "artist": "도경수(D.O.)",
+   "album": "언젠가는 슬기로울 전공의생활 OST Part 6",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/88/908/11788908_20250425144129_500.jpg?a68ede87ce3572ecb64cb8bb5fae3b20/melon/resize/120/quality/80/optimize",
+   "secondTitle": "FOREVER"
+  },
+  {
+   "rank": 67,
+   "movement": {
+    "type": "up",
     "by": 1
    },
    "songNumber": "5629279",
@@ -864,10 +854,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/09/376/2309376_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 69,
+   "rank": 68,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 1
    },
    "songNumber": "600258470",
    "title": "Zoo (From \"Zootopia 2\"/Soundtrack Version)",
@@ -876,10 +866,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/53/134/12153134_20251008093949_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 70,
+   "rank": 69,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 3
+   },
+   "songNumber": "38695608",
+   "title": "내사랑 내곁에",
+   "artist": "홍이삭",
+   "album": "폭싹 속았수다 OST from the Netflix Series - 3막",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/46/813/11746813_20250321135438_500.jpg?b8b3b6861c72409d5d8a3cf4d8638d21/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Naesarang naegyeote"
+  },
+  {
+   "rank": 70,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "34701816",
    "title": "존재만으로",
@@ -893,18 +895,33 @@
    "rank": 71,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 13
    },
-   "songNumber": "603429484",
-   "title": "Together",
-   "artist": "김태래 (ZEROBASEONE)",
-   "album": "100일의 거짓말 OST Part 1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/147/58/086/14758086_20261015150251_500.jpg?035a51bc1f3a6fe09dc49012fb00e8ea/melon/resize/120/quality/80/optimize"
+   "songNumber": "603766513",
+   "title": "나를 잊지 마요",
+   "artist": "소수빈",
+   "album": "100일의 거짓말 OST Part 4",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/02/298/15102298_20261029165451_500.jpg?86b14ec1788ac30313a5efbd54a14d32/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Remember Me"
   },
   {
    "rank": 72,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 7
+   },
+   "songNumber": "1046278",
+   "title": "서쪽 하늘",
+   "artist": "이승철",
+   "album": "청연 OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/11/401/311401_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "The Western Sky"
+  },
+  {
+   "rank": 73,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "33589488",
    "title": "비와 당신",
@@ -914,9 +931,10 @@
    "secondTitle": "Rain and You"
   },
   {
-   "rank": 73,
+   "rank": 74,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30721801",
    "title": "My Way",
@@ -925,10 +943,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/101/10/396/10110396_500.jpg?b2b050bf8a1044b53854281a74014562/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 74,
+   "rank": 75,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "603429484",
+   "title": "Together",
+   "artist": "김태래 (ZEROBASEONE)",
+   "album": "100일의 거짓말 OST Part 1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/147/58/086/14758086_20261015150251_500.jpg?035a51bc1f3a6fe09dc49012fb00e8ea/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 76,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "34373632",
    "title": "서랍",
@@ -938,61 +968,10 @@
    "secondTitle": "Drawer"
   },
   {
-   "rank": 75,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "37022702",
-   "title": "그대가 있는 곳, 언제 어디든",
-   "artist": "로이킴",
-   "album": "로이킴 X 마이데몬",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/76/558/11376558_20231130165245_500.jpg?8d6d9d22aa9fa192c691bdd2346011aa/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Whenever, Wherever"
-  },
-  {
-   "rank": 76,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "4092790",
-   "title": "모르시나요",
-   "artist": "다비치",
-   "album": "아이리스 II OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/82/228/2182228_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Moreusinayo"
-  },
-  {
    "rank": 77,
    "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "31373277",
-   "title": "내 생에 아름다운",
-   "artist": "케이윌",
-   "album": "뷰티 인사이드 OST Part.4",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/14/874/10214874_500.jpg?e91db41f32ff36b02eb32e44803fea76/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Beautiful Moment"
-  },
-  {
-   "rank": 78,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "30132687",
-   "title": "Stay With Me",
-   "artist": "찬열 (CHANYEOL), 펀치 (Punch)",
-   "album": "도깨비 OST Part.1",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/20/654/10020654_500.jpg?3a9c04c968eb0ff8a9b1437d24abb8dd/melon/resize/120/quality/80/optimize",
-   "youtubeId": "pcKR0LPwoYs"
-  },
-  {
-   "rank": 79,
-   "movement": {
     "type": "up",
-    "by": 3
+    "by": 2
    },
    "songNumber": "4743560",
    "title": "Lost Stars",
@@ -1001,10 +980,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/66/865/2266865_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 80,
+   "rank": 78,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "up",
+    "by": 2
    },
    "songNumber": "37064763",
    "title": "꿈",
@@ -1014,23 +993,62 @@
    "secondTitle": "Dream"
   },
   {
+   "rank": 79,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "4092790",
+   "title": "모르시나요",
+   "artist": "다비치",
+   "album": "아이리스 II OST",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/82/228/2182228_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Moreusinayo"
+  },
+  {
+   "rank": 80,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "30132687",
+   "title": "Stay With Me",
+   "artist": "찬열 (CHANYEOL), 펀치 (Punch)",
+   "album": "도깨비 OST Part.1",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/20/654/10020654_500.jpg?3a9c04c968eb0ff8a9b1437d24abb8dd/melon/resize/120/quality/80/optimize",
+   "youtubeId": "pcKR0LPwoYs"
+  },
+  {
    "rank": 81,
    "movement": {
-    "type": "up",
-    "by": 6
+    "type": "down",
+    "by": 4
    },
-   "songNumber": "1172576",
-   "title": "질풍가도 ('쾌걸 근육맨 2세' 1기 여는노래)",
-   "artist": "유정석",
-   "album": "쾌걸 근육맨 2세",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/16/819/316819_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jilpunggado"
+   "songNumber": "31373277",
+   "title": "내 생에 아름다운",
+   "artist": "케이윌",
+   "album": "뷰티 인사이드 OST Part.4",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/14/874/10214874_500.jpg?e91db41f32ff36b02eb32e44803fea76/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Beautiful Moment"
   },
   {
    "rank": 82,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 7
+   },
+   "songNumber": "37022702",
+   "title": "그대가 있는 곳, 언제 어디든",
+   "artist": "로이킴",
+   "album": "로이킴 X 마이데몬",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/76/558/11376558_20231130165245_500.jpg?8d6d9d22aa9fa192c691bdd2346011aa/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Whenever, Wherever"
+  },
+  {
+   "rank": 83,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "8053157",
    "title": "ALWAYS",
@@ -1039,35 +1057,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/026/67/181/2667181_500.jpg?88bb4ac09ea7f5d92e5fe7d52bde9cf6/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 83,
-   "movement": {
-    "type": "up",
-    "by": 10
-   },
-   "songNumber": "2379811",
-   "title": "돌아올순 없나요",
-   "artist": "디셈버",
-   "album": "아이리스 OST (Part 5)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/33/756/733756_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Doraolsun eomnayo"
-  },
-  {
    "rank": 84,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "9611490",
-   "title": "너를 위해",
-   "artist": "첸 (CHEN), 백현 (BAEKHYUN), 시우민 (XIUMIN)",
-   "album": "달의 연인 - 보보경심 려 OST Part 1",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/05/644/2705644_500.jpg?7d76265082bd9e0097c5ab48757f6ed6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "For You"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "down",
-    "by": 4
+    "type": "up",
+    "by": 1
    },
    "songNumber": "604050537",
    "title": "Magic (From \"헥스: 마녀왕국\"/Korean Single Version)",
@@ -1076,9 +1069,10 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/93/368/15193368_20261123000410_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 86,
+   "rank": 85,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "1631371",
    "title": "사랑아",
@@ -1088,136 +1082,36 @@
    "secondTitle": "Best Wishes to you"
   },
   {
+   "rank": 86,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "2379811",
+   "title": "돌아올순 없나요",
+   "artist": "디셈버",
+   "album": "아이리스 OST (Part 5)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/007/33/756/733756_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Doraolsun eomnayo"
+  },
+  {
    "rank": 87,
    "movement": {
     "type": "down",
-    "by": 4
+    "by": 3
    },
-   "songNumber": "3040227",
-   "title": "이유",
-   "artist": "신용재 (2F)",
-   "album": "시크릿 가든 OST Part.3",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/010/85/903/1085903_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sorry"
+   "songNumber": "9611490",
+   "title": "너를 위해",
+   "artist": "첸 (CHEN), 백현 (BAEKHYUN), 시우민 (XIUMIN)",
+   "album": "달의 연인 - 보보경심 려 OST Part 1",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/05/644/2705644_500.jpg?7d76265082bd9e0097c5ab48757f6ed6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "For You"
   },
   {
    "rank": 88,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "3520616",
-   "title": "기다릴게",
-   "artist": "하동균, 이정(J.Lee)",
-   "album": "공주의 남자 OST Part.3",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/06/804/2006804_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "I Will Be Waiting"
-  },
-  {
-   "rank": 89,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "30414090",
-   "title": "처음부터 너와 나",
-   "artist": "볼빨간사춘기",
-   "album": "군주 - 가면의 주인 OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/62/351/10062351_500.jpg?cabfb041c8485f2aa80cd95b5992ac53/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Cheoeumbuteo neowa na"
-  },
-  {
-   "rank": 90,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "34399272",
-   "title": "우리가 헤어져야 했던 이유",
-   "artist": "비비 (BIBI)",
-   "album": "그 해 우리는 OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/10/337/10810337_20211210183500_500.jpg?2858afcfcf5418ab321170717aa61458/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Maybe if"
-  },
-  {
-   "rank": 91,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "32311870",
-   "title": "다시 난, 여기",
-   "artist": "백예린 (Yerin Baek)",
-   "album": "사랑의 불시착 OST Part 4",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/74/783/10374783_20200110170629_500.jpg?6c39a3089e30e095d86835e090ef538f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Here I am Again"
-  },
-  {
-   "rank": 92,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "32614125",
-   "title": "사랑하게 될 줄 알았어",
-   "artist": "전미도",
-   "album": "슬기로운 의사생활 OST Part 11",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/33/754/10433754_20200521162928_500.jpg?45ece6917ce7b9bac7e3ed65cd2a69e9/melon/resize/120/quality/80/optimize",
-   "secondTitle": "I Knew I Love"
-  },
-  {
-   "rank": 93,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "600120687",
-   "title": "JANE DOE",
-   "artist": "Kenshi Yonezu, Hikaru Utada (우타다 히카루)",
-   "album": "JANE DOE",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/21/216/12121216_20250917084341_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 94,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "4044859",
-   "title": "눈꽃",
-   "artist": "거미 (GUMMY)",
-   "album": "그 겨울, 바람이 분다 OST Part.3",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/76/577/2176577_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Snowflake"
-  },
-  {
-   "rank": 95,
-   "movement": {
-    "type": "up",
-    "by": 4
-   },
-   "songNumber": "30536432",
-   "title": "있잖아",
-   "artist": "폴킴",
-   "album": "연애플레이리스트2 OST Part.2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/81/477/10081477_500.jpg?f688e55188a0a99b6b19301172a96d97/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Hey (yours)"
-  },
-  {
-   "rank": 96,
-   "movement": {
-    "type": "down",
-    "by": 6
-   },
-   "songNumber": "33759183",
-   "title": "비가 오는 날엔 (2021)",
-   "artist": "헤이즈 (Heize)",
-   "album": "비가 오는 날엔 (2021)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/70/618/10670618_20210804111639_500.jpg?0858fb8be52a07d4fad68de29a711aeb/melon/resize/120/quality/80/optimize",
-   "secondTitle": "On Rainy Days (2021)"
-  },
-  {
-   "rank": 97,
-   "movement": {
-    "type": "down",
-    "by": 2
+    "by": 9
    },
    "songNumber": "3710333",
    "title": "잊었니",
@@ -1227,22 +1121,98 @@
    "secondTitle": "Did You Forget"
   },
   {
-   "rank": 98,
+   "rank": 89,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "37390940",
+   "title": "Run Run",
+   "artist": "이클립스 (ECLIPSE)",
+   "album": "선재 업고 튀어 OST Part 1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/59/325/11459325_20240405171054_500.jpg?d0a5cf78d5ff0fd792ede55996016f66/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 90,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "3040227",
+   "title": "이유",
+   "artist": "신용재 (2F)",
+   "album": "시크릿 가든 OST Part.3",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/010/85/903/1085903_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sorry"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "4044859",
+   "title": "눈꽃",
+   "artist": "거미 (GUMMY)",
+   "album": "그 겨울, 바람이 분다 OST Part.3",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/76/577/2176577_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Snowflake"
+  },
+  {
+   "rank": 92,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "3520616",
+   "title": "기다릴게",
+   "artist": "하동균, 이정(J.Lee)",
+   "album": "공주의 남자 OST Part.3",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/06/804/2006804_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "I Will Be Waiting"
+  },
+  {
+   "rank": 93,
    "movement": {
     "type": "down",
     "by": 1
    },
-   "songNumber": "4864206",
-   "title": "묘해, 너와",
-   "artist": "어쿠스틱 콜라보",
-   "album": "연애의 발견 OST Part 4",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/79/896/2279896_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Myohae, neowa"
+   "songNumber": "32614125",
+   "title": "사랑하게 될 줄 알았어",
+   "artist": "전미도",
+   "album": "슬기로운 의사생활 OST Part 11",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/33/754/10433754_20200521162928_500.jpg?45ece6917ce7b9bac7e3ed65cd2a69e9/melon/resize/120/quality/80/optimize",
+   "secondTitle": "I Knew I Love"
   },
   {
-   "rank": 99,
+   "rank": 94,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "33759183",
+   "title": "비가 오는 날엔 (2021)",
+   "artist": "헤이즈 (Heize)",
+   "album": "비가 오는 날엔 (2021)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/70/618/10670618_20210804111639_500.jpg?0858fb8be52a07d4fad68de29a711aeb/melon/resize/120/quality/80/optimize",
+   "secondTitle": "On Rainy Days (2021)"
+  },
+  {
+   "rank": 95,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "600120687",
+   "title": "JANE DOE",
+   "artist": "Kenshi Yonezu, Hikaru Utada (우타다 히카루)",
+   "album": "JANE DOE",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/21/216/12121216_20250917084341_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 96,
+   "movement": {
+    "type": "up",
+    "by": 3
    },
    "songNumber": "38887291",
    "title": "Lose My Mind (feat. Doja Cat) [From F1® The Movie]",
@@ -1251,17 +1221,54 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/95/051/11795051_20250430175106_500.jpg?e6f47310ccc2211d0322a8709cbc5521/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 97,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "30414090",
+   "title": "처음부터 너와 나",
+   "artist": "볼빨간사춘기",
+   "album": "군주 - 가면의 주인 OST Part.2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/62/351/10062351_500.jpg?cabfb041c8485f2aa80cd95b5992ac53/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Cheoeumbuteo neowa na"
+  },
+  {
+   "rank": 98,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "35215215",
+   "title": "I Ain't Worried",
+   "artist": "OneRepublic",
+   "album": "탑건 : 매버릭 (Top Gun: Maverick) (영화 OST)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/67/172/10967172_20220525095420_500.jpg?67c81d7aec499da83deafe4502562edb/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 99,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "32311870",
+   "title": "다시 난, 여기",
+   "artist": "백예린 (Yerin Baek)",
+   "album": "사랑의 불시착 OST Part 4",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/74/783/10374783_20200110170629_500.jpg?6c39a3089e30e095d86835e090ef538f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Here I am Again"
+  },
+  {
    "rank": 100,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 5
    },
-   "songNumber": "1928055",
-   "title": "들리나요...",
-   "artist": "태연 (TAEYEON)",
-   "album": "베토벤 바이러스 OST",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/97/893/397893_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nights Into Days"
+   "songNumber": "30536432",
+   "title": "있잖아",
+   "artist": "폴킴",
+   "album": "연애플레이리스트2 OST Part.2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/81/477/10081477_500.jpg?f688e55188a0a99b6b19301172a96d97/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Hey (yours)"
   }
  ]
 }
