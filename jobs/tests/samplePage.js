@@ -27,7 +27,9 @@ export function samplePage(songs = sampleSongs(), date = "2026.12.27") {
 
 function row(song, className) {
   const links = song.artistText ?? song.artists.map((name) => `<a href="/artist/1">${name}</a>`).join(", ");
-  return `<tr class="${className}" id="${className}" data-song-no="${song.songNumber}">
+  const number = song.unplayable ? "" : ` data-song-no="${song.songNumber}"`;
+  return `<tr class="${className}" id="${className}"${number}>
+    <td><div class="wrap t_right"><input type="checkbox" name="input_check" value="${song.songNumber}"${song.unplayable ? " disabled" : ""}></div></td>
     <td><div class="wrap t_center"><span class="rank ">${song.rank}</span><span class="none">위</span></div></td>
     <td><div class="wrap">${movement(song.movement)}</div></td>
     <td><div class="wrap"><a class="image_typeAll" href="/album/1">${song.art ? `<img src="${song.art}" alt=""/>` : ""}</a></div></td>
