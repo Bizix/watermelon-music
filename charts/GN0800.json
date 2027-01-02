@@ -1,8 +1,8 @@
 {
  "version": 1,
  "genre": "GN0800",
- "chartDate": "2026-12-31",
- "fetchedAt": "2027-01-01T13:37:26.025Z",
+ "chartDate": "2027-01-01",
+ "fetchedAt": "2027-01-02T12:10:02.839Z",
  "songs": [
   {
    "rank": 1,
@@ -45,32 +45,6 @@
   {
    "rank": 4,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "35361345",
-   "title": "그라데이션",
-   "artist": "10CM",
-   "album": "5.3",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/95/477/10995477_20220701165440_500.jpg?efdbc59fa40108e58ae72d3747be01ba/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gradation",
-   "youtubeId": "VQZXXciZb_c"
-  },
-  {
-   "rank": 5,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "3894276",
-   "title": "오래된 노래",
-   "artist": "스탠딩 에그",
-   "album": "오래된 노래",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/48/596/2148596_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Old Song",
-   "youtubeId": "E_ZoYKMirIU"
-  },
-  {
-   "rank": 6,
-   "movement": {
     "type": "up",
     "by": 2
    },
@@ -82,10 +56,37 @@
    "secondTitle": "Fry’s Dream"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "movement": {
     "type": "down",
     "by": 1
+   },
+   "songNumber": "35361345",
+   "title": "그라데이션",
+   "artist": "10CM",
+   "album": "5.3",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/95/477/10995477_20220701165440_500.jpg?efdbc59fa40108e58ae72d3747be01ba/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gradation",
+   "youtubeId": "VQZXXciZb_c"
+  },
+  {
+   "rank": 6,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "3894276",
+   "title": "오래된 노래",
+   "artist": "스탠딩 에그",
+   "album": "오래된 노래",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/48/596/2148596_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Old Song",
+   "youtubeId": "E_ZoYKMirIU"
+  },
+  {
+   "rank": 7,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "30657311",
    "title": "나의 사춘기에게",
@@ -98,15 +99,15 @@
   {
    "rank": 8,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "31343875",
    "title": "첫사랑",
    "artist": "백아",
    "album": "첫사랑",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/102/10/149/10210149_500.jpg?070403fcabbb604154547191e4453568/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Amor"
+   "secondTitle": "Amor",
+   "youtubeId": "tmSC78oJA2Q"
   },
   {
    "rank": 9,
@@ -122,44 +123,8 @@
   {
    "rank": 10,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "5466962",
-   "title": "스토커",
-   "artist": "10CM",
-   "album": "3.0",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/90/452/2290452_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Stalker"
-  },
-  {
-   "rank": 11,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "9620469",
-   "title": "우주를 줄게",
-   "artist": "볼빨간사춘기",
-   "album": "Full Album RED PLANET",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/07/131/2707131_500.jpg?d12844bf96d3e276ece24c1a2a50fd68/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ujureul julge"
-  },
-  {
-   "rank": 12,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "38695608",
-   "title": "내사랑 내곁에",
-   "artist": "홍이삭",
-   "album": "폭싹 속았수다 OST from the Netflix Series - 3막",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/46/813/11746813_20250321135438_500.jpg?b8b3b6861c72409d5d8a3cf4d8638d21/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Naesarang naegyeote"
-  },
-  {
-   "rank": 13,
-   "movement": {
     "type": "up",
-    "by": 1
+    "by": 3
    },
    "songNumber": "39765734",
    "title": "나는야 HERO",
@@ -169,10 +134,50 @@
    "secondTitle": "I’m HERO"
   },
   {
-   "rank": 14,
+   "rank": 11,
    "movement": {
     "type": "down",
     "by": 1
+   },
+   "songNumber": "5466962",
+   "title": "스토커",
+   "artist": "10CM",
+   "album": "3.0",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/90/452/2290452_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Stalker",
+   "youtubeId": "Iu-NVopNDKU"
+  },
+  {
+   "rank": 12,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "9620469",
+   "title": "우주를 줄게",
+   "artist": "볼빨간사춘기",
+   "album": "Full Album RED PLANET",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/07/131/2707131_500.jpg?d12844bf96d3e276ece24c1a2a50fd68/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ujureul julge",
+   "youtubeId": "9U8uA702xrE"
+  },
+  {
+   "rank": 13,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "38695608",
+   "title": "내사랑 내곁에",
+   "artist": "홍이삭",
+   "album": "폭싹 속았수다 OST from the Netflix Series - 3막",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/46/813/11746813_20250321135438_500.jpg?b8b3b6861c72409d5d8a3cf4d8638d21/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Naesarang naegyeote"
+  },
+  {
+   "rank": 14,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "603860968",
    "title": "밤무대",
@@ -184,53 +189,33 @@
   {
    "rank": 15,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "37051615",
-   "title": "스노우볼",
-   "artist": "볼빨간사춘기",
-   "album": "Merry Go Round",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/82/496/11382496_20231211180054_500.jpg?01af96989937f238bce45b0e4f00b68f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Seunoubol"
-  },
-  {
-   "rank": 16,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "38184346",
    "title": "우리 사랑은 필름 같았으면 해요",
    "artist": "그_냥",
    "album": "우리 사랑은 필름 같았으면 해요",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/34/546/11634546_20241106152741_500.jpg?6f0cb9317bafa7540e0445ca79625d0e/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Uri sarangeun pilleum gatasseumyeon haeyo"
+   "secondTitle": "Uri sarangeun pilleum gatasseumyeon haeyo",
+   "youtubeId": "yhg7MKEwfP4"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "30657307",
    "title": "썸 탈꺼야",
    "artist": "볼빨간사춘기",
    "album": "Red Diary Page.1",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/101/00/191/10100191_500.jpg?0e733ba07eeb0fd8a39f04a8eb6291fd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sseom talkkeoya"
+   "secondTitle": "Sseom talkkeoya",
+   "youtubeId": "8Em2XrbY_cc"
   },
   {
-   "rank": 18,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "32374061",
-   "title": "은방울",
-   "artist": "DANIEL",
-   "album": "꽃",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/87/882/10387882_20200213140941_500.jpg?8603d136f4b5df7d2981049bfcd4695e/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Lily of the Valley"
-  },
-  {
-   "rank": 19,
+   "rank": 17,
    "movement": {
     "type": "up",
     "by": 2
@@ -242,85 +227,90 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/022/49/127/2249127_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 20,
+   "rank": 18,
+   "movement": {
+    "type": "same"
+   },
+   "songNumber": "32374061",
+   "title": "은방울",
+   "artist": "DANIEL",
+   "album": "꽃",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/87/882/10387882_20200213140941_500.jpg?8603d136f4b5df7d2981049bfcd4695e/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Lily of the Valley",
+   "youtubeId": "vIARWPkdHeg"
+  },
+  {
+   "rank": 19,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "34930368",
-   "title": "Love story",
-   "artist": "볼빨간사춘기",
-   "album": "Seoul",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/26/502/10926502_20220420071020_500.jpg?8c6377ae72a311f6c1d593c757d1361b/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 21,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "31709523",
-   "title": "나만, 봄",
-   "artist": "볼빨간사춘기",
-   "album": "사춘기집Ⅰ 꽃기운",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/68/898/10268898_500.jpg?7c9e3cfcf193fc9ec4b6bd6a2b3ec24c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Naman, bom"
-  },
-  {
-   "rank": 22,
-   "movement": {
-    "type": "down",
-    "by": 2
+    "by": 3
    },
    "songNumber": "30163110",
    "title": "좋다고 말해",
    "artist": "볼빨간사춘기",
    "album": "Full Album RED PLANET 'Hidden Track'",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/100/24/816/10024816_500.jpg?842e4108606415dae60b5ff6aa64ad76/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jotago malhae"
+   "secondTitle": "Jotago malhae",
+   "youtubeId": "y5MAgMVwfFs"
   },
   {
-   "rank": 23,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8194007",
-   "title": "오늘",
-   "artist": "오왠 (O.WHEN)",
-   "album": "When I Begin",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/83/581/2683581_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Today"
-  },
-  {
-   "rank": 24,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "33064133",
-   "title": "사라진 모든 것들에게(with ELLE KOREA)",
-   "artist": "코드 쿤스트 (CODE KUNST), 잔나비 최정훈, 사이먼 도미닉",
-   "album": "RECONNECT",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/18/635/10518635_20201116120552_500.jpg?dafb9755183d69fd79f6b994960d094c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "For the Gone"
-  },
-  {
-   "rank": 25,
+   "rank": 20,
    "movement": {
     "type": "up",
     "by": 1
    },
-   "songNumber": "30611680",
-   "title": "폰서트",
-   "artist": "10CM",
-   "album": "4.0",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/93/077/10093077_500.jpg?fcb28b71418e5c405c72ccfcaacc6fe8/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Phonecert"
+   "songNumber": "31709523",
+   "title": "나만, 봄",
+   "artist": "볼빨간사춘기",
+   "album": "사춘기집Ⅰ 꽃기운",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/68/898/10268898_500.jpg?7c9e3cfcf193fc9ec4b6bd6a2b3ec24c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Naman, bom",
+   "youtubeId": "AsXxuIdpkWM"
   },
   {
-   "rank": 26,
+   "rank": 21,
    "movement": {
     "type": "down",
     "by": 1
+   },
+   "songNumber": "34930368",
+   "title": "Love story",
+   "artist": "볼빨간사춘기",
+   "album": "Seoul",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/26/502/10926502_20220420071020_500.jpg?8c6377ae72a311f6c1d593c757d1361b/melon/resize/120/quality/80/optimize",
+   "youtubeId": "hciM9EyDSOE"
+  },
+  {
+   "rank": 22,
+   "movement": {
+    "type": "down",
+    "by": 7
+   },
+   "songNumber": "37051615",
+   "title": "스노우볼",
+   "artist": "볼빨간사춘기",
+   "album": "Merry Go Round",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/82/496/11382496_20231211180054_500.jpg?01af96989937f238bce45b0e4f00b68f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Seunoubol",
+   "youtubeId": "bV4YFddpGUE"
+  },
+  {
+   "rank": 23,
+   "movement": {
+    "type": "up",
+    "by": 6
+   },
+   "songNumber": "30069774",
+   "title": "STAY",
+   "artist": "BLACKPINK",
+   "album": "SQUARE TWO",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/11/491/10011491_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 24,
+   "movement": {
+    "type": "up",
+    "by": 2
    },
    "songNumber": "32075935",
    "title": "이상한 사람",
@@ -330,16 +320,44 @@
    "secondTitle": "Isanghan saram"
   },
   {
-   "rank": 27,
+   "rank": 25,
    "movement": {
     "type": "same"
    },
-   "songNumber": "30636089",
-   "title": "가을 아침",
-   "artist": "아이유",
-   "album": "꽃갈피 둘",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/855/10096855_500.jpg?143adaa26f0aeb5c274cb302ddac684f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Autumn Morning"
+   "songNumber": "30611680",
+   "title": "폰서트",
+   "artist": "10CM",
+   "album": "4.0",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/93/077/10093077_500.jpg?fcb28b71418e5c405c72ccfcaacc6fe8/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Phonecert",
+   "youtubeId": "mOo8bVzN9M8"
+  },
+  {
+   "rank": 26,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "8194007",
+   "title": "오늘",
+   "artist": "오왠 (O.WHEN)",
+   "album": "When I Begin",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/83/581/2683581_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Today",
+   "youtubeId": "_AWDWdtaqKY"
+  },
+  {
+   "rank": 27,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "33064133",
+   "title": "사라진 모든 것들에게(with ELLE KOREA)",
+   "artist": "코드 쿤스트 (CODE KUNST), 잔나비 최정훈, 사이먼 도미닉",
+   "album": "RECONNECT",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/18/635/10518635_20201116120552_500.jpg?dafb9755183d69fd79f6b994960d094c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "For the Gone"
   },
   {
    "rank": 28,
@@ -355,44 +373,33 @@
   {
    "rank": 29,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
    },
-   "songNumber": "30069774",
-   "title": "STAY",
-   "artist": "BLACKPINK",
-   "album": "SQUARE TWO",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/11/491/10011491_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "30636089",
+   "title": "가을 아침",
+   "artist": "아이유",
+   "album": "꽃갈피 둘",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/855/10096855_500.jpg?143adaa26f0aeb5c274cb302ddac684f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Autumn Morning"
   },
   {
    "rank": 30,
    "movement": {
     "type": "up",
-    "by": 5
+    "by": 3
    },
-   "songNumber": "1047561",
-   "title": "서른 즈음에",
-   "artist": "김광석",
-   "album": "김광석 Best",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/11/488/311488_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Seoreun jeueume"
+   "songNumber": "9620471",
+   "title": "You(=I)",
+   "artist": "볼빨간사춘기",
+   "album": "Full Album RED PLANET",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/07/131/2707131_500.jpg?d12844bf96d3e276ece24c1a2a50fd68/melon/resize/120/quality/80/optimize",
+   "youtubeId": "B6mI1mVMAB4"
   },
   {
    "rank": 31,
    "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "32404626",
-   "title": "동그라미",
-   "artist": "최유리",
-   "album": "동그라미",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/93/226/10393226_20200224153824_500.jpg?ccc4e97156fc247a22cf687f8d4b9b47/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Shape"
-  },
-  {
-   "rank": 32,
-   "movement": {
-    "type": "down",
+    "type": "up",
     "by": 1
    },
    "songNumber": "9620473",
@@ -400,23 +407,13 @@
    "artist": "볼빨간사춘기",
    "album": "Full Album RED PLANET",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/027/07/131/2707131_500.jpg?d12844bf96d3e276ece24c1a2a50fd68/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Naman andoeneun yeonae"
+   "secondTitle": "Naman andoeneun yeonae",
+   "youtubeId": "iLlLLBuuvVU"
   },
   {
-   "rank": 33,
+   "rank": 32,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "9620471",
-   "title": "You(=I)",
-   "artist": "볼빨간사춘기",
-   "album": "Full Album RED PLANET",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/027/07/131/2707131_500.jpg?d12844bf96d3e276ece24c1a2a50fd68/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 34,
-   "movement": {
-    "type": "down",
+    "type": "up",
     "by": 2
    },
    "songNumber": "1047566",
@@ -427,22 +424,24 @@
    "secondTitle": "Neomu apeun sarangeun sarangi anieosseumeul"
   },
   {
-   "rank": 35,
+   "rank": 33,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 2
    },
-   "songNumber": "30468654",
-   "title": "남이 될 수 있을까",
-   "artist": "볼빨간사춘기, 스무살",
-   "album": "남이 될 수 있을까",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/70/846/10070846_500.jpg?7a3a2e2d20fadfd654bc8564f2454c27/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nami doel su isseulkka"
+   "songNumber": "32404626",
+   "title": "동그라미",
+   "artist": "최유리",
+   "album": "동그라미",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/93/226/10393226_20200224153824_500.jpg?ccc4e97156fc247a22cf687f8d4b9b47/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Shape",
+   "youtubeId": "FQttWOpmMT8"
   },
   {
-   "rank": 36,
+   "rank": 34,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 2
    },
    "songNumber": "4091105",
    "title": "봄봄봄",
@@ -452,10 +451,36 @@
    "secondTitle": "Bom Bom Bom"
   },
   {
+   "rank": 35,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "1047561",
+   "title": "서른 즈음에",
+   "artist": "김광석",
+   "album": "김광석 Best",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/11/488/311488_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Seoreun jeueume"
+  },
+  {
+   "rank": 36,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "30468654",
+   "title": "남이 될 수 있을까",
+   "artist": "볼빨간사춘기, 스무살",
+   "album": "남이 될 수 있을까",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/70/846/10070846_500.jpg?7a3a2e2d20fadfd654bc8564f2454c27/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nami doel su isseulkka",
+   "youtubeId": "Z1pGxkXyDvc"
+  },
+  {
    "rank": 37,
    "movement": {
-    "type": "up",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "7909196",
    "title": "청춘 (Feat. 김창완)",
@@ -467,8 +492,7 @@
   {
    "rank": 38,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "34055256",
    "title": "김철수 씨 이야기",
@@ -479,6 +503,19 @@
   },
   {
    "rank": 39,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "8124417",
+   "title": "봄이 좋냐??",
+   "artist": "10CM",
+   "album": "3.2",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/76/884/2676884_500.jpg?367ec29568659368b35de3e1cf009598/melon/resize/120/quality/80/optimize",
+   "secondTitle": "What The Spring??"
+  },
+  {
+   "rank": 40,
    "movement": {
     "type": "down",
     "by": 1
@@ -491,21 +528,23 @@
    "secondTitle": "Love in the Milky Way Cafe"
   },
   {
-   "rank": 40,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8124417",
-   "title": "봄이 좋냐??",
-   "artist": "10CM",
-   "album": "3.2",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/76/884/2676884_500.jpg?367ec29568659368b35de3e1cf009598/melon/resize/120/quality/80/optimize",
-   "secondTitle": "What The Spring??"
-  },
-  {
    "rank": 41,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "8155478",
+   "title": "심술",
+   "artist": "볼빨간사춘기",
+   "album": "Half Album RED ICKLE",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/80/986/2680986_500.jpg?51d984e7762108e5894eb1e871befb28/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Simsul"
+  },
+  {
+   "rank": 42,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "604299278",
    "title": "솔파미레도시라솔",
@@ -515,9 +554,9 @@
    "secondTitle": "Sol Fa Mi Re Do Si La Sol"
   },
   {
-   "rank": 42,
+   "rank": 43,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 1
    },
    "songNumber": "3849486",
@@ -528,7 +567,7 @@
    "secondTitle": "Ijeoya handaneun maeumeuro"
   },
   {
-   "rank": 43,
+   "rank": 44,
    "movement": {
     "type": "down",
     "by": 1
@@ -539,18 +578,6 @@
    "album": "그렇게 살아가는 것",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/32/623/10832623_20220105113756_500.jpg?39706ab99713f08d96769a1da24654bf/melon/resize/120/quality/80/optimize",
    "secondTitle": "So life goes on"
-  },
-  {
-   "rank": 44,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "8155478",
-   "title": "심술",
-   "artist": "볼빨간사춘기",
-   "album": "Half Album RED ICKLE",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/80/986/2680986_500.jpg?51d984e7762108e5894eb1e871befb28/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Simsul"
   },
   {
    "rank": 45,
@@ -579,8 +606,7 @@
   {
    "rank": 47,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "3472354",
    "title": "Little Star",
@@ -591,8 +617,7 @@
   {
    "rank": 48,
    "movement": {
-    "type": "up",
-    "by": 4
+    "type": "same"
    },
    "songNumber": "3849496",
    "title": "사랑했지만",
@@ -603,6 +628,32 @@
   },
   {
    "rank": 49,
+   "movement": {
+    "type": "up",
+    "by": 5
+   },
+   "songNumber": "34431322",
+   "title": "애열",
+   "artist": "이희상",
+   "album": "WHOEVER",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/17/091/10817091_20211217153352_500.jpg?57d6ec5277270484dc71e98fce980ed1/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Love Shine"
+  },
+  {
+   "rank": 50,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "35553934",
+   "title": "바다",
+   "artist": "최유리",
+   "album": "유영",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/36/283/11036283_20220823181214_500.jpg?f48b6b6e3177a27e9b05ba2ad56d7799/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ocean"
+  },
+  {
+   "rank": 51,
    "movement": {
     "type": "down",
     "by": 2
@@ -615,10 +666,10 @@
    "secondTitle": "Fall in Fall"
   },
   {
-   "rank": 50,
+   "rank": 52,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 2
    },
    "songNumber": "36444534",
    "title": "부동의 첫사랑",
@@ -628,20 +679,19 @@
    "secondTitle": "My Ultimate First Love"
   },
   {
-   "rank": 51,
+   "rank": 53,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "up",
+    "by": 3
    },
-   "songNumber": "35553934",
-   "title": "바다",
-   "artist": "최유리",
-   "album": "유영",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/36/283/11036283_20220823181214_500.jpg?f48b6b6e3177a27e9b05ba2ad56d7799/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ocean"
+   "songNumber": "30657308",
+   "title": "Blue",
+   "artist": "볼빨간사춘기",
+   "album": "Red Diary Page.1",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/00/191/10100191_500.jpg?0e733ba07eeb0fd8a39f04a8eb6291fd/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 52,
+   "rank": 54,
    "movement": {
     "type": "down",
     "by": 2
@@ -654,34 +704,23 @@
    "secondTitle": "Neol saenggakae"
   },
   {
-   "rank": 53,
-   "movement": {
-    "type": "up",
-    "by": 23
-   },
-   "songNumber": "3378306",
-   "title": "수고했어, 오늘도",
-   "artist": "옥상달빛",
-   "album": "28",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/012/57/355/1257355_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sugohaesseo, oneuldo"
-  },
-  {
-   "rank": 54,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "34431322",
-   "title": "애열",
-   "artist": "이희상",
-   "album": "WHOEVER",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/17/091/10817091_20211217153352_500.jpg?57d6ec5277270484dc71e98fce980ed1/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Love Shine"
-  },
-  {
    "rank": 55,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "32583036",
+   "title": "나비와 고양이 (feat.백현 (BAEKHYUN))",
+   "artist": "볼빨간사춘기",
+   "album": "사춘기집Ⅱ 꽃 본 나비",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/27/559/10427559_20200513160836_500.jpg?d1cde84eb4af4387a7888148f8cd1b25/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nabiwa goyangi"
+  },
+  {
+   "rank": 56,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "30260502",
    "title": "니가 보고싶은 밤",
@@ -689,17 +728,6 @@
    "album": "니가 보고싶은 밤",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/100/39/982/10039982_500.jpg?bbd661d81c752901e26c900b91474686/melon/resize/120/quality/80/optimize",
    "secondTitle": "The Night I Miss You"
-  },
-  {
-   "rank": 56,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "30657308",
-   "title": "Blue",
-   "artist": "볼빨간사춘기",
-   "album": "Red Diary Page.1",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/00/191/10100191_500.jpg?0e733ba07eeb0fd8a39f04a8eb6291fd/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 57,
@@ -716,19 +744,6 @@
   {
    "rank": 58,
    "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "32583036",
-   "title": "나비와 고양이 (feat.백현 (BAEKHYUN))",
-   "artist": "볼빨간사춘기",
-   "album": "사춘기집Ⅱ 꽃 본 나비",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/27/559/10427559_20200513160836_500.jpg?d1cde84eb4af4387a7888148f8cd1b25/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nabiwa goyangi"
-  },
-  {
-   "rank": 59,
-   "movement": {
     "type": "up",
     "by": 1
    },
@@ -739,22 +754,35 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/40/744/10740744_20211014151807_500.jpg?d192fc1f0945c9dfaa6db06a0b874177/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 60,
+   "rank": 59,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 6
    },
-   "songNumber": "36371558",
-   "title": "FRIEND THE END",
-   "artist": "볼빨간사춘기",
-   "album": "사랑.zip",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/24/405/11224405_20230414143309_500.jpg?ea0739c649affa777fe6d3df5d08ef6c/melon/resize/120/quality/80/optimize"
+   "songNumber": "3378306",
+   "title": "수고했어, 오늘도",
+   "artist": "옥상달빛",
+   "album": "28",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/012/57/355/1257355_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sugohaesseo, oneuldo"
+  },
+  {
+   "rank": 60,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "37692756",
+   "title": "애상",
+   "artist": "이무진",
+   "album": "애상",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/25/531/11525531_20240628141940_500.jpg?408202259d20f272ea3f55a07098a3e3/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sorrow Thoughts"
   },
   {
    "rank": 61,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "30829858",
    "title": "#첫사랑",
@@ -767,58 +795,7 @@
    "rank": 62,
    "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "37692756",
-   "title": "애상",
-   "artist": "이무진",
-   "album": "애상",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/25/531/11525531_20240628141940_500.jpg?408202259d20f272ea3f55a07098a3e3/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sorrow Thoughts"
-  },
-  {
-   "rank": 63,
-   "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "602412141",
-   "title": "일말의 가능성",
-   "artist": "10CM",
-   "album": "일말의 가능성",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/75/530/13775530_20260701154649_500.jpg?3df123a1d0d3f334d423f8a0359b19f6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Crushed"
-  },
-  {
-   "rank": 64,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "36985784",
-   "title": "사랑에게",
-   "artist": "최유리",
-   "album": "생각을 멈추다 보면",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/69/106/11369106_20231120180538_500.jpg?d99779a400d19b413c8bdc068b9fb743/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Dear love"
-  },
-  {
-   "rank": 65,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "34514465",
-   "title": "여름비",
-   "artist": "샘킴 (SAM KIM)",
-   "album": "그 해 우리는 OST Part.8",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/36/345/10836345_20220107162848_500.jpg?9686f1c76cebf7a35b9705486114f8cf/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Summer Rain"
-  },
-  {
-   "rank": 66,
-   "movement": {
-    "type": "same"
+    "by": 4
    },
    "songNumber": "30152710",
    "title": "그 집앞",
@@ -828,86 +805,22 @@
    "secondTitle": "Geu jibap"
   },
   {
-   "rank": 67,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "3849500",
-   "title": "거리에서",
-   "artist": "김광석",
-   "album": "김광석 '나의 노래' Box Set",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/36/746/2136746_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Georieseo"
-  },
-  {
-   "rank": 68,
+   "rank": 63,
    "movement": {
     "type": "down",
-    "by": 7
-   },
-   "songNumber": "31481849",
-   "title": "Be Your Christmas (Feat. 볼빨간사춘기)",
-   "artist": "스웨덴세탁소",
-   "album": "Be Your Christmas",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/31/044/10231044_500.jpg?a32d032099bf3c86b7368a8109808520/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 69,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "36778867",
-   "title": "Somebody",
-   "artist": "도경수(D.O.)",
-   "album": "기대 - The 2nd Mini Album",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/23/044/11323044_20230918120653_500.jpg?96485815b31c83574ba34db820882316/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 70,
-   "movement": {
-    "type": "up",
     "by": 3
    },
-   "songNumber": "3666573",
-   "title": "애상",
-   "artist": "10CM",
-   "album": "윤일상 작곡가 21주년 기념 앨범 I'm 21",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/59/186/2059186_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Just 10 centimeters"
+   "songNumber": "36371558",
+   "title": "FRIEND THE END",
+   "artist": "볼빨간사춘기",
+   "album": "사랑.zip",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/24/405/11224405_20230414143309_500.jpg?ea0739c649affa777fe6d3df5d08ef6c/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 71,
+   "rank": 64,
    "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "5486035",
-   "title": "첫눈이 오면",
-   "artist": "스탠딩 에그",
-   "album": "US",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/022/93/169/2293169_20220630163703_500.jpg?3cbe3d2f1caaac382299cffcfbebac9a/melon/resize/120/quality/80/optimize",
-   "secondTitle": "when the first snow falls"
-  },
-  {
-   "rank": 72,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "5371629",
-   "title": "그게 뭐라고",
-   "artist": "어쿠루브",
-   "album": "그게 뭐라고",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/80/781/2280781_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "What Was That"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "down",
-    "by": 2
+    "type": "up",
+    "by": 9
    },
    "songNumber": "31172510",
    "title": "헤어지던 밤",
@@ -917,10 +830,49 @@
    "secondTitle": "The Night We Parted"
   },
   {
-   "rank": 74,
+   "rank": 65,
+   "movement": {
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "5371629",
+   "title": "그게 뭐라고",
+   "artist": "어쿠루브",
+   "album": "그게 뭐라고",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/022/80/781/2280781_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "What Was That"
+  },
+  {
+   "rank": 66,
    "movement": {
     "type": "down",
-    "by": 5
+    "by": 1
+   },
+   "songNumber": "34514465",
+   "title": "여름비",
+   "artist": "샘킴 (SAM KIM)",
+   "album": "그 해 우리는 OST Part.8",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/36/345/10836345_20220107162848_500.jpg?9686f1c76cebf7a35b9705486114f8cf/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Summer Rain"
+  },
+  {
+   "rank": 67,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "36985784",
+   "title": "사랑에게",
+   "artist": "최유리",
+   "album": "생각을 멈추다 보면",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/69/106/11369106_20231120180538_500.jpg?d99779a400d19b413c8bdc068b9fb743/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Dear love"
+  },
+  {
+   "rank": 68,
+   "movement": {
+    "type": "up",
+    "by": 6
    },
    "songNumber": "3849528",
    "title": "먼지가 되어",
@@ -930,59 +882,36 @@
    "secondTitle": "Meonjiga doeeo"
   },
   {
-   "rank": 75,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "33206",
-   "title": "널 사랑하겠어",
-   "artist": "동물원",
-   "album": "동물원 6",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/03/256/3256_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Neol saranghagesseo"
-  },
-  {
-   "rank": 76,
+   "rank": 69,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 1
    },
-   "songNumber": "34930369",
-   "title": "Seoul",
-   "artist": "볼빨간사춘기",
-   "album": "Seoul",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/26/502/10926502_20220420071020_500.jpg?8c6377ae72a311f6c1d593c757d1361b/melon/resize/120/quality/80/optimize"
+   "songNumber": "3666573",
+   "title": "애상",
+   "artist": "10CM",
+   "album": "윤일상 작곡가 21주년 기념 앨범 I'm 21",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/020/59/186/2059186_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Just 10 centimeters"
   },
   {
-   "rank": 77,
+   "rank": 70,
    "movement": {
     "type": "down",
     "by": 3
    },
-   "songNumber": "33346447",
-   "title": "Gone",
-   "artist": "로제 (ROSÉ)",
-   "album": "R",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/76/966/10576966_20210312112253_500.jpg?427bc53a1ea3a27c298212194fc3f2c3/melon/resize/120/quality/80/optimize"
+   "songNumber": "3849500",
+   "title": "거리에서",
+   "artist": "김광석",
+   "album": "김광석 '나의 노래' Box Set",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/36/746/2136746_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Georieseo"
   },
   {
-   "rank": 78,
+   "rank": 71,
    "movement": {
     "type": "up",
-    "by": 6
-   },
-   "songNumber": "2981593",
-   "title": "바람이 불어오는 곳",
-   "artist": "김광석",
-   "album": "김광석 네번째",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/010/47/955/1047955_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Barami bureooneun got"
-  },
-  {
-   "rank": 79,
-   "movement": {
-    "type": "down",
-    "by": 2
+    "by": 8
    },
    "songNumber": "30987581",
    "title": "테두리",
@@ -992,9 +921,72 @@
    "secondTitle": "Edge"
   },
   {
-   "rank": 80,
+   "rank": 72,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "36778867",
+   "title": "Somebody",
+   "artist": "도경수(D.O.)",
+   "album": "기대 - The 2nd Mini Album",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/23/044/11323044_20230918120653_500.jpg?96485815b31c83574ba34db820882316/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 73,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "34930369",
+   "title": "Seoul",
+   "artist": "볼빨간사춘기",
+   "album": "Seoul",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/26/502/10926502_20220420071020_500.jpg?8c6377ae72a311f6c1d593c757d1361b/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 74,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "602412141",
+   "title": "일말의 가능성",
+   "artist": "10CM",
+   "album": "일말의 가능성",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/75/530/13775530_20260701154649_500.jpg?3df123a1d0d3f334d423f8a0359b19f6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Crushed"
+  },
+  {
+   "rank": 75,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "33346447",
+   "title": "Gone",
+   "artist": "로제 (ROSÉ)",
+   "album": "R",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/76/966/10576966_20210312112253_500.jpg?427bc53a1ea3a27c298212194fc3f2c3/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 76,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "33206",
+   "title": "널 사랑하겠어",
+   "artist": "동물원",
+   "album": "동물원 6",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/03/256/3256_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Neol saranghagesseo"
+  },
+  {
+   "rank": 77,
+   "movement": {
+    "type": "up",
+    "by": 3
    },
    "songNumber": "8155476",
    "title": "싸운날",
@@ -1004,35 +996,10 @@
    "secondTitle": "Ssaunnal"
   },
   {
-   "rank": 81,
+   "rank": 78,
    "movement": {
     "type": "up",
-    "by": 6
-   },
-   "songNumber": "3849522",
-   "title": "어느 60대 노부부 이야기",
-   "artist": "김광석",
-   "album": "김광석 '나의 노래' Box Set",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/36/746/2136746_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eoneu 60dae nobubu iyagi"
-  },
-  {
-   "rank": 82,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "4153481",
-   "title": "Love Love Love",
-   "artist": "로이킴",
-   "album": "Love Love Love",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/90/230/2190230_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 83,
-   "movement": {
-    "type": "down",
-    "by": 1
+    "by": 5
    },
    "songNumber": "5605860",
    "title": "오빠야",
@@ -1042,10 +1009,36 @@
    "secondTitle": "Oppaya"
   },
   {
-   "rank": 84,
+   "rank": 79,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "2981593",
+   "title": "바람이 불어오는 곳",
+   "artist": "김광석",
+   "album": "김광석 네번째",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/010/47/955/1047955_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Barami bureooneun got"
+  },
+  {
+   "rank": 80,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "5486035",
+   "title": "첫눈이 오면",
+   "artist": "스탠딩 에그",
+   "album": "US",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/022/93/169/2293169_20220630163703_500.jpg?3cbe3d2f1caaac382299cffcfbebac9a/melon/resize/120/quality/80/optimize",
+   "secondTitle": "when the first snow falls"
+  },
+  {
+   "rank": 81,
    "movement": {
     "type": "up",
-    "by": 1
+    "by": 3
    },
    "songNumber": "1719746",
    "title": "내가 만일",
@@ -1055,10 +1048,10 @@
    "secondTitle": "Naega mannil"
   },
   {
-   "rank": 85,
+   "rank": 82,
    "movement": {
-    "type": "down",
-    "by": 4
+    "type": "up",
+    "by": 3
    },
    "songNumber": "5480966",
    "title": "피노키오",
@@ -1068,9 +1061,22 @@
    "secondTitle": "Pinocchio"
   },
   {
-   "rank": 86,
+   "rank": 83,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "4153481",
+   "title": "Love Love Love",
+   "artist": "로이킴",
+   "album": "Love Love Love",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/90/230/2190230_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 84,
+   "movement": {
+    "type": "up",
+    "by": 2
    },
    "songNumber": "35963069",
    "title": "나의 모든 이들에게,",
@@ -1080,22 +1086,35 @@
    "secondTitle": "Dear My All"
   },
   {
+   "rank": 85,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "3849522",
+   "title": "어느 60대 노부부 이야기",
+   "artist": "김광석",
+   "album": "김광석 '나의 노래' Box Set",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/021/36/746/2136746_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Eoneu 60dae nobubu iyagi"
+  },
+  {
+   "rank": 86,
+   "movement": {
+    "type": "down",
+    "by": 18
+   },
+   "songNumber": "31481849",
+   "title": "Be Your Christmas (Feat. 볼빨간사춘기)",
+   "artist": "스웨덴세탁소",
+   "album": "Be Your Christmas",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/31/044/10231044_500.jpg?a32d032099bf3c86b7368a8109808520/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 87,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "35127354",
-   "title": "Happy Song",
-   "artist": "멜로망스",
-   "album": "우리들의 블루스 OST Part 7",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/54/285/10954285_20220513162844_500.jpg?2512512812e957feaadf17dd5f923454/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 88,
-   "movement": {
-    "type": "up",
-    "by": 4
+    "by": 1
    },
    "songNumber": "37498403",
    "title": "우리가 영원을 말하면 여름이 될거야 (feat. 박진휘)",
@@ -1105,10 +1124,10 @@
    "secondTitle": "you and me eternal summer"
   },
   {
-   "rank": 89,
+   "rank": 88,
    "movement": {
     "type": "up",
-    "by": 4
+    "by": 1
    },
    "songNumber": "603396376",
    "title": "이런게 행복이지 뭐 (커플ver)",
@@ -1118,23 +1137,10 @@
    "secondTitle": "Ireonge haengbogiji mwo"
   },
   {
-   "rank": 90,
+   "rank": 89,
    "movement": {
     "type": "up",
-    "by": 4
-   },
-   "songNumber": "34187530",
-   "title": "어쩌겠어요 내 맘이 그렇다는데",
-   "artist": "리도어 (Redoor)",
-   "album": "내 방안은 푸른 바다",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/57/574/10757574_20211029141642_500.jpg?814ebc29607142daa66659d8aa8a103a/melon/resize/120/quality/80/optimize",
-   "secondTitle": "What can I do? That′s what my heart says"
-  },
-  {
-   "rank": 91,
-   "movement": {
-    "type": "down",
-    "by": 3
+    "by": 2
    },
    "songNumber": "34038838",
    "title": "당신은 누구시길래",
@@ -1144,10 +1150,34 @@
    "secondTitle": "I owe you"
   },
   {
+   "rank": 90,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "1374299",
+   "title": "거리에서",
+   "artist": "김광석",
+   "album": "김광석 다시부르기 1, 2 (Remasterd)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/25/943/325943_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Georieseo"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "up",
+    "by": 6
+   },
+   "songNumber": "36192745",
+   "title": "첫사랑은 기준이 되는 걸 너는 알까",
+   "artist": "알레프 (ALEPH)",
+   "album": "첫사랑은 기준이 되는 걸 너는 알까",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/83/952/11183952_20230222113641_500.jpg?e2afc5063f580d980d00d45d497fad2c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "I can't get over you"
+  },
+  {
    "rank": 92,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "38695607",
    "title": "밤 산책",
@@ -1159,43 +1189,33 @@
   {
    "rank": 93,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 3
    },
-   "songNumber": "32548758",
-   "title": "나는 반딧불",
-   "artist": "중식이",
-   "album": "나는 반딧불",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/20/968/10420968_20200422115059_500.jpg?bbd1fca2e8e78d28722c77a59e081747/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Naneun banditbul"
+   "songNumber": "34187530",
+   "title": "어쩌겠어요 내 맘이 그렇다는데",
+   "artist": "리도어 (Redoor)",
+   "album": "내 방안은 푸른 바다",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/57/574/10757574_20211029141642_500.jpg?814ebc29607142daa66659d8aa8a103a/melon/resize/120/quality/80/optimize",
+   "secondTitle": "What can I do? That′s what my heart says"
   },
   {
    "rank": 94,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 7
    },
-   "songNumber": "601719418",
-   "title": "Tent",
-   "artist": "AKMU (악뮤)",
-   "album": "개화",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/398/13312398_20260406142544_500.jpg?f30cb025baa0cc9d840d16c30d53259f/melon/resize/120/quality/80/optimize"
+   "songNumber": "35127354",
+   "title": "Happy Song",
+   "artist": "멜로망스",
+   "album": "우리들의 블루스 OST Part 7",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/54/285/10954285_20220513162844_500.jpg?2512512812e957feaadf17dd5f923454/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 95,
    "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "603175886",
-   "title": "UP ALL NIGHT",
-   "artist": "ALLDAY PROJECT",
-   "album": "CRASH",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/75/403/14575403_20260922162806_500.jpg?ad8d69cd32425d7a170a062409f335c0/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 96,
-   "movement": {
     "type": "up",
-    "by": 2
+    "by": 1
    },
    "songNumber": "34869928",
    "title": "Whisky on the Rock",
@@ -1204,32 +1224,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/15/043/10915043_20220408152640_500.jpg?a9c573a24c7642fad8871404a8ceb0aa/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 96,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "36590463",
+   "title": "여름날 (feat. 하현상)",
+   "artist": "볼빨간사춘기",
+   "album": "여름날 (feat. 하현상)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/79/354/11279354_20230704175636_500.jpg?47ff55f3f680fc32e81d5e8a3e948a37/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Yeoreumnal"
+  },
+  {
    "rank": 97,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "36192745",
-   "title": "첫사랑은 기준이 되는 걸 너는 알까",
-   "artist": "알레프 (ALEPH)",
-   "album": "첫사랑은 기준이 되는 걸 너는 알까",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/83/952/11183952_20230222113641_500.jpg?e2afc5063f580d980d00d45d497fad2c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "I can't get over you"
-  },
-  {
-   "rank": 98,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "601818483",
-   "title": "Find You",
-   "artist": "볼빨간사춘기",
-   "album": "Find You",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/41/450/13341450_20260421152754_500.jpg?36e4b08d5087f6500388d53bacb16912/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 99,
-   "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 2
    },
    "songNumber": "32061974",
    "title": "물 만난 물고기",
@@ -1239,10 +1249,32 @@
    "secondTitle": "Fish In the Water"
   },
   {
-   "rank": 100,
+   "rank": 98,
    "movement": {
     "type": "down",
     "by": 4
+   },
+   "songNumber": "601719418",
+   "title": "Tent",
+   "artist": "AKMU (악뮤)",
+   "album": "개화",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/133/12/398/13312398_20260406142544_500.jpg?f30cb025baa0cc9d840d16c30d53259f/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 99,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "30611679",
+   "title": "pet",
+   "artist": "10CM",
+   "album": "4.0",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/93/077/10093077_500.jpg?fcb28b71418e5c405c72ccfcaacc6fe8/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 100,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "30147453",
    "title": "IF YOU",

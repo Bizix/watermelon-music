@@ -1,14 +1,13 @@
 {
  "version": 1,
  "genre": "GN2400",
- "chartDate": "2026-12-31",
- "fetchedAt": "2027-01-01T13:37:45.417Z",
+ "chartDate": "2027-01-01",
+ "fetchedAt": "2027-01-02T12:10:22.446Z",
  "songs": [
   {
    "rank": 1,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "602583751",
    "title": "사랑곶",
@@ -20,8 +19,7 @@
   {
    "rank": 2,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "5718122",
    "title": "아름다운 나라",
@@ -33,19 +31,8 @@
   {
    "rank": 3,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "603933647",
-   "title": "바람으로 곁에 있을께",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Barameuro gyeote isseulkke"
-  },
-  {
-   "rank": 4,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "34035920",
    "title": "홀로 아리랑",
@@ -53,6 +40,18 @@
    "album": "소리꽃 3장",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/30/262/10730262_20211001154208_500.jpg?5fe7ee6e0cfa667e5c68b0cb33454c4e/melon/resize/120/quality/80/optimize",
    "secondTitle": "Holo arirang"
+  },
+  {
+   "rank": 4,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "33080277",
+   "title": "아름다운 나라 (Beautiful Country)",
+   "artist": "하윤주",
+   "album": "로또싱어 8회",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/22/099/10522099_20201120171403_500.jpg?68e90657a98ffaa18e95776b0226da15/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 5,
@@ -69,13 +68,15 @@
   {
    "rank": 6,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 3
    },
-   "songNumber": "33080277",
-   "title": "아름다운 나라 (Beautiful Country)",
-   "artist": "하윤주",
-   "album": "로또싱어 8회",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/22/099/10522099_20201120171403_500.jpg?68e90657a98ffaa18e95776b0226da15/melon/resize/120/quality/80/optimize"
+   "songNumber": "603933647",
+   "title": "바람으로 곁에 있을께",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Barameuro gyeote isseulkke"
   },
   {
    "rank": 7,
@@ -92,8 +93,7 @@
   {
    "rank": 8,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "600666347",
    "title": "영물이다",
@@ -105,8 +105,7 @@
   {
    "rank": 9,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "604277600",
    "title": "조선힙합 별처럼",
@@ -121,19 +120,6 @@
     "type": "up",
     "by": 1
    },
-   "songNumber": "37885277",
-   "title": "월야(月夜)",
-   "artist": "이오몽",
-   "album": "월야(月夜)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/64/797/11564797_20240812112353_500.jpg?373d726b80fb599432740ce78a4cd61d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Wollya"
-  },
-  {
-   "rank": 11,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
    "songNumber": "31186298",
    "title": "작야 (昨夜)",
    "artist": "조선블루스",
@@ -142,10 +128,10 @@
    "secondTitle": "Last Night"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 1
    },
    "songNumber": "33901194",
    "title": "장산범 (Feat. 빈 엔터테인먼트)",
@@ -155,33 +141,20 @@
    "secondTitle": "Copycat"
   },
   {
-   "rank": 13,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "2359780",
-   "title": "봄날은 간다",
-   "artist": "장사익",
-   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bomnareun ganda"
-  },
-  {
-   "rank": 14,
+   "rank": 12,
    "movement": {
     "type": "down",
     "by": 2
    },
-   "songNumber": "34200440",
-   "title": "사랑가",
-   "artist": "서도밴드 (sEODo BAND)",
-   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.6",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/61/571/10761571_20211102191908_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sarangga"
+   "songNumber": "37885277",
+   "title": "월야(月夜)",
+   "artist": "이오몽",
+   "album": "월야(月夜)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/64/797/11564797_20240812112353_500.jpg?373d726b80fb599432740ce78a4cd61d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Wollya"
   },
   {
-   "rank": 15,
+   "rank": 13,
    "movement": {
     "type": "up",
     "by": 2
@@ -194,23 +167,62 @@
    "secondTitle": "Copycat"
   },
   {
+   "rank": 14,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "2359780",
+   "title": "봄날은 간다",
+   "artist": "장사익",
+   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bomnareun ganda"
+  },
+  {
+   "rank": 15,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "34200440",
+   "title": "사랑가",
+   "artist": "서도밴드 (sEODo BAND)",
+   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.6",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/61/571/10761571_20211102191908_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sarangga"
+  },
+  {
    "rank": 16,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 6
    },
-   "songNumber": "1797671",
-   "title": "찔레꽃",
-   "artist": "장사익",
-   "album": "하늘 가는길",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/66/930/366930_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jjillekkot"
+   "songNumber": "604263079",
+   "title": "꽃은 피었다 저절로 지고",
+   "artist": "이로(E-Ro)",
+   "album": "Bloom, Wither, and Bloom Again: Us",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/539/15359539_20261210155151_500.jpg?6aa4bcc75d0df6dd6861e70811919323/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Kkocheun pieotda jeojeollo jigo"
   },
   {
    "rank": 17,
    "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "1199208",
+   "title": "캐논변주곡 All For One",
+   "artist": "숙명 가야금 연주단",
+   "album": "숙명가야금연주단 베스트컬렉션 2006 For You",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/18/607/318607_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Kaenonbyeonjugok All For One"
+  },
+  {
+   "rank": 18,
+   "movement": {
     "type": "down",
-    "by": 4
+    "by": 1
    },
    "songNumber": "8175949",
    "title": "쑥대머리",
@@ -220,23 +232,9 @@
    "secondTitle": "Ssukdaemeori"
   },
   {
-   "rank": 18,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "604360139",
-   "title": "사랑의 찬가+아리랑",
-   "artist": "바다 (BADA)",
-   "album": "송캠프 바다 건너 아리랑 OST : Song Camp Arirang beyond Borders OST",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/157/51/111/15751111_20261217161940_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Sarangui changa+arirang"
-  },
-  {
    "rank": 19,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "38857321",
    "title": "가리랑",
@@ -249,14 +247,14 @@
    "rank": 20,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 4
    },
-   "songNumber": "1199208",
-   "title": "캐논변주곡 All For One",
-   "artist": "숙명 가야금 연주단",
-   "album": "숙명가야금연주단 베스트컬렉션 2006 For You",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/18/607/318607_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kaenonbyeonjugok All For One"
+   "songNumber": "1797671",
+   "title": "찔레꽃",
+   "artist": "장사익",
+   "album": "하늘 가는길",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/66/930/366930_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jjillekkot"
   },
   {
    "rank": 21,
@@ -273,21 +271,20 @@
   {
    "rank": 22,
    "movement": {
-    "type": "up",
-    "by": 10
+    "type": "down",
+    "by": 4
    },
-   "songNumber": "604263079",
-   "title": "꽃은 피었다 저절로 지고",
-   "artist": "이로(E-Ro)",
-   "album": "Bloom, Wither, and Bloom Again: Us",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/539/15359539_20261210155151_500.jpg?6aa4bcc75d0df6dd6861e70811919323/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kkocheun pieotda jeojeollo jigo"
+   "songNumber": "604360139",
+   "title": "사랑의 찬가+아리랑",
+   "artist": "바다 (BADA)",
+   "album": "송캠프 바다 건너 아리랑 OST : Song Camp Arirang beyond Borders OST",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/157/51/111/15751111_20261217161940_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Sarangui changa+arirang"
   },
   {
    "rank": 23,
    "movement": {
-    "type": "up",
-    "by": 7
+    "type": "same"
    },
    "songNumber": "4033570",
    "title": "큰 애기 놀아난다 (Big Baby Frolics)",
@@ -298,33 +295,8 @@
   {
    "rank": 24,
    "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "604375555",
-   "title": "제비가 (Live)",
-   "artist": "이희문, 고물",
-   "album": "SIX SENSES (Live 2025)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/214/15813214_20261218165827_500.jpg?B2bK0OYAw3tiGFzWOBtpgA==/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Jebiga"
-  },
-  {
-   "rank": 25,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "37550571",
-   "title": "초담(鷦談)",
-   "artist": "이오몽",
-   "album": "초담(鷦談)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/94/086/11494086_20240521111253_500.jpg?0dbec56061a6afc151d7d570e811c023/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Chodam"
-  },
-  {
-   "rank": 26,
-   "movement": {
     "type": "up",
-    "by": 8
+    "by": 2
    },
    "songNumber": "5718112",
    "title": "진도 아리랑",
@@ -334,61 +306,10 @@
    "secondTitle": "Jindo arirang"
   },
   {
-   "rank": 27,
+   "rank": 25,
    "movement": {
     "type": "up",
-    "by": 4
-   },
-   "songNumber": "5718104",
-   "title": "배 띄워라",
-   "artist": "송소희",
-   "album": "송소희 얼쑤 아름다운 樂 콘서트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bae ttuiwora"
-  },
-  {
-   "rank": 28,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "8154313",
-   "title": "이별가 (Feat. 김준수)",
-   "artist": "두번째달",
-   "album": "판소리 춘향가",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/80/833/2680833_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ibyeolga"
-  },
-  {
-   "rank": 29,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "34253426",
-   "title": "거문장난감",
-   "artist": "박다울",
-   "album": "거문장난감",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/74/349/10774349_20211111190208_500.jpg?708c29863069422869ba123d7a4a7367/melon/resize/120/quality/80/optimize",
-   "secondTitle": "GeomunToy"
-  },
-  {
-   "rank": 30,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "34256092",
-   "title": "사랑가",
-   "artist": "양지은, 홍지윤, 김다현, 김태연",
-   "album": "소리꽃",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/75/107/10775107_20211112115745_500.jpg?c4152d40b34fef90a41c673982bab5fb/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sarangga"
-  },
-  {
-   "rank": 31,
-   "movement": {
-    "type": "down",
-    "by": 8
+    "by": 6
    },
    "songNumber": "34018095",
    "title": "뱃노래",
@@ -398,10 +319,36 @@
    "secondTitle": "Baennorae"
   },
   {
-   "rank": 32,
+   "rank": 26,
    "movement": {
     "type": "up",
-    "by": 28
+    "by": 1
+   },
+   "songNumber": "5718104",
+   "title": "배 띄워라",
+   "artist": "송소희",
+   "album": "송소희 얼쑤 아름다운 樂 콘서트",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bae ttuiwora"
+  },
+  {
+   "rank": 27,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "37550571",
+   "title": "초담(鷦談)",
+   "artist": "이오몽",
+   "album": "초담(鷦談)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/94/086/11494086_20240521111253_500.jpg?0dbec56061a6afc151d7d570e811c023/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Chodam"
+  },
+  {
+   "rank": 28,
+   "movement": {
+    "type": "up",
+    "by": 4
    },
    "songNumber": "604263075",
    "title": "사랑곶",
@@ -411,10 +358,10 @@
    "secondTitle": "Saranggot"
   },
   {
-   "rank": 33,
+   "rank": 29,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 4
    },
    "songNumber": "8280035",
    "title": "사랑,계절",
@@ -424,74 +371,10 @@
    "secondTitle": "Your Weather"
   },
   {
-   "rank": 34,
-   "movement": {
-    "type": "down",
-    "by": 10
-   },
-   "songNumber": "34381329",
-   "title": "매일 매일 기다려",
-   "artist": "서도밴드 (sEODo BAND)",
-   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.10",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/05/906/10805906_20211207192819_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Maeil maeil gidaryeo"
-  },
-  {
-   "rank": 35,
+   "rank": 30,
    "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "36103135",
-   "title": "엄마",
-   "artist": "김다현",
-   "album": "열다섯",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/64/503/11164503_20230202111339_500.jpg?44f150f52e807a73525d45765f60bdd6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eomma"
-  },
-  {
-   "rank": 36,
-   "movement": {
-    "type": "up",
-    "by": 13
-   },
-   "songNumber": "36006030",
-   "title": "풍년 Pungyeon (Gayageum Remix & Remastered)",
-   "artist": "국립국악원(National Gugak Center)",
-   "album": "풍년 Pungyeon (Gayageum Remix & Remastered)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/40/503/11140503_20230105155103_500.jpg?b12357dd2f01c9f754b895ed46db491f/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Pungyeon"
-  },
-  {
-   "rank": 37,
-   "movement": {
-    "type": "up",
-    "by": 6
-   },
-   "songNumber": "36480340",
-   "title": "Infodemics (with 이일우 from 잠비나이)",
-   "artist": "송소희",
-   "album": "Infodemics",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/52/281/11252281_20230526110710_500.jpg?bb7d413379b220269e904c95be011597/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 38,
-   "movement": {
-    "type": "up",
-    "by": 28
-   },
-   "songNumber": "5718116",
-   "title": "태평가",
-   "artist": "송소희",
-   "album": "송소희 얼쑤 아름다운 樂 콘서트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Taepyeongga"
-  },
-  {
-   "rank": 39,
-   "movement": {
-    "type": "up",
-    "by": 3
+    "by": 9
    },
    "songNumber": "34191994",
    "title": "너영나영",
@@ -501,127 +384,36 @@
    "secondTitle": "You and I"
   },
   {
-   "rank": 40,
+   "rank": 31,
    "movement": {
-    "type": "up",
-    "by": 29
+    "type": "down",
+    "by": 1
    },
-   "songNumber": "602583752",
-   "title": "놀고가세",
-   "artist": "이로(E-Ro)",
-   "album": "사랑곶",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/139/64/801/13964801_20260723103936_500.jpg?6a6aaadedea49dd1c2f0ab6450cb2a1e/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nolgogase"
+   "songNumber": "34256092",
+   "title": "사랑가",
+   "artist": "양지은, 홍지윤, 김다현, 김태연",
+   "album": "소리꽃",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/75/107/10775107_20211112115745_500.jpg?c4152d40b34fef90a41c673982bab5fb/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sarangga"
   },
   {
-   "rank": 41,
-   "movement": {
-    "type": "up",
-    "by": 21
-   },
-   "songNumber": "603933655",
-   "title": "끝내",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kkeunnae"
-  },
-  {
-   "rank": 42,
+   "rank": 32,
    "movement": {
     "type": "down",
     "by": 3
    },
-   "songNumber": "34277498",
-   "title": "희망의 아리랑",
-   "artist": "서도밴드 (sEODo BAND), 이윤아",
-   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.7",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/79/908/10779908_20211116180527_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Huimangui arirang"
+   "songNumber": "34253426",
+   "title": "거문장난감",
+   "artist": "박다울",
+   "album": "거문장난감",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/74/349/10774349_20211111190208_500.jpg?708c29863069422869ba123d7a4a7367/melon/resize/120/quality/80/optimize",
+   "secondTitle": "GeomunToy"
   },
   {
-   "rank": 43,
+   "rank": 33,
    "movement": {
     "type": "up",
-    "by": 39
-   },
-   "songNumber": "603933654",
-   "title": "꽃잠",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kkotjam"
-  },
-  {
-   "rank": 44,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "3151326",
-   "title": "창부타령",
-   "artist": "김영임",
-   "album": "민요, 회심곡",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/011/79/757/1179757_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Changbutaryeong"
-  },
-  {
-   "rank": 45,
-   "movement": {
-    "type": "down",
-    "by": 10
-   },
-   "songNumber": "36243146",
-   "title": "홍연",
-   "artist": "서도밴드 (sEODo BAND)",
-   "album": "[웹툰싱어] 홍연 (내일 x 서도밴드)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/95/147/11195147_20230303135851_500.jpg?de9425c706c48cf128c7795e55369577/melon/resize/120/quality/80/optimize",
-   "secondTitle": "The Red Knot"
-  },
-  {
-   "rank": 46,
-   "movement": {
-    "type": "down",
-    "by": 19
-   },
-   "songNumber": "2359779",
-   "title": "님은 먼 곳에",
-   "artist": "장사익",
-   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nimeun meon gose"
-  },
-  {
-   "rank": 47,
-   "movement": {
-    "type": "down",
-    "by": 10
-   },
-   "songNumber": "603933649",
-   "title": "울어도 되는 날",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Ureodo doeneun nal"
-  },
-  {
-   "rank": 48,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "32442872",
-   "title": "이룰수없는",
-   "artist": "고영열",
-   "album": "이룰수없는",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/99/893/10399893_20200306163004_500.jpg?a99f55f5ce8de0c3f2ccd96f8ddf628a/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Couldn't Love"
-  },
-  {
-   "rank": 49,
-   "movement": {
-    "type": "down",
-    "by": 21
+    "by": 16
    },
    "songNumber": "34046623",
    "title": "나가거든",
@@ -631,10 +423,113 @@
    "secondTitle": "IF I LEAVE"
   },
   {
-   "rank": 50,
+   "rank": 34,
    "movement": {
     "type": "up",
+    "by": 6
+   },
+   "songNumber": "602583752",
+   "title": "놀고가세",
+   "artist": "이로(E-Ro)",
+   "album": "사랑곶",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/139/64/801/13964801_20260723103936_500.jpg?6a6aaadedea49dd1c2f0ab6450cb2a1e/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nolgogase"
+  },
+  {
+   "rank": 35,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "604375555",
+   "title": "제비가 (Live)",
+   "artist": "이희문, 고물",
+   "album": "SIX SENSES (Live 2025)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/214/15813214_20261218165827_500.jpg?B2bK0OYAw3tiGFzWOBtpgA==/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Jebiga"
+  },
+  {
+   "rank": 36,
+   "movement": {
+    "type": "up",
+    "by": 17
+   },
+   "songNumber": "1075133",
+   "title": "Let It Be",
+   "artist": "숙명 가야금 연주단",
+   "album": "Let It Be",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/11/846/311846_20260326174532_500.jpg?96b599f6ea180904d83477224bcbcbbf/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 37,
+   "movement": {
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "3151326",
+   "title": "창부타령",
+   "artist": "김영임",
+   "album": "민요, 회심곡",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/011/79/757/1179757_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Changbutaryeong"
+  },
+  {
+   "rank": 38,
+   "movement": {
+    "type": "up",
+    "by": 8
+   },
+   "songNumber": "2359779",
+   "title": "님은 먼 곳에",
+   "artist": "장사익",
+   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nimeun meon gose"
+  },
+  {
+   "rank": 39,
+   "movement": {
+    "type": "down",
     "by": 5
+   },
+   "songNumber": "34381329",
+   "title": "매일 매일 기다려",
+   "artist": "서도밴드 (sEODo BAND)",
+   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.10",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/05/906/10805906_20211207192819_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Maeil maeil gidaryeo"
+  },
+  {
+   "rank": 40,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "5718116",
+   "title": "태평가",
+   "artist": "송소희",
+   "album": "송소희 얼쑤 아름다운 樂 콘서트",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Taepyeongga"
+  },
+  {
+   "rank": 41,
+   "movement": {
+    "type": "up",
+    "by": 6
+   },
+   "songNumber": "603933649",
+   "title": "울어도 되는 날",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ureodo doeneun nal"
+  },
+  {
+   "rank": 42,
+   "movement": {
+    "type": "up",
+    "by": 8
    },
    "songNumber": "603933650",
    "title": "당신에게 닿기까지",
@@ -644,20 +539,111 @@
    "secondTitle": "Dangsinege dakikkaji"
   },
   {
-   "rank": 51,
+   "rank": 43,
    "movement": {
     "type": "up",
-    "by": 7
+    "by": 22
    },
-   "songNumber": "603933653",
-   "title": "그날부터 이상해",
+   "songNumber": "31426124",
+   "title": "월량대표아적심 (月亮代表我的心) (첨밀밀 OST)",
+   "artist": "Various Artists",
+   "album": "잔잔한 감동을 더해주는 해금 & 가야금",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/22/654/10222654_500.jpg?a32cd27ec51d0395103ff42b59279c3c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Wollyangdaepyoajeoksim"
+  },
+  {
+   "rank": 44,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "32442872",
+   "title": "이룰수없는",
+   "artist": "고영열",
+   "album": "이룰수없는",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/99/893/10399893_20200306163004_500.jpg?a99f55f5ce8de0c3f2ccd96f8ddf628a/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Couldn't Love"
+  },
+  {
+   "rank": 45,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "36006030",
+   "title": "풍년 Pungyeon (Gayageum Remix & Remastered)",
+   "artist": "국립국악원(National Gugak Center)",
+   "album": "풍년 Pungyeon (Gayageum Remix & Remastered)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/40/503/11140503_20230105155103_500.jpg?b12357dd2f01c9f754b895ed46db491f/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Pungyeon"
+  },
+  {
+   "rank": 46,
+   "movement": {
+    "type": "up",
+    "by": 10
+   },
+   "songNumber": "603933648",
+   "title": "연실",
    "artist": "sisovibe",
    "album": "조선힙합 트랙1",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Geunalbuteo isanghae"
+   "secondTitle": "Yeonsil"
   },
   {
-   "rank": 52,
+   "rank": 47,
+   "movement": {
+    "type": "up",
+    "by": 15
+   },
+   "songNumber": "33723546",
+   "title": "얼씨구야 (지하철 환승음악)",
+   "artist": "김백찬",
+   "album": "얼씨구야",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/61/259/10661259_20210723162349_500.jpg?b6ab53fbe51bad877e96f77946b1fa62/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Eolssiguya"
+  },
+  {
+   "rank": 48,
+   "movement": {
+    "type": "down",
+    "by": 7
+   },
+   "songNumber": "603933655",
+   "title": "끝내",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Kkeunnae"
+  },
+  {
+   "rank": 49,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "36243146",
+   "title": "홍연",
+   "artist": "서도밴드 (sEODo BAND)",
+   "album": "[웹툰싱어] 홍연 (내일 x 서도밴드)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/95/147/11195147_20230303135851_500.jpg?de9425c706c48cf128c7795e55369577/melon/resize/120/quality/80/optimize",
+   "secondTitle": "The Red Knot"
+  },
+  {
+   "rank": 50,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "34277498",
+   "title": "희망의 아리랑",
+   "artist": "서도밴드 (sEODo BAND), 이윤아",
+   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.7",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/79/908/10779908_20211116180527_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Huimangui arirang"
+  },
+  {
+   "rank": 51,
    "movement": {
     "type": "up",
     "by": 1
@@ -670,74 +656,36 @@
    "secondTitle": "Bibaldi sagye jung 'gyeoul 2akjang'"
   },
   {
+   "rank": 52,
+   "movement": {
+    "type": "down",
+    "by": 17
+   },
+   "songNumber": "36103135",
+   "title": "엄마",
+   "artist": "김다현",
+   "album": "열다섯",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/64/503/11164503_20230202111339_500.jpg?44f150f52e807a73525d45765f60bdd6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Eomma"
+  },
+  {
    "rank": 53,
    "movement": {
     "type": "down",
-    "by": 7
+    "by": 25
    },
-   "songNumber": "1075133",
-   "title": "Let It Be",
-   "artist": "숙명 가야금 연주단",
-   "album": "Let It Be",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/11/846/311846_20260326174532_500.jpg?96b599f6ea180904d83477224bcbcbbf/melon/resize/120/quality/80/optimize"
+   "songNumber": "8154313",
+   "title": "이별가 (Feat. 김준수)",
+   "artist": "두번째달",
+   "album": "판소리 춘향가",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/80/833/2680833_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ibyeolga"
   },
   {
    "rank": 54,
    "movement": {
     "type": "up",
-    "by": 19
-   },
-   "songNumber": "5718108",
-   "title": "군밤타령",
-   "artist": "송소희",
-   "album": "송소희 얼쑤 아름다운 樂 콘서트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gunbamtaryeong"
-  },
-  {
-   "rank": 55,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "34445920",
-   "title": "바다",
-   "artist": "서도밴드 (sEODo BAND)",
-   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.12",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/20/186/10820186_20211221160612_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "A Sea of Us"
-  },
-  {
-   "rank": 56,
-   "movement": {
-    "type": "down",
-    "by": 11
-   },
-   "songNumber": "603933648",
-   "title": "연실",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Yeonsil"
-  },
-  {
-   "rank": 57,
-   "movement": {
-    "type": "up",
-    "by": 38
-   },
-   "songNumber": "35866673",
-   "title": "구름곶 여행",
-   "artist": "송소희",
-   "album": "구름곶 여행 : Journey to Utopia",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/10/340/11110340_20221125005600_500.jpg?5cf7069bd1ac7beb751325663ff9477d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Journey to Utopia"
-  },
-  {
-   "rank": 58,
-   "movement": {
-    "type": "down",
-    "by": 11
+    "by": 4
    },
    "songNumber": "603933651",
    "title": "혹시 너도 나처럼",
@@ -747,72 +695,20 @@
    "secondTitle": "Hoksi neodo nacheoreom"
   },
   {
-   "rank": 59,
+   "rank": 55,
    "movement": {
     "type": "down",
-    "by": 11
+    "by": 12
    },
-   "songNumber": "604030171",
-   "title": "무",
-   "artist": "박다울",
-   "album": "무",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/85/804/15185804_20261120111440_500.jpg?YUV444/melon/resize/120",
-   "secondTitle": "Chum-Mu"
-  },
-  {
-   "rank": 60,
-   "movement": {
-    "type": "down",
-    "by": 16
-   },
-   "songNumber": "603161864",
-   "title": "풍년가",
-   "artist": "김준수",
-   "album": "출도",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/71/088/14571088_20260921111318_500.jpg?38e3c9741b37001002f73a074e93030d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Song of Abundant Harvest"
-  },
-  {
-   "rank": 61,
-   "movement": {
-    "type": "up",
-    "by": 9
-   },
-   "songNumber": "603933652",
-   "title": "손끝이 닿던 날",
+   "songNumber": "603933654",
+   "title": "꽃잠",
    "artist": "sisovibe",
    "album": "조선힙합 트랙1",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Sonkkeuchi dateon nal"
+   "secondTitle": "Kkotjam"
   },
   {
-   "rank": 62,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "33723546",
-   "title": "얼씨구야 (지하철 환승음악)",
-   "artist": "김백찬",
-   "album": "얼씨구야",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/61/259/10661259_20210723162349_500.jpg?b6ab53fbe51bad877e96f77946b1fa62/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eolssiguya"
-  },
-  {
-   "rank": 63,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "3151327",
-   "title": "태평가",
-   "artist": "김영임",
-   "album": "민요, 회심곡",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/011/79/757/1179757_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Taepyeongga"
-  },
-  {
-   "rank": 64,
+   "rank": 56,
    "movement": {
     "type": "up",
     "by": 8
@@ -825,173 +721,36 @@
    "secondTitle": "Millyang arirang"
   },
   {
-   "rank": 65,
-   "movement": {
-    "type": "down",
-    "by": 24
-   },
-   "songNumber": "31426124",
-   "title": "월량대표아적심 (月亮代表我的心) (첨밀밀 OST)",
-   "artist": "Various Artists",
-   "album": "잔잔한 감동을 더해주는 해금 & 가야금",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/22/654/10222654_500.jpg?a32cd27ec51d0395103ff42b59279c3c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Wollyangdaepyoajeoksim"
-  },
-  {
-   "rank": 66,
-   "movement": {
-    "type": "down",
-    "by": 12
-   },
-   "songNumber": "603022793",
-   "title": "흥 Flow Cypher",
-   "artist": "조선화류인생",
-   "album": "흥 Flow Cypher",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/26/962/14526962_20260907150148_500.jpg?1ed835d7a3d232390c953af7ad796f59/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Heung Flow Cypher"
-  },
-  {
-   "rank": 67,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "603933656",
-   "title": "낙화무언",
-   "artist": "sisovibe",
-   "album": "조선힙합 트랙1",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nakwamueon"
-  },
-  {
-   "rank": 68,
-   "movement": {
-    "type": "down",
-    "by": 7
-   },
-   "songNumber": "603573275",
-   "title": "이어도, 사나",
-   "artist": "조선블루스",
-   "album": "지평",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/150/03/511/15003511_20261020111249_500.jpg?846fbd699be7ffe0fc5d378cb4b91d29/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Soombi"
-  },
-  {
-   "rank": 69,
-   "movement": {
-    "type": "down",
-    "by": 17
-   },
-   "songNumber": "604084808",
-   "title": "TA",
-   "artist": "악단광칠",
-   "album": "착신 着神",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/953/15204953_20261125140736_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 70,
-   "movement": {
-    "type": "up",
-    "by": 16
-   },
-   "songNumber": "2214352",
-   "title": "난감하네",
-   "artist": "프로젝트 락",
-   "album": "Beautiful Days",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/005/99/252/599252_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Nangamhane"
-  },
-  {
-   "rank": 71,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "30962930",
-   "title": "매화타령",
-   "artist": "송소희, 두번째달",
-   "album": "모던민요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/49/547/10149547_500.jpg?fd2a28e167293697cf5dd6f879ee7430/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Maehwataryeong"
-  },
-  {
-   "rank": 72,
-   "movement": {
-    "type": "up",
-    "by": 5
-   },
-   "songNumber": "34256084",
-   "title": "아름다운 나라",
-   "artist": "양지은",
-   "album": "소리꽃",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/75/107/10775107_20211112115745_500.jpg?c4152d40b34fef90a41c673982bab5fb/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Fly To The Sky"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "up",
-    "by": 17
-   },
-   "songNumber": "978754",
-   "title": "첨밀밀",
-   "artist": "숙명 가야금 연주단",
-   "album": "오리엔탈 무드 오브 가야금",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/08/679/308679_20260326175801_500.jpg?8b296e37087224923ec1b62dc9ddceb0/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Cheommilmil"
-  },
-  {
-   "rank": 74,
+   "rank": 57,
    "movement": {
     "type": "down",
     "by": 3
    },
-   "songNumber": "2359783",
-   "title": "봄비",
-   "artist": "장사익",
-   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bombi"
-  },
-  {
-   "rank": 75,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "603325385",
-   "title": "독도 아리랑 (Anthem Ver.M)",
-   "artist": "독도 코리아",
-   "album": "독도 코리아 음악 프로젝트 Vol.9 (독도 아리랑 Anthem Ver.M)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/146/24/524/14624524_20261006160950_500.jpg?01720de5c4fed45baa88a72b270a209b/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 76,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "5718120",
-   "title": "뱃노래",
+   "songNumber": "5718108",
+   "title": "군밤타령",
    "artist": "송소희",
    "album": "송소희 얼쑤 아름다운 樂 콘서트",
    "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Baennorae"
+   "secondTitle": "Gunbamtaryeong"
   },
   {
-   "rank": 77,
+   "rank": 58,
    "movement": {
     "type": "up",
-    "by": 7
+    "by": 3
    },
-   "songNumber": "179791",
-   "title": "홀로 아리랑",
-   "artist": "김영임",
-   "album": "‘96 김영임의 한(恨)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/266/8266_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Arirang Alone"
+   "songNumber": "603933652",
+   "title": "손끝이 닿던 날",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sonkkeuchi dateon nal"
   },
   {
-   "rank": 78,
+   "rank": 59,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 19
    },
    "songNumber": "30962933",
    "title": "정선아리랑",
@@ -1001,60 +760,35 @@
    "secondTitle": "Jeongseonarirang"
   },
   {
-   "rank": 79,
+   "rank": 60,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 23
    },
-   "songNumber": "32253543",
-   "title": "밀양아리랑(雪花)",
+   "songNumber": "36480340",
+   "title": "Infodemics (with 이일우 from 잠비나이)",
    "artist": "송소희",
-   "album": "밀양아리랑 (雪花)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/64/412/10364412_20191213110431_500.jpg?528f5e5c0e35d6e56fb668e132875d1c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Millyangarirang"
+   "album": "Infodemics",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/52/281/11252281_20230526110710_500.jpg?bb7d413379b220269e904c95be011597/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 80,
+   "rank": 61,
    "movement": {
-    "type": "down",
-    "by": 5
+    "type": "up",
+    "by": 6
    },
-   "songNumber": "621287",
-   "title": "가야금 삼중주를 위한 '파헬벨의 캐논'",
-   "artist": "새울 가야금 삼중주단",
-   "album": "서울 새울 가야금 삼중주단 (국악(國樂) 제15집)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/40/052/40052_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gayageum samjungjureul wihan 'pahelberui kaenon'"
+   "songNumber": "603933656",
+   "title": "낙화무언",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nakwamueon"
   },
   {
-   "rank": 81,
+   "rank": 62,
    "movement": {
-    "type": "down",
-    "by": 31
-   },
-   "songNumber": "603161862",
-   "title": "침묵의 곡",
-   "artist": "김준수",
-   "album": "출도",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/71/088/14571088_20260921111318_500.jpg?38e3c9741b37001002f73a074e93030d/melon/resize/120/quality/80/optimize",
-   "secondTitle": "song of silence"
-  },
-  {
-   "rank": 82,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "31426151",
-   "title": "時を越えて / 시간을 넘어서 (지금, 만나러 갑니다 OST)",
-   "artist": "Various Artists",
-   "album": "잔잔한 감동을 더해주는 해금 & 가야금",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/22/654/10222654_500.jpg?a32cd27ec51d0395103ff42b59279c3c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "時を越えて / siganeul neomeoseo"
-  },
-  {
-   "rank": 83,
-   "movement": {
-    "type": "down",
-    "by": 19
+    "type": "up",
+    "by": 21
    },
    "songNumber": "34347798",
    "title": "살아야지",
@@ -1064,119 +798,23 @@
    "secondTitle": "Sarayaji"
   },
   {
-   "rank": 84,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "34277499",
-   "title": "어느 60대 노부부 이야기",
-   "artist": "이상, 고영열",
-   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.7",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/79/908/10779908_20211116180527_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eoneu 60dae nobubu iyagi"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "89539",
-   "title": "댄서의 순정",
-   "artist": "장사익",
-   "album": "허허바다",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/06/898/6898_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Daenseoui sunjeong"
-  },
-  {
-   "rank": 86,
+   "rank": 63,
    "movement": {
     "type": "up",
-    "by": 6
+    "by": 7
    },
-   "songNumber": "31426156",
-   "title": "Le Festin (라따뚜이 OST)",
-   "artist": "Various Artists",
-   "album": "잔잔한 감동을 더해주는 해금 & 가야금",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/22/654/10222654_500.jpg?a32cd27ec51d0395103ff42b59279c3c/melon/resize/120/quality/80/optimize"
+   "songNumber": "2214352",
+   "title": "난감하네",
+   "artist": "프로젝트 락",
+   "album": "Beautiful Days",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/005/99/252/599252_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nangamhane"
   },
   {
-   "rank": 87,
+   "rank": 64,
    "movement": {
-    "type": "new"
-   },
-   "songNumber": "603231358",
-   "title": "갈까보다",
-   "artist": "이로(E-Ro)",
-   "album": "갈까보다",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/93/624/14593624_20260928121234_500.jpg?d01af3c2316c41f0771361525e29b248/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Galkkaboda"
-  },
-  {
-   "rank": 88,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "5718106",
-   "title": "창부타령",
-   "artist": "송소희",
-   "album": "송소희 얼쑤 아름다운 樂 콘서트",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/21/349/2321349_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Changbutaryeong"
-  },
-  {
-   "rank": 89,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "5654952",
-   "title": "쇼스타코비치 재즈 왈츠 2번:Jazz Suite No.2 'Waltz' (Live Ver.)",
-   "artist": "케이페라 린 (K-pera Lin)",
-   "album": "국악과 오케스트라의 어울림",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/023/12/892/2312892_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Syoseutakobichi jaejeu walcheu 2beon:Jazz Suite No.2 'Waltz'"
-  },
-  {
-   "rank": 90,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "30962931",
-   "title": "군밤타령",
-   "artist": "송소희, 두번째달",
-   "album": "모던민요",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/49/547/10149547_500.jpg?fd2a28e167293697cf5dd6f879ee7430/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Gunbamtaryeong"
-  },
-  {
-   "rank": 91,
-   "movement": {
-    "type": "down",
-    "by": 4
-   },
-   "songNumber": "31551551",
-   "title": "꽃길 (Brightlight) (Album ver.)",
-   "artist": "가야금 앙상블 셋 (SET)",
-   "album": "백일홍(100days of Red)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/41/399/10241399_500.jpg?d5486620ffb80a5f0f0d2617058cd339/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 92,
-   "movement": {
-    "type": "down",
-    "by": 9
-   },
-   "songNumber": "33978777",
-   "title": "타령 모음곡",
-   "artist": "양지은, 홍지윤, 김다현, 김태연",
-   "album": "소리꽃 1장",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/16/458/10716458_20210917133731_500.jpg?034726efc89ced8854fb171247fbb5a5/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Medley: Folk Song"
-  },
-  {
-   "rank": 93,
-   "movement": {
-    "type": "down",
-    "by": 19
+    "type": "up",
+    "by": 29
    },
    "songNumber": "602941028",
    "title": "고독의 괴물 (Feat.박범)",
@@ -1186,69 +824,357 @@
    "secondTitle": "Creature of Solitude"
   },
   {
-   "rank": 94,
+   "rank": 65,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 1
    },
-   "songNumber": "2234180",
-   "title": "섬집아기",
-   "artist": "이생강, 김광석",
-   "album": "화음",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/006/16/553/616553_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Seomjibagi"
+   "songNumber": "603022793",
+   "title": "흥 Flow Cypher",
+   "artist": "조선화류인생",
+   "album": "흥 Flow Cypher",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/26/962/14526962_20260907150148_500.jpg?1ed835d7a3d232390c953af7ad796f59/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Heung Flow Cypher"
   },
   {
-   "rank": 95,
+   "rank": 66,
    "movement": {
-    "type": "new"
+    "type": "up",
+    "by": 21
    },
-   "songNumber": "1199198",
-   "title": "Let It Be",
-   "artist": "숙명 가야금 연주단",
-   "album": "숙명가야금연주단 베스트컬렉션 2006 For You",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/18/607/318607_500.jpg/melon/resize/120/quality/80/optimize"
+   "songNumber": "603231358",
+   "title": "갈까보다",
+   "artist": "이로(E-Ro)",
+   "album": "갈까보다",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/93/624/14593624_20260928121234_500.jpg?d01af3c2316c41f0771361525e29b248/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Galkkaboda"
   },
   {
-   "rank": 96,
+   "rank": 67,
    "movement": {
-    "type": "new"
+    "type": "down",
+    "by": 16
    },
-   "songNumber": "2359782",
-   "title": "동백아가씨",
+   "songNumber": "603933653",
+   "title": "그날부터 이상해",
+   "artist": "sisovibe",
+   "album": "조선힙합 트랙1",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/58/718/15158718_20261113094504_500.jpg?7d6700f4a3055359664eded6b8f3d6e6/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Geunalbuteo isanghae"
+  },
+  {
+   "rank": 68,
+   "movement": {
+    "type": "down",
+    "by": 8
+   },
+   "songNumber": "603161864",
+   "title": "풍년가",
+   "artist": "김준수",
+   "album": "출도",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/71/088/14571088_20260921111318_500.jpg?38e3c9741b37001002f73a074e93030d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Song of Abundant Harvest"
+  },
+  {
+   "rank": 69,
+   "movement": {
+    "type": "up",
+    "by": 5
+   },
+   "songNumber": "2359783",
+   "title": "봄비",
    "artist": "장사익",
    "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Dongbaegagassi"
+   "secondTitle": "Bombi"
   },
   {
-   "rank": 97,
+   "rank": 70,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "3105361",
+   "title": "눈 먼 사랑 (흥타령) Blind Love",
+   "artist": "앙상블 시나위",
+   "album": "영혼을 위한 카덴자 (Cadenza for Soul)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/011/38/952/1138952_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nun meon sarang Blind Love"
+  },
+  {
+   "rank": 71,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "39176626",
+   "title": "이매망량",
+   "artist": "리온(Leeon)",
+   "album": "이매망량",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/62/347/11862347_20250620144543_500.jpg?cb9075dac2b35df59e7a4256c1596553/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Imaemangnyang"
+  },
+  {
+   "rank": 72,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 5
    },
-   "songNumber": "600034134",
-   "title": "십이지신 내려온다 (확장판)",
-   "artist": "JANGDAN",
-   "album": "십이지신 내려온다 (확장판)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/00/478/12100478_20250905144541_500.jpg?32a2dc54cd2fc4a3c60a8f1cdde82216/melon/resize/120/quality/80/optimize",
-   "secondTitle": "The Twelve Descend"
+   "songNumber": "179791",
+   "title": "홀로 아리랑",
+   "artist": "김영임",
+   "album": "‘96 김영임의 한(恨)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/266/8266_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Arirang Alone"
   },
   {
-   "rank": 98,
+   "rank": 73,
+   "movement": {
+    "type": "down",
+    "by": 10
+   },
+   "songNumber": "3151327",
+   "title": "태평가",
+   "artist": "김영임",
+   "album": "민요, 회심곡",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/011/79/757/1179757_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Taepyeongga"
+  },
+  {
+   "rank": 74,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "30962930",
+   "title": "매화타령",
+   "artist": "송소희, 두번째달",
+   "album": "모던민요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/49/547/10149547_500.jpg?fd2a28e167293697cf5dd6f879ee7430/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Maehwataryeong"
+  },
+  {
+   "rank": 75,
    "movement": {
     "type": "new"
    },
-   "songNumber": "8154322",
-   "title": "어사출두 (Feat. 김준수)",
-   "artist": "두번째달",
-   "album": "판소리 춘향가",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/026/80/833/2680833_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Eosachuldu"
+   "songNumber": "34136577",
+   "title": "둔갑",
+   "artist": "쏘망 (50mang)",
+   "album": "이야기 보따리",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/48/640/10748640_20211021150919_500.jpg?17e988450b18162849d98f3bb02be874/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Nail : in disguise"
   },
   {
-   "rank": 99,
+   "rank": 76,
    "movement": {
     "type": "new"
+   },
+   "songNumber": "37166146",
+   "title": "살리에리 (Feat.박범)",
+   "artist": "쏘망 (50mang)",
+   "album": "살리에리",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/08/508/11408508_20240130145155_500.jpg?201f9715cde7ee6748dff7dd90f3376e/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sallieri"
+  },
+  {
+   "rank": 77,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "33240871",
+   "title": "어둑시니 (Feat​.​ 시유&유니)",
+   "artist": "쏘망 (50mang)",
+   "album": "마희魔戲 : 요괴의 장난",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/54/598/10554598_20210127172414_500.jpg?e6f65b04104ee5590aeb1ada5efebf4e/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Eoduksini"
+  },
+  {
+   "rank": 78,
+   "movement": {
+    "type": "up",
+    "by": 13
+   },
+   "songNumber": "31551551",
+   "title": "꽃길 (Brightlight) (Album ver.)",
+   "artist": "가야금 앙상블 셋 (SET)",
+   "album": "백일홍(100days of Red)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/41/399/10241399_500.jpg?d5486620ffb80a5f0f0d2617058cd339/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 79,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "37166145",
+   "title": "살리에리 (Feat.시유)",
+   "artist": "쏘망 (50mang)",
+   "album": "살리에리",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/08/508/11408508_20240130145155_500.jpg?201f9715cde7ee6748dff7dd90f3376e/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Sallieri"
+  },
+  {
+   "rank": 80,
+   "movement": {
+    "type": "down",
+    "by": 11
+   },
+   "songNumber": "604084808",
+   "title": "TA",
+   "artist": "악단광칠",
+   "album": "착신 着神",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/953/15204953_20261125140736_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 81,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "1190919",
+   "title": "Happiness",
+   "artist": "이슬기",
+   "album": "가야금 연주자 이슬기 Vol.2 (In The Green Cafe)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/003/17/871/317871_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 82,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "604263077",
+   "title": "갈까보다",
+   "artist": "이로(E-Ro)",
+   "album": "Bloom, Wither, and Bloom Again: Us",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/539/15359539_20261210155151_500.jpg?6aa4bcc75d0df6dd6861e70811919323/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Galkkaboda"
+  },
+  {
+   "rank": 83,
+   "movement": {
+    "type": "down",
+    "by": 10
+   },
+   "songNumber": "978754",
+   "title": "첨밀밀",
+   "artist": "숙명 가야금 연주단",
+   "album": "오리엔탈 무드 오브 가야금",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/003/08/679/308679_20260326175801_500.jpg?8b296e37087224923ec1b62dc9ddceb0/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Cheommilmil"
+  },
+  {
+   "rank": 84,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "604246873",
+   "title": "겨울 이야기",
+   "artist": "쑤니",
+   "album": "너는 멍청이",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/264/15290264_20261209115646_500.jpg?d233be3bcf094702d07afc26d2751ba2/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gyeoul iyagi"
+  },
+  {
+   "rank": 85,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "313521",
+   "title": "성주풀이",
+   "artist": "김세레나",
+   "album": "김세레나 노래선물 2CD",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/22/961/22961_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Seongjupuri (The Shamanist Song for Worship)"
+  },
+  {
+   "rank": 86,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "30962935",
+   "title": "태평가",
+   "artist": "송소희, 두번째달",
+   "album": "모던민요",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/49/547/10149547_500.jpg?fd2a28e167293697cf5dd6f879ee7430/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Taepyeongga"
+  },
+  {
+   "rank": 87,
+   "movement": {
+    "type": "down",
+    "by": 30
+   },
+   "songNumber": "35866673",
+   "title": "구름곶 여행",
+   "artist": "송소희",
+   "album": "구름곶 여행 : Journey to Utopia",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/111/10/340/11110340_20221125005600_500.jpg?5cf7069bd1ac7beb751325663ff9477d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Journey to Utopia"
+  },
+  {
+   "rank": 88,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "38499358",
+   "title": "호가호위 (Feat.시유&유니)",
+   "artist": "쏘망 (50mang)",
+   "album": "호가호위",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/01/331/11701331_20250124105453_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Hogahowi"
+  },
+  {
+   "rank": 89,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "603974943",
+   "title": "기억해줘요",
+   "artist": "쑤니",
+   "album": "기억해줘요",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/70/547/15170547_20261117103505_500.jpg?bba45ababf016edbb220a02d8e79e8e5/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Gieokaejwoyo"
+  },
+  {
+   "rank": 90,
+   "movement": {
+    "type": "down",
+    "by": 9
+   },
+   "songNumber": "603161862",
+   "title": "침묵의 곡",
+   "artist": "김준수",
+   "album": "출도",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/145/71/088/14571088_20260921111318_500.jpg?38e3c9741b37001002f73a074e93030d/melon/resize/120/quality/80/optimize",
+   "secondTitle": "song of silence"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "down",
+    "by": 36
+   },
+   "songNumber": "34445920",
+   "title": "바다",
+   "artist": "서도밴드 (sEODo BAND)",
+   "album": "풍류대장 - 힙한 소리꾼들의 전쟁 Episode.12",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/20/186/10820186_20211221160612_500.jpg?f6dddd4cda4efd1d984c3a299c3c4dbd/melon/resize/120/quality/80/optimize",
+   "secondTitle": "A Sea of Us"
+  },
+  {
+   "rank": 92,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "38075076",
+   "title": "우렁각시 (Feat. 춘몽 & 석우성)",
+   "artist": "쏘망 (50mang)",
+   "album": "우렁각시",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/09/473/11609473_20241007121845_500.jpg?511d61c54205015c0f789d378be3ca04/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Ureonggaksi"
+  },
+  {
+   "rank": 93,
+   "movement": {
+    "type": "up",
+    "by": 6
    },
    "songNumber": "1540786",
    "title": "회심곡",
@@ -1258,17 +1184,92 @@
    "secondTitle": "Hoesimgok"
   },
   {
+   "rank": 94,
+   "movement": {
+    "type": "up",
+    "by": 3
+   },
+   "songNumber": "600034134",
+   "title": "십이지신 내려온다 (확장판)",
+   "artist": "JANGDAN",
+   "album": "십이지신 내려온다 (확장판)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/121/00/478/12100478_20250905144541_500.jpg?32a2dc54cd2fc4a3c60a8f1cdde82216/melon/resize/120/quality/80/optimize",
+   "secondTitle": "The Twelve Descend"
+  },
+  {
+   "rank": 95,
+   "movement": {
+    "type": "down",
+    "by": 16
+   },
+   "songNumber": "32253543",
+   "title": "밀양아리랑(雪花)",
+   "artist": "송소희",
+   "album": "밀양아리랑 (雪花)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/64/412/10364412_20191213110431_500.jpg?528f5e5c0e35d6e56fb668e132875d1c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Millyangarirang"
+  },
+  {
+   "rank": 96,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "604263073",
+   "title": "꽃사랑",
+   "artist": "이로(E-Ro)",
+   "album": "Bloom, Wither, and Bloom Again: Us",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/539/15359539_20261210155151_500.jpg?6aa4bcc75d0df6dd6861e70811919323/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Kkotsarang"
+  },
+  {
+   "rank": 97,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "179779",
+   "title": "한오백년",
+   "artist": "김영임",
+   "album": "‘96 김영임의 한(恨)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/000/08/266/8266_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Around 500 Years"
+  },
+  {
+   "rank": 98,
+   "movement": {
+    "type": "down",
+    "by": 16
+   },
+   "songNumber": "31426151",
+   "title": "時を越えて / 시간을 넘어서 (지금, 만나러 갑니다 OST)",
+   "artist": "Various Artists",
+   "album": "잔잔한 감동을 더해주는 해금 & 가야금",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/22/654/10222654_500.jpg?a32cd27ec51d0395103ff42b59279c3c/melon/resize/120/quality/80/optimize",
+   "secondTitle": "時を越えて / siganeul neomeoseo"
+  },
+  {
+   "rank": 99,
+   "movement": {
+    "type": "down",
+    "by": 24
+   },
+   "songNumber": "603325385",
+   "title": "독도 아리랑 (Anthem Ver.M)",
+   "artist": "독도 코리아",
+   "album": "독도 코리아 음악 프로젝트 Vol.9 (독도 아리랑 Anthem Ver.M)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/146/24/524/14624524_20261006160950_500.jpg?01720de5c4fed45baa88a72b270a209b/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 100,
    "movement": {
     "type": "down",
-    "by": 20
+    "by": 41
    },
-   "songNumber": "2359767",
-   "title": "꽃구경",
-   "artist": "장사익",
-   "album": "따뜻한 봄날 꽃구경 (2009년 5월 12일 세종문화회관 공연실황)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/007/19/021/719021_20260326165919_500.jpg?fac846bf72b7b3b620117e8b197a899c/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Kkotgugyeong"
+   "songNumber": "604030171",
+   "title": "무",
+   "artist": "박다울",
+   "album": "무",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/151/85/804/15185804_20261120111440_500.jpg?YUV444/melon/resize/120",
+   "secondTitle": "Chum-Mu"
   }
  ]
 }

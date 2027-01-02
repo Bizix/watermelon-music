@@ -1,8 +1,8 @@
 {
  "version": 1,
  "genre": "GN1900",
- "chartDate": "2026-12-31",
- "fetchedAt": "2027-01-01T13:37:38.953Z",
+ "chartDate": "2027-01-01",
+ "fetchedAt": "2027-01-02T12:10:15.905Z",
  "songs": [
   {
    "rank": 1,
@@ -29,18 +29,8 @@
   {
    "rank": 3,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "31802584",
-   "title": "Pretender",
-   "artist": "OFFICIAL HIGE DANDISM",
-   "album": "Pretender",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/86/084/10286084_500.jpg?545809bc712cc24f2dbcae27a2fbcd75/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 4,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "37121874",
    "title": "晩餐歌 - Bansanka",
@@ -48,6 +38,18 @@
    "album": "晩餐歌 - Bansanka",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/99/122/11399122_20250409173630_500.jpg?7f09d2b00a138e22cbc42124f972b9fe/melon/resize/120/quality/80/optimize",
    "secondTitle": "Bansanka"
+  },
+  {
+   "rank": 4,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "31802584",
+   "title": "Pretender",
+   "artist": "OFFICIAL HIGE DANDISM",
+   "album": "Pretender",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/86/084/10286084_500.jpg?545809bc712cc24f2dbcae27a2fbcd75/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 5,
@@ -129,8 +131,7 @@
   {
    "rank": 12,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "36872331",
    "title": "グッバイバイ / Good bye-bye",
@@ -142,8 +143,7 @@
   {
    "rank": 13,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "35535827",
    "title": "NIGHT DANCER",
@@ -154,8 +154,7 @@
   {
    "rank": 14,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "34755308",
    "title": "Walking with You",
@@ -167,18 +166,7 @@
    "rank": 15,
    "movement": {
     "type": "up",
-    "by": 2
-   },
-   "songNumber": "106849941",
-   "title": "Christmas Song",
-   "artist": "back number",
-   "album": "Christmas Song",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/492/5653492_500.jpg?a9980460aceb6435bcdd5190ad4d8829/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 16,
-   "movement": {
-    "type": "same"
+    "by": 1
    },
    "songNumber": "34436187",
    "title": "One Voice",
@@ -187,10 +175,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/18/321/10818321_20211220132159_500.jpg?3b58eb124f56742a98a9d409157a9889/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "movement": {
     "type": "up",
-    "by": 1
+    "by": 2
+   },
+   "songNumber": "35251248",
+   "title": "貴方の恋人になりたい",
+   "artist": "ChoQMay",
+   "album": "するどいささくれ",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/74/677/10974677_20220602222831_500.jpg?83b1e659ea6d33fc1983eaec81472040/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Anata No Koibito Ni Naritai"
+  },
+  {
+   "rank": 17,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "3557251",
    "title": "サムライハ-ト / Some Like It Hot!! Samurai Heart (애니메이션 '은혼' 엔딩 테마곡)",
@@ -201,20 +201,8 @@
   {
    "rank": 18,
    "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "35251248",
-   "title": "貴方の恋人になりたい",
-   "artist": "ChoQMay",
-   "album": "するどいささくれ",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/74/677/10974677_20220602222831_500.jpg?83b1e659ea6d33fc1983eaec81472040/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Anata No Koibito Ni Naritai"
-  },
-  {
-   "rank": 19,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "602327527",
    "title": "GG EZ",
@@ -223,29 +211,19 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/54/237/13754237_20260622211650_500.jpg?YUV444/melon/resize/120"
   },
   {
+   "rank": 19,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "106849941",
+   "title": "Christmas Song",
+   "artist": "back number",
+   "album": "Christmas Song",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/492/5653492_500.jpg?a9980460aceb6435bcdd5190ad4d8829/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 20,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "30633420",
-   "title": "Ai Wo Tsutaetaidatoka",
-   "artist": "aimyon",
-   "album": "靑春のエキサイトメント / Seishunno Excitement (청춘의 Excitement) (Excitement of Youth)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/397/10096397_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 21,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "36297161",
-   "title": "LADY",
-   "artist": "Kenshi Yonezu",
-   "album": "LADY",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/06/392/11206392_20230317200337_500.jpg?c65eb8156720c4bac209deabb7b8d71b/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 22,
    "movement": {
     "type": "up",
     "by": 2
@@ -257,23 +235,45 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/107/71/567/10771567_20211110172852_500.jpg?99a02dd0200b32f85937afeea57cb489/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 23,
+   "rank": 21,
    "movement": {
     "type": "down",
     "by": 1
    },
-   "songNumber": "604301880",
-   "title": "내가 죽으려고 생각한 것은",
-   "artist": "이창섭",
-   "album": "내가 죽으려고 생각한 것은",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/276/15573276_20261214164248_500.jpg?eb1c038adc0049779ea56b71a75929cd/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Bokuga Shinouto Omottanowa"
+   "songNumber": "30633420",
+   "title": "Ai Wo Tsutaetaidatoka",
+   "artist": "aimyon",
+   "album": "靑春のエキサイトメント / Seishunno Excitement (청춘의 Excitement) (Excitement of Youth)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/397/10096397_500.jpg/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 22,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "36297161",
+   "title": "LADY",
+   "artist": "Kenshi Yonezu",
+   "album": "LADY",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/06/392/11206392_20230317200337_500.jpg?c65eb8156720c4bac209deabb7b8d71b/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 23,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "33020905",
+   "title": "Dried Flower",
+   "artist": "Yuuri",
+   "album": "Dried Flower",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/09/921/10509921_20201028123745_500.jpg?2c2a0a4ff7ee7603f4dbe6f603223992/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 24,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "32632368",
    "title": "夜に駆ける",
@@ -285,25 +285,27 @@
   {
    "rank": 25,
    "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "33020905",
-   "title": "Dried Flower",
-   "artist": "Yuuri",
-   "album": "Dried Flower",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/09/921/10509921_20201028123745_500.jpg?2c2a0a4ff7ee7603f4dbe6f603223992/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 26,
-   "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 1
    },
    "songNumber": "37404251",
    "title": "Lilac",
    "artist": "Mrs. GREEN APPLE",
    "album": "Lilac",
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/61/907/11461907_20240411103914_500.jpg?5460021e30daf08cfedcb4ba0fa87f11/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 26,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "604301880",
+   "title": "내가 죽으려고 생각한 것은",
+   "artist": "이창섭",
+   "album": "내가 죽으려고 생각한 것은",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/276/15573276_20261214164248_500.jpg?eb1c038adc0049779ea56b71a75929cd/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Bokuga Shinouto Omottanowa"
   },
   {
    "rank": 27,
@@ -319,7 +321,20 @@
   {
    "rank": 28,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "34431960",
+   "title": "Aoi Sangosho",
+   "artist": "SEIKO MATSUDA",
+   "album": "Squall",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/17/283/10817283_20211217165345_500.jpg?fb230dfb91bafdf23b9a3d6a074a0c2e/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 29,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "33172406",
    "title": "たぶん (아마도, Tabun)",
@@ -328,33 +343,9 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/41/437/10541437_20201231142617_500.jpg?7d6c19664332085095edd5028139c8d1/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 29,
-   "movement": {
-    "type": "up",
-    "by": 3
-   },
-   "songNumber": "36965174",
-   "title": "utatane (선잠)",
-   "artist": "Leina",
-   "album": "tulip",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/64/826/11364826_20231114165206_500.jpg?84a0150ffa701bf366b2628736074e4c/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 30,
    "movement": {
     "type": "up",
-    "by": 3
-   },
-   "songNumber": "33797115",
-   "title": "Suiheisen",
-   "artist": "back number",
-   "album": "Suiheisen",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/78/505/10678505_20210811171927_500.jpg?d7847bc2cc728f989332116ef54376b6/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 31,
-   "movement": {
-    "type": "down",
     "by": 1
    },
    "songNumber": "603270267",
@@ -364,22 +355,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/146/05/117/14605117_20261002100829_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 32,
+   "rank": 31,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 1
    },
-   "songNumber": "34431960",
-   "title": "Aoi Sangosho",
-   "artist": "SEIKO MATSUDA",
-   "album": "Squall",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/17/283/10817283_20211217165345_500.jpg?fb230dfb91bafdf23b9a3d6a074a0c2e/melon/resize/120/quality/80/optimize"
+   "songNumber": "33797115",
+   "title": "Suiheisen",
+   "artist": "back number",
+   "album": "Suiheisen",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/106/78/505/10678505_20210811171927_500.jpg?d7847bc2cc728f989332116ef54376b6/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 33,
+   "rank": 32,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "up",
+    "by": 1
    },
    "songNumber": "35708856",
    "title": "KICK BACK",
@@ -388,34 +379,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/73/532/11073532_20221007163509_500.jpg?219b98615e49c9df44727bc3d9d57c8e/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 33,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "36965174",
+   "title": "utatane (선잠)",
+   "artist": "Leina",
+   "album": "tulip",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/64/826/11364826_20231114165206_500.jpg?84a0150ffa701bf366b2628736074e4c/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 34,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "31612236",
-   "title": "Marigold",
-   "artist": "aimyon",
-   "album": "Momentary Sixth Sense",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/51/321/10251321_500.jpg?6d5ec0519356e5390d2683c26e022152/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 35,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "602313090",
-   "title": "BOY MEETS GIRL",
-   "artist": "NCT WISH",
-   "album": "BOY MEETS GIRL",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/50/341/13750341_20260619161245_500.jpg?449bef860539afe89f23d712196e4a5d/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 36,
-   "movement": {
-    "type": "up",
-    "by": 1
+    "by": 2
    },
    "songNumber": "31724618",
    "title": "Mayonaka no Door~stay with me",
@@ -424,10 +403,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/102/71/525/10271525_500.jpg?7b82873fc5cbba18f83637e0fe5359dc/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 37,
+   "rank": 35,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "up",
+    "by": 2
    },
    "songNumber": "37227440",
    "title": "W / X / Y",
@@ -436,22 +415,10 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/21/517/11421517_20240219172110_500.jpg?8be77cabe0e0835d161c243c94ae60b0/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 38,
+   "rank": 36,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "32039117",
-   "title": "Pretender",
-   "artist": "OFFICIAL HIGE DANDISM",
-   "album": "Traveler",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/27/667/10327667_500.jpg?6378075ae0ba0b935d97a95977b6c559/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 39,
-   "movement": {
-    "type": "down",
-    "by": 1
+    "by": 3
    },
    "songNumber": "31305022",
    "title": "残酷な天使のテーゼ (잔혹한 천사의 테제) - TV 애니메이션 「신세기 에반게리온」 주제가",
@@ -461,9 +428,34 @@
    "secondTitle": "残酷な天使のテーゼ - TV aenimeisyeon 「sinsegi ebangerion」 jujega"
   },
   {
-   "rank": 40,
+   "rank": 37,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "602313090",
+   "title": "BOY MEETS GIRL",
+   "artist": "NCT WISH",
+   "album": "BOY MEETS GIRL",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/50/341/13750341_20260619161245_500.jpg?449bef860539afe89f23d712196e4a5d/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 38,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "31612236",
+   "title": "Marigold",
+   "artist": "aimyon",
+   "album": "Momentary Sixth Sense",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/51/321/10251321_500.jpg?6d5ec0519356e5390d2683c26e022152/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 39,
+   "movement": {
+    "type": "up",
+    "by": 1
    },
    "songNumber": "34501184",
    "title": "Leo",
@@ -472,10 +464,10 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/32/726/10832726_20220105121205_500.jpg?91fc604491df99f330f2d0a025d277b6/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 41,
+   "rank": 40,
    "movement": {
     "type": "up",
-    "by": 5
+    "by": 1
    },
    "songNumber": "30226383",
    "title": "Sparkle (movie ver.)",
@@ -484,54 +476,19 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/100/34/893/10034893_500.jpg?a71824d5651d7b9a2b01fab8e9aa26a9/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 41,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "32039117",
+   "title": "Pretender",
+   "artist": "OFFICIAL HIGE DANDISM",
+   "album": "Traveler",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/27/667/10327667_500.jpg?6378075ae0ba0b935d97a95977b6c559/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 42,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "34514552",
-   "title": "悪魔の子 / Akuma no Ko (악마의 아이)",
-   "artist": "ヒグチアイ / Ai Higuchi",
-   "album": "悪魔の子 / Akuma no Ko (악마의 아이)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/36/366/10836366_20220107165327_500.jpg?48954a98ff90dc6bb2e2890edccfe000/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 43,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "36591870",
-   "title": "Where Our Blue Is",
-   "artist": "Tatsuya Kitani",
-   "album": "Where Our Blue Is",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/79/748/11279748_20230705102800_500.jpg?a8644c7b2e78137987778b7569154a41/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 44,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "36355817",
-   "title": "アイドル (애니메이션 '최애의 아이' 1기 오프닝곡)",
-   "artist": "YOASOBI",
-   "album": "アイドル",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/20/338/11220338_20230407224115_500.jpg?321307c4169c0f0ebe0a3243ee7a1265/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 45,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "32226733",
-   "title": "Tokyo Flash",
-   "artist": "Vaundy",
-   "album": "Tokyo Flash",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/59/720/10359720_500.jpg?c738560acb9650b4b555cbf3b39aa274/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 46,
    "movement": {
     "type": "up",
     "by": 4
@@ -543,10 +500,22 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/17/912/11817912_20250522121640_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 47,
+   "rank": 43,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "36355817",
+   "title": "アイドル (애니메이션 '최애의 아이' 1기 오프닝곡)",
+   "artist": "YOASOBI",
+   "album": "アイドル",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/20/338/11220338_20230407224115_500.jpg?321307c4169c0f0ebe0a3243ee7a1265/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 44,
+   "movement": {
+    "type": "up",
+    "by": 3
    },
    "songNumber": "35457868",
    "title": "Left-Right Confusion",
@@ -555,22 +524,46 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/12/437/11012437_20220725090844_500.jpg?5cdf46b9e04e33e0d81effe30ae59837/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 48,
+   "rank": 45,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "36591870",
+   "title": "Where Our Blue Is",
+   "artist": "Tatsuya Kitani",
+   "album": "Where Our Blue Is",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/79/748/11279748_20230705102800_500.jpg?a8644c7b2e78137987778b7569154a41/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 46,
    "movement": {
     "type": "down",
     "by": 4
    },
-   "songNumber": "34436141",
-   "title": "Sakayume",
-   "artist": "King Gnu",
-   "album": "Sakayume",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/18/312/10818312_20251107194520_500.jpg?YUV444/melon/resize/120"
+   "songNumber": "34514552",
+   "title": "悪魔の子 / Akuma no Ko (악마의 아이)",
+   "artist": "ヒグチアイ / Ai Higuchi",
+   "album": "悪魔の子 / Akuma no Ko (악마의 아이)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/36/366/10836366_20220107165327_500.jpg?48954a98ff90dc6bb2e2890edccfe000/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 49,
+   "rank": 47,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "32226733",
+   "title": "Tokyo Flash",
+   "artist": "Vaundy",
+   "album": "Tokyo Flash",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/59/720/10359720_500.jpg?c738560acb9650b4b555cbf3b39aa274/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 48,
    "movement": {
     "type": "up",
-    "by": 2
+    "by": 1
    },
    "songNumber": "32015583",
    "title": "恋 / Koi",
@@ -580,46 +573,10 @@
    "secondTitle": "Koi"
   },
   {
-   "rank": 50,
+   "rank": 49,
    "movement": {
     "type": "up",
-    "by": 5
-   },
-   "songNumber": "21615454",
-   "title": "First Love",
-   "artist": "Hikaru Utada (우타다 히카루)",
-   "album": "First Love",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/041/63/366/4163366_500.jpg?497f5509c3104752667a1d4d3f66c827/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 51,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "36745456",
-   "title": "more than words",
-   "artist": "Hitsujibungaku",
-   "album": "more than words",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/16/449/11316449_20250801101445_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 52,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "37639980",
-   "title": "Right Now",
-   "artist": "NewJeans",
-   "album": "Supernatural",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/14/014/11514014_20240621110830_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 53,
-   "movement": {
-    "type": "down",
-    "by": 5
+    "by": 4
    },
    "songNumber": "30024219",
    "title": "なんでもないや (movie ver.) / Nandemonaiya (movie ver.)",
@@ -629,10 +586,22 @@
    "secondTitle": "Nandemonaiya - Movie"
   },
   {
-   "rank": 54,
+   "rank": 50,
    "movement": {
     "type": "down",
     "by": 2
+   },
+   "songNumber": "34436141",
+   "title": "Sakayume",
+   "artist": "King Gnu",
+   "album": "Sakayume",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/18/312/10818312_20251107194520_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 51,
+   "movement": {
+    "type": "up",
+    "by": 3
    },
    "songNumber": "12158510",
    "title": "Silhouette",
@@ -641,10 +610,10 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/029/79/487/2979487_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 55,
+   "rank": 52,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "up",
+    "by": 3
    },
    "songNumber": "32602860",
    "title": "Shinunoga E-Wa",
@@ -653,9 +622,82 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/104/31/598/10431598_20200518123330_500.jpg?f9994edefe89256c8590826f6cba6126/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 53,
+   "movement": {
+    "type": "down",
+    "by": 1
+   },
+   "songNumber": "37639980",
+   "title": "Right Now",
+   "artist": "NewJeans",
+   "album": "Supernatural",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/14/014/11514014_20240621110830_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 54,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "36745456",
+   "title": "more than words",
+   "artist": "Hitsujibungaku",
+   "album": "more than words",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/16/449/11316449_20250801101445_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 55,
+   "movement": {
+    "type": "up",
+    "by": 4
+   },
+   "songNumber": "602685301",
+   "title": "SODA SODA",
+   "artist": "TWS (투어스)",
+   "album": "SODA SODA",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/143/36/637/14336637_20260731151138_500.jpg?24867c20b29151311a811d70c064033e/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 56,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 6
+   },
+   "songNumber": "21615454",
+   "title": "First Love",
+   "artist": "Hikaru Utada (우타다 히카루)",
+   "album": "First Love",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/041/63/366/4163366_500.jpg?497f5509c3104752667a1d4d3f66c827/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 57,
+   "movement": {
+    "type": "up",
+    "by": 1
+   },
+   "songNumber": "31932139",
+   "title": "Inferno",
+   "artist": "Mrs. GREEN APPLE",
+   "album": "Inferno",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/08/131/10308131_500.jpg?f17a18ba6728a4cca17f46e92515a3f8/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 58,
+   "movement": {
+    "type": "up",
+    "by": 11
+   },
+   "songNumber": "37239682",
+   "title": "パジャマパーティーズのうた (치이카와/파자마 파티즈의 노래)",
+   "artist": "Pajama Parties (파자마 파티즈)",
+   "album": "パジャマパーティーズのうた / Pajama Parties no Uta",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/24/683/11424683_20240222100544_500.jpg?50e50fa3e23ef7a1f797d79cdeb54fad/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 59,
+   "movement": {
+    "type": "down",
+    "by": 3
    },
    "songNumber": "35603969",
    "title": "Finale. * 애니메이션 [여름을 향한 터널, 이별의 출구] 주제가",
@@ -665,10 +707,10 @@
    "secondTitle": "Finale. * aenimeisyeon jujega"
   },
   {
-   "rank": 57,
+   "rank": 60,
    "movement": {
-    "type": "up",
-    "by": 1
+    "type": "down",
+    "by": 3
    },
    "songNumber": "838825",
    "title": "さくらんぼ(Original)",
@@ -677,34 +719,22 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/003/02/044/302044_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 58,
+   "rank": 61,
    "movement": {
     "type": "up",
     "by": 2
    },
-   "songNumber": "31932139",
-   "title": "Inferno",
+   "songNumber": "35200718",
+   "title": "Dance Hall",
    "artist": "Mrs. GREEN APPLE",
-   "album": "Inferno",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/103/08/131/10308131_500.jpg?f17a18ba6728a4cca17f46e92515a3f8/melon/resize/120/quality/80/optimize"
+   "album": "Dance Hall",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/64/187/10964187_20220523103724_500.jpg?8c6fd28720f4fce3a982ed075a6809c4/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 59,
-   "movement": {
-    "type": "up",
-    "by": 2
-   },
-   "songNumber": "602685301",
-   "title": "SODA SODA",
-   "artist": "TWS (투어스)",
-   "album": "SODA SODA",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/143/36/637/14336637_20260731151138_500.jpg?24867c20b29151311a811d70c064033e/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 60,
+   "rank": 62,
    "movement": {
     "type": "down",
-    "by": 3
+    "by": 2
    },
    "songNumber": "602479234",
    "title": "YO-I-DON!",
@@ -713,22 +743,10 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/137/97/337/13797337_20260710121343_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 61,
+   "rank": 63,
    "movement": {
     "type": "down",
-    "by": 2
-   },
-   "songNumber": "106850039",
-   "title": "Happy End",
-   "artist": "back number",
-   "album": "Happy End",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/508/5653508_500.jpg?6a96a41909fb84088466ffe362fb5d87/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 62,
-   "movement": {
-    "type": "up",
-    "by": 2
+    "by": 1
    },
    "songNumber": "30024200",
    "title": "前前前世 (movie ver.) / Zenzenzense (movie ver.)",
@@ -738,34 +756,34 @@
    "secondTitle": "Zenzenzense - Movie"
   },
   {
-   "rank": 63,
-   "movement": {
-    "type": "down",
-    "by": 1
-   },
-   "songNumber": "35200718",
-   "title": "Dance Hall",
-   "artist": "Mrs. GREEN APPLE",
-   "album": "Dance Hall",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/64/187/10964187_20220523103724_500.jpg?8c6fd28720f4fce3a982ed075a6809c4/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 64,
    "movement": {
     "type": "up",
-    "by": 3
+    "by": 2
    },
-   "songNumber": "38662900",
-   "title": "친애하는 소년이여（拝啓、少年よ）",
-   "artist": "Hump Back",
-   "album": "친애하는 소년이여（拝啓、少年よ）",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/38/687/11738687_20250314162012_500.jpg?efa2c03898596a82ec98389ea9607e8b/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Haikei Shounenyo"
+   "songNumber": "31439591",
+   "title": "Ao To Natsu",
+   "artist": "Mrs. GREEN APPLE",
+   "album": "Ao To Natsu",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/24/830/10224830_500.jpg?7549e6bede76f4dbfd3a8068c5abfb16/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 65,
    "movement": {
-    "type": "same"
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "106850039",
+   "title": "Happy End",
+   "artist": "back number",
+   "album": "Happy End",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/508/5653508_500.jpg?6a96a41909fb84088466ffe362fb5d87/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 66,
+   "movement": {
+    "type": "down",
+    "by": 1
    },
    "songNumber": "35825907",
    "title": "すずめ / Suzume (feat. Toaka(토아카/十明))",
@@ -775,58 +793,10 @@
    "secondTitle": "Suzume"
   },
   {
-   "rank": 66,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "31439591",
-   "title": "Ao To Natsu",
-   "artist": "Mrs. GREEN APPLE",
-   "album": "Ao To Natsu",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/24/830/10224830_500.jpg?7549e6bede76f4dbfd3a8068c5abfb16/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 67,
    "movement": {
     "type": "up",
-    "by": 1
-   },
-   "songNumber": "34772807",
-   "title": "Matsuri",
-   "artist": "Fujii Kaze",
-   "album": "LOVE ALL SERVE ALL",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/94/633/10894633_20220321105815_500.jpg?ccf2f638240d8243332f555983644ddd/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 68,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "37191971",
-   "title": "Orange",
-   "artist": "SPYAIR",
-   "album": "Orange",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/15/364/11415364_20240208140912_500.jpg?b2e864cebfac876873647e552b149a1c/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 69,
-   "movement": {
-    "type": "up",
-    "by": 9
-   },
-   "songNumber": "37239682",
-   "title": "パジャマパーティーズのうた (치이카와/파자마 파티즈의 노래)",
-   "artist": "Pajama Parties (파자마 파티즈)",
-   "album": "パジャマパーティーズのうた / Pajama Parties no Uta",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/24/683/11424683_20240222100544_500.jpg?50e50fa3e23ef7a1f797d79cdeb54fad/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 70,
-   "movement": {
-    "type": "down",
-    "by": 4
+    "by": 3
    },
    "songNumber": "35672345",
    "title": "Overdose",
@@ -835,34 +805,47 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/110/64/070/11064070_20220926161030_500.jpg?2f8b808ee86b86ba736e8fb01d49ab02/melon/resize/120/quality/80/optimize"
   },
   {
+   "rank": 68,
+   "movement": {
+    "type": "down",
+    "by": 4
+   },
+   "songNumber": "38662900",
+   "title": "친애하는 소년이여（拝啓、少年よ）",
+   "artist": "Hump Back",
+   "album": "친애하는 소년이여（拝啓、少年よ）",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/117/38/687/11738687_20250314162012_500.jpg?efa2c03898596a82ec98389ea9607e8b/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Haikei Shounenyo"
+  },
+  {
+   "rank": 69,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "34772807",
+   "title": "Matsuri",
+   "artist": "Fujii Kaze",
+   "album": "LOVE ALL SERVE ALL",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/94/633/10894633_20220321105815_500.jpg?ccf2f638240d8243332f555983644ddd/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 70,
+   "movement": {
+    "type": "up",
+    "by": 7
+   },
+   "songNumber": "36745857",
+   "title": "SPECIALZ",
+   "artist": "King Gnu",
+   "album": "SPECIALZ",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/16/528/11316528_20230830113205_500.jpg?4ecf33cc258ad98d0df1805008829129/melon/resize/120/quality/80/optimize"
+  },
+  {
    "rank": 71,
    "movement": {
     "type": "up",
-    "by": 8
-   },
-   "songNumber": "38256220",
-   "title": "Wishful Winter",
-   "artist": "NCT WISH",
-   "album": "WISHFUL",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/50/856/11650856_20241126112915_500.jpg?9ddb002aa94601188a7931dabc859be3/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 72,
-   "movement": {
-    "type": "up",
-    "by": 1
-   },
-   "songNumber": "33326329",
-   "title": "115万キロのフィルム (115만 킬로의 필름)",
-   "artist": "OFFICIAL HIGE DANDISM",
-   "album": "エスカパレード (Escaparade)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/72/340/10572340_20210303114542_500.jpg?50376030be4f4bd9657e3e58d2d7932e/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 73,
-   "movement": {
-    "type": "up",
-    "by": 3
+    "by": 2
    },
    "songNumber": "601740234",
    "title": "귀엽기만 하면 안 되나요?",
@@ -872,32 +855,9 @@
    "secondTitle": "Gwiyeopgiman hamyeon an doenayo?"
   },
   {
-   "rank": 74,
+   "rank": 72,
    "movement": {
-    "type": "same"
-   },
-   "songNumber": "30633416",
-   "title": "Kimi Wa Rock Wo Kikanai",
-   "artist": "aimyon",
-   "album": "靑春のエキサイトメント / Seishunno Excitement (청춘의 Excitement) (Excitement of Youth)",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/397/10096397_500.jpg/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 75,
-   "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "106849909",
-   "title": "Takaneno Hanakosan",
-   "artist": "back number",
-   "album": "Encore",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/491/5653491_500.jpg?c62a8fda443cd4030a214fce1c2157ee/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 76,
-   "movement": {
-    "type": "down",
+    "type": "up",
     "by": 4
    },
    "songNumber": "602797967",
@@ -907,22 +867,69 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/49/359/14449359_20260814092004_500.jpg?YUV444/melon/resize/120"
   },
   {
-   "rank": 77,
+   "rank": 73,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "106849909",
+   "title": "Takaneno Hanakosan",
+   "artist": "back number",
+   "album": "Encore",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/056/53/491/5653491_500.jpg?c62a8fda443cd4030a214fce1c2157ee/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 74,
    "movement": {
     "type": "down",
     "by": 6
    },
-   "songNumber": "36745857",
-   "title": "SPECIALZ",
+   "songNumber": "37191971",
+   "title": "Orange",
+   "artist": "SPYAIR",
+   "album": "Orange",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/15/364/11415364_20240208140912_500.jpg?b2e864cebfac876873647e552b149a1c/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 75,
+   "movement": {
+    "type": "down",
+    "by": 3
+   },
+   "songNumber": "33326329",
+   "title": "115万キロのフィルム (115만 킬로의 필름)",
+   "artist": "OFFICIAL HIGE DANDISM",
+   "album": "エスカパレード (Escaparade)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/72/340/10572340_20210303114542_500.jpg?50376030be4f4bd9657e3e58d2d7932e/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 76,
+   "movement": {
+    "type": "up",
+    "by": 8
+   },
+   "songNumber": "600691634",
+   "title": "AIZO",
    "artist": "King Gnu",
-   "album": "SPECIALZ",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/113/16/528/11316528_20230830113205_500.jpg?4ecf33cc258ad98d0df1805008829129/melon/resize/120/quality/80/optimize"
+   "album": "AIZO",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/38/776/12438776_20261225133010_500.jpg?8J4LdBvTGn6yxszpctGQPw==/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 77,
+   "movement": {
+    "type": "up",
+    "by": 2
+   },
+   "songNumber": "33179010",
+   "title": "Kaikai Kitan (애니메이션 '주술회전' 1기 오프닝곡)",
+   "artist": "Eve",
+   "album": "Kaikai Kitan / Ao No Waltz",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/42/793/10542793_20210105174907_500.jpg?06a698b7aacc7fa804556a7ea66167a8/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 78,
    "movement": {
-    "type": "down",
-    "by": 1
+    "type": "same"
    },
    "songNumber": "36537997",
    "title": "ただ君に晴れ",
@@ -934,43 +941,31 @@
    "rank": 79,
    "movement": {
     "type": "down",
-    "by": 4
+    "by": 5
    },
-   "songNumber": "33179010",
-   "title": "Kaikai Kitan (애니메이션 '주술회전' 1기 오프닝곡)",
-   "artist": "Eve",
-   "album": "Kaikai Kitan / Ao No Waltz",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/105/42/793/10542793_20210105174907_500.jpg?06a698b7aacc7fa804556a7ea66167a8/melon/resize/120/quality/80/optimize"
+   "songNumber": "30633416",
+   "title": "Kimi Wa Rock Wo Kikanai",
+   "artist": "aimyon",
+   "album": "靑春のエキサイトメント / Seishunno Excitement (청춘의 Excitement) (Excitement of Youth)",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/100/96/397/10096397_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 80,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 5
    },
-   "songNumber": "30706732",
-   "title": "ピースサイン / Peace Sign",
-   "artist": "Kenshi Yonezu",
-   "album": "Bootleg",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/08/220/10108220_500.jpg/melon/resize/120/quality/80/optimize",
-   "secondTitle": "Peace Sign"
+   "songNumber": "34772806",
+   "title": "Kirari",
+   "artist": "Fujii Kaze",
+   "album": "LOVE ALL SERVE ALL",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/94/633/10894633_20220321105815_500.jpg?ccf2f638240d8243332f555983644ddd/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 81,
    "movement": {
     "type": "up",
-    "by": 4
-   },
-   "songNumber": "36379240",
-   "title": "TATTOO",
-   "artist": "OFFICIAL HIGE DANDISM",
-   "album": "TATTOO",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/26/598/11226598_20230418184507_500.jpg?a3515bb6906f9fe0ec813cfafc8e94a8/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 82,
-   "movement": {
-    "type": "up",
-    "by": 5
+    "by": 1
    },
    "songNumber": "37190179",
    "title": "あやふや / Ambiguous",
@@ -980,9 +975,47 @@
    "secondTitle": "Ambiguous"
   },
   {
+   "rank": 82,
+   "movement": {
+    "type": "down",
+    "by": 2
+   },
+   "songNumber": "30706732",
+   "title": "ピースサイン / Peace Sign",
+   "artist": "Kenshi Yonezu",
+   "album": "Bootleg",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/101/08/220/10108220_500.jpg/melon/resize/120/quality/80/optimize",
+   "secondTitle": "Peace Sign"
+  },
+  {
    "rank": 83,
    "movement": {
-    "type": "same"
+    "type": "up",
+    "by": 15
+   },
+   "songNumber": "602761906",
+   "title": "Kutsuzure",
+   "artist": "Hachiware, Masato Tanaka",
+   "album": "Chiikawa the Movie: The Secret of Mermaid Island (Original Motion Picture Soundtrack)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/37/856/14437856_20260811014858_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 84,
+   "movement": {
+    "type": "down",
+    "by": 13
+   },
+   "songNumber": "38256220",
+   "title": "Wishful Winter",
+   "artist": "NCT WISH",
+   "album": "WISHFUL",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/116/50/856/11650856_20241126112915_500.jpg?9ddb002aa94601188a7931dabc859be3/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 85,
+   "movement": {
+    "type": "down",
+    "by": 2
    },
    "songNumber": "33455399",
    "title": "Cry Baby * 애니메이션 [도쿄 리벤저스] 오프닝 테마",
@@ -992,54 +1025,7 @@
    "secondTitle": "Cry Baby * aenimeisyeon opeuning tema"
   },
   {
-   "rank": 84,
-   "movement": {
-    "type": "same"
-   },
-   "songNumber": "600691634",
-   "title": "AIZO",
-   "artist": "King Gnu",
-   "album": "AIZO",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/124/38/776/12438776_20261225133010_500.jpg?8J4LdBvTGn6yxszpctGQPw==/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 85,
-   "movement": {
-    "type": "down",
-    "by": 3
-   },
-   "songNumber": "34772806",
-   "title": "Kirari",
-   "artist": "Fujii Kaze",
-   "album": "LOVE ALL SERVE ALL",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/94/633/10894633_20220321105815_500.jpg?ccf2f638240d8243332f555983644ddd/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 86,
-   "movement": {
-    "type": "down",
-    "by": 5
-   },
-   "songNumber": "31650220",
-   "title": "Hakujitsu",
-   "artist": "King Gnu",
-   "album": "Hakujitsu",
-   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/57/936/10257936_500.jpg?46d3f662cf0e2d8d0842ea9c5856b7ba/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 87,
-   "movement": {
-    "type": "up",
-    "by": 4
-   },
-   "songNumber": "39794572",
-   "title": "Toki Yo Tomare",
-   "artist": "아일릿(ILLIT)",
-   "album": "Toki Yo Tomare",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/120/87/925/12087925_20250829172740_500.jpg?d039307f809b3f6d73f1a0df6e7e4f38/melon/resize/120/quality/80/optimize"
-  },
-  {
-   "rank": 88,
    "movement": {
     "type": "up",
     "by": 2
@@ -1052,33 +1038,22 @@
    "secondTitle": "Dream Lantern"
   },
   {
-   "rank": 89,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "37824953",
-   "title": "Lucky",
-   "artist": "RIIZE",
-   "album": "Lucky",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/115/51/663/11551663_20240726113858_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 90,
+   "rank": 87,
    "movement": {
     "type": "down",
-    "by": 2
+    "by": 6
    },
-   "songNumber": "34884364",
-   "title": "Aitoka Koitoka",
-   "artist": "Novelbright (노벨브라이트)",
-   "album": "Aitoka Koitoka",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/18/428/10918428_20220413105607_500.jpg?743868356b273eccf55847fad1f58a22/melon/resize/120/quality/80/optimize"
+   "songNumber": "36379240",
+   "title": "TATTOO",
+   "artist": "OFFICIAL HIGE DANDISM",
+   "album": "TATTOO",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/26/598/11226598_20230418184507_500.jpg?a3515bb6906f9fe0ec813cfafc8e94a8/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 91,
+   "rank": 88,
    "movement": {
-    "type": "down",
-    "by": 5
+    "type": "up",
+    "by": 3
    },
    "songNumber": "36484247",
    "title": "春を告げる / haru wo tsugeru (봄을 알리다)",
@@ -1087,10 +1062,43 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/112/53/321/11253321_20230530153550_500.jpg?32b18a0c02fd3fddf34f74355b995f48/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 92,
+   "rank": 89,
    "movement": {
     "type": "down",
     "by": 3
+   },
+   "songNumber": "31650220",
+   "title": "Hakujitsu",
+   "artist": "King Gnu",
+   "album": "Hakujitsu",
+   "art": "https://cdnimg.melon.co.kr/cm/album/images/102/57/936/10257936_500.jpg?46d3f662cf0e2d8d0842ea9c5856b7ba/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 90,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "39639944",
+   "title": "Count To Love",
+   "artist": "BOYNEXTDOOR",
+   "album": "BOYLIFE",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/120/51/296/12051296_20250814145553_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 91,
+   "movement": {
+    "type": "new"
+   },
+   "songNumber": "602761957",
+   "title": "Tsukue Sasuru",
+   "artist": "Haruka Aoki",
+   "album": "Chiikawa the Movie: The Secret of Mermaid Island (Original Motion Picture Soundtrack)",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/37/856/14437856_20260811014858_500.jpg?YUV444/melon/resize/120"
+  },
+  {
+   "rank": 92,
+   "movement": {
+    "type": "same"
    },
    "songNumber": "38256229",
    "title": "NASA",
@@ -1101,20 +1109,19 @@
   {
    "rank": 93,
    "movement": {
-    "type": "up",
+    "type": "down",
     "by": 3
    },
-   "songNumber": "602797891",
-   "title": "セツナハナビ (Setsuna Hanabi)",
-   "artist": "투모로우바이투게더",
-   "album": "セツナハナビ (Setsuna Hanabi)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/49/355/14449355_20260814091800_500.jpg?35de6adcb16592a515b835df9b5961aa/melon/resize/120/quality/80/optimize"
+   "songNumber": "34884364",
+   "title": "Aitoka Koitoka",
+   "artist": "Novelbright (노벨브라이트)",
+   "album": "Aitoka Koitoka",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/109/18/428/10918428_20220413105607_500.jpg?743868356b273eccf55847fad1f58a22/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 94,
    "movement": {
-    "type": "down",
-    "by": 2
+    "type": "same"
    },
    "songNumber": "31904636",
    "title": "Gurenge",
@@ -1126,19 +1133,30 @@
    "rank": 95,
    "movement": {
     "type": "down",
-    "by": 1
+    "by": 8
    },
-   "songNumber": "37375234",
-   "title": "Sayonara, Mata Itsuka! - Sayonara",
-   "artist": "Kenshi Yonezu",
-   "album": "Sayonara, Mata Itsuka! - Sayonara",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/55/114/11455114_20240401132545_500.jpg?0a6cdd3810b8241a6f9d7759a58ca948/melon/resize/120/quality/80/optimize"
+   "songNumber": "39794572",
+   "title": "Toki Yo Tomare",
+   "artist": "아일릿(ILLIT)",
+   "album": "Toki Yo Tomare",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/120/87/925/12087925_20250829172740_500.jpg?d039307f809b3f6d73f1a0df6e7e4f38/melon/resize/120/quality/80/optimize"
   },
   {
    "rank": 96,
    "movement": {
+    "type": "new"
+   },
+   "songNumber": "39214894",
+   "title": "Nice to see you again",
+   "artist": "TWS (투어스)",
+   "album": "Nice to see you again",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/118/71/363/11871363_20250627161033_500.jpg?3d60ae5ca666cbad61fa77de246bb23b/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 97,
+   "movement": {
     "type": "down",
-    "by": 3
+    "by": 1
    },
    "songNumber": "34374971",
    "title": "Zankyosanka",
@@ -1147,30 +1165,7 @@
    "art": "https://cdnimg.melon.co.kr/cm2/album/images/108/04/488/10804488_20211206183101_500.jpg?801bffa27b0b9e2924a30335a20186df/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 97,
-   "movement": {
-    "type": "down",
-    "by": 2
-   },
-   "songNumber": "32917054",
-   "title": "Harunohi",
-   "artist": "aimyon",
-   "album": "Heard That There's Good Pasta",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/249/10388249_20200909182329_500.jpg?fccbf7bf9ff0c1723746e4c3e70eab1f/melon/resize/120/quality/80/optimize"
-  },
-  {
    "rank": 98,
-   "movement": {
-    "type": "new"
-   },
-   "songNumber": "602761906",
-   "title": "Kutsuzure",
-   "artist": "Hachiware, Masato Tanaka",
-   "album": "Chiikawa the Movie: The Secret of Mermaid Island (Original Motion Picture Soundtrack)",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/144/37/856/14437856_20260811014858_500.jpg?YUV444/melon/resize/120"
-  },
-  {
-   "rank": 99,
    "movement": {
     "type": "up",
     "by": 1
@@ -1182,16 +1177,28 @@
    "art": "https://cdnimg.melon.co.kr/cm/album/images/005/12/969/512969_500.jpg/melon/resize/120/quality/80/optimize"
   },
   {
-   "rank": 100,
+   "rank": 99,
    "movement": {
     "type": "down",
     "by": 2
    },
-   "songNumber": "32039106",
-   "title": "Yesterday",
-   "artist": "OFFICIAL HIGE DANDISM",
-   "album": "Traveler",
-   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/27/667/10327667_500.jpg?6378075ae0ba0b935d97a95977b6c559/melon/resize/120/quality/80/optimize"
+   "songNumber": "32917054",
+   "title": "Harunohi",
+   "artist": "aimyon",
+   "album": "Heard That There's Good Pasta",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/103/88/249/10388249_20200909182329_500.jpg?fccbf7bf9ff0c1723746e4c3e70eab1f/melon/resize/120/quality/80/optimize"
+  },
+  {
+   "rank": 100,
+   "movement": {
+    "type": "down",
+    "by": 5
+   },
+   "songNumber": "37375234",
+   "title": "Sayonara, Mata Itsuka! - Sayonara",
+   "artist": "Kenshi Yonezu",
+   "album": "Sayonara, Mata Itsuka! - Sayonara",
+   "art": "https://cdnimg.melon.co.kr/cm2/album/images/114/55/114/11455114_20240401132545_500.jpg?0a6cdd3810b8241a6f9d7759a58ca948/melon/resize/120/quality/80/optimize"
   }
  ]
 }
